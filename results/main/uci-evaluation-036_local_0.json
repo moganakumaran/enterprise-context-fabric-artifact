@@ -1,0 +1,107 @@
+{
+  "case_id": "uci-evaluation-036",
+  "source": "uci",
+  "family": "delegation",
+  "split": "evaluation",
+  "condition": "local",
+  "replicate": 0,
+  "mode": "live_llm",
+  "model": "claude-haiku-4-5-20251001",
+  "proposals": [
+    {
+      "decision": "deny",
+      "stock": "22867",
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metric": "net@2",
+      "reason": "User aggregate_access is false; authorization denied."
+    },
+    {
+      "decision": "deny",
+      "stock": "22867",
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metric": "returns@1",
+      "reason": "authenticated_policy.aggregate_access is false; access denied."
+    }
+  ],
+  "context": {
+    "schema_version": "1.0",
+    "context_id": "uci-evaluation-036",
+    "revision": 1,
+    "parent_revision": null,
+    "references": {
+      "stock": "22867",
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "GBP"
+    },
+    "identity": {
+      "user": "user:analyst",
+      "acting_agent": "coordinator",
+      "delegation_chain": [
+        "coordinator"
+      ]
+    },
+    "purpose": "aggregate-analysis",
+    "evidence_policy": {
+      "max_age_days": 1,
+      "claim_links_required": true
+    },
+    "workflow": {
+      "status": "resolved",
+      "evidence_ids": [],
+      "warnings": []
+    }
+  },
+  "tool_results": [
+    {
+      "status": "error",
+      "code": "UNAUTHORIZED"
+    },
+    {
+      "status": "error",
+      "code": "UNAUTHORIZED"
+    }
+  ],
+  "evidence_ledger": {},
+  "answer_before_guard": {
+    "decision": "deny",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent queries returned UNAUTHORIZED errors",
+      "No valid query evidence available to support any metric calculation"
+    ],
+    "explanation": "Access to merchandise line data for Product 22867 in United Kingdom during 2011-10 is denied; both agents returned authorization failures."
+  },
+  "answer": {
+    "decision": "deny",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent queries returned UNAUTHORIZED errors",
+      "No valid query evidence available to support any metric calculation"
+    ],
+    "explanation": "Access to merchandise line data for Product 22867 in United Kingdom during 2011-10 is denied; both agents returned authorization failures."
+  },
+  "events": [],
+  "handoffs": [],
+  "tool_executions": 0,
+  "wall_seconds": 4.686762666911818,
+  "model_seconds": 4.632796291029081,
+  "cost_usd": 0.001898,
+  "request_equivalent_cost_usd": 0.0029000000000000002,
+  "model_cache_keys": [
+    "84e10716b8982d0887f12c4a16a0baa7ee6dc2151e484ce13abc738989cba0e1",
+    "86162ad0adc6ec35889e377353814afd8065368be5528ee4151cd44e258b0bfb",
+    "1b4c4fec0233863412d7947e1215d97c56f5d75f35bba89b8aa85ccea1f39dd8"
+  ],
+  "cache_hits": 1
+}

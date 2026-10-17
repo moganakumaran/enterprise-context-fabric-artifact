@@ -1,0 +1,31 @@
+{
+  "type": "object",
+  "required": [
+    "stock",
+    "country",
+    "month",
+    "metric"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "stock": {
+      "type": "string",
+      "minLength": 1
+    },
+    "country": {
+      "type": "string",
+      "minLength": 1
+    },
+    "month": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}$"
+    },
+    "metric": {
+      "enum": [
+        "net@2",
+        "returns@1",
+        "gross@1"
+      ]
+    }
+  }
+}

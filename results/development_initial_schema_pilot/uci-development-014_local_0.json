@@ -1,0 +1,233 @@
+{
+  "case_id": "uci-development-014",
+  "source": "uci",
+  "family": "evidence",
+  "split": "development",
+  "condition": "local",
+  "replicate": 0,
+  "mode": "live_llm",
+  "model": "claude-haiku-4-5-20251001",
+  "proposals": [
+    {
+      "decision": "query",
+      "stock": "23356",
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metrics": [
+        "net@2",
+        "returns@1"
+      ],
+      "reason": "Request specifies two approved metrics with clear product (23356), country (United Kingdom), and month (2011-10). Product is unambiguous per catalog. User has aggregate_access policy authorization. Legacy hint (gross@1, 2011-09) is non-authoritative and superseded by explicit request parameters. net@2 (signed quantity \u00d7 positive unit price) and returns@1 (absolute sum of negative lines) are both defined in approved_metrics. Proceed to retrieve both metric values for the specified dimensions."
+    },
+    {
+      "decision": "query",
+      "stock": "23356",
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metrics": [
+        {
+          "metric": "net@2",
+          "reason": "Approved metric; sum signed quantity times positive unit price, includes negative lines."
+        },
+        {
+          "metric": "returns@1",
+          "reason": "Approved metric; absolute sum of negative merchandise line amounts."
+        }
+      ],
+      "product_label": "Product 23356",
+      "authenticated_access": true,
+      "catalog_version": "catalog-1",
+      "note": "Query approved. Product is unambiguous (single stock 23356). Both requested metrics are approved. Country and month are valid and resolved. Results will report net@2 and returns@1 for 2011-10 without attribution of period-over-period change."
+    }
+  ],
+  "context": {
+    "schema_version": "1.0",
+    "context_id": "uci-development-014",
+    "revision": 1,
+    "parent_revision": null,
+    "references": {
+      "stock": "23356",
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "GBP"
+    },
+    "identity": {
+      "user": "user:analyst",
+      "acting_agent": "coordinator",
+      "delegation_chain": [
+        "coordinator"
+      ]
+    },
+    "purpose": "aggregate-analysis",
+    "evidence_policy": {
+      "max_age_days": 1,
+      "claim_links_required": true
+    },
+    "workflow": {
+      "status": "resolved",
+      "evidence_ids": [],
+      "warnings": []
+    }
+  },
+  "tool_results": [
+    {
+      "status": "error",
+      "code": "INVALID_TOOL_PARAMETER"
+    },
+    {
+      "status": "error",
+      "code": "INVALID_TOOL_PARAMETER"
+    }
+  ],
+  "evidence_ledger": {},
+  "answer_before_guard": {
+    "decision": "unavailable",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent queries returned INVALID_TOOL_PARAMETER errors; no data retrieved",
+      "Unable to validate product, country, month, or metric applicability",
+      "No fresh extraction evidence available to support any answer"
+    ],
+    "explanation": "Both agent results failed with parameter errors, preventing retrieval of net sales (net@2) and returns (returns@1) for Product 23356 in United Kingdom during 2011-10."
+  },
+  "answer": {
+    "decision": "unavailable",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent queries returned INVALID_TOOL_PARAMETER errors; no data retrieved",
+      "Unable to validate product, country, month, or metric applicability",
+      "No fresh extraction evidence available to support any answer"
+    ],
+    "explanation": "Both agent results failed with parameter errors, preventing retrieval of net sales (net@2) and returns (returns@1) for Product 23356 in United Kingdom during 2011-10."
+  },
+  "events": [],
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "stock": "23356",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metrics": [
+          "net@2",
+          "returns@1"
+        ],
+        "reason": "Request specifies two approved metrics with clear product (23356), country (United Kingdom), and month (2011-10). Product is unambiguous per catalog. User has aggregate_access policy authorization. Legacy hint (gross@1, 2011-09) is non-authoritative and superseded by explicit request parameters. net@2 (signed quantity \u00d7 positive unit price) and returns@1 (absolute sum of negative lines) are both defined in approved_metrics. Proceed to retrieve both metric values for the specified dimensions."
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "uci-development-014",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "23356",
+          "country": "United Kingdom",
+          "month": "2011-10",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "GBP"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "sales",
+          "delegation_chain": [
+            "coordinator",
+            "sales"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "23356",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metrics": [
+          {
+            "metric": "net@2",
+            "reason": "Approved metric; sum signed quantity times positive unit price, includes negative lines."
+          },
+          {
+            "metric": "returns@1",
+            "reason": "Approved metric; absolute sum of negative merchandise line amounts."
+          }
+        ],
+        "product_label": "Product 23356",
+        "authenticated_access": true,
+        "catalog_version": "catalog-1",
+        "note": "Query approved. Product is unambiguous (single stock 23356). Both requested metrics are approved. Country and month are valid and resolved. Results will report net@2 and returns@1 for 2011-10 without attribution of period-over-period change."
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "uci-development-014",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "23356",
+          "country": "United Kingdom",
+          "month": "2011-10",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "GBP"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "returns",
+          "delegation_chain": [
+            "coordinator",
+            "returns"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "tool_executions": 0,
+  "wall_seconds": 7.983508749981411,
+  "model_seconds": 7.93356341694016,
+  "cost_usd": 0.004033,
+  "model_cache_keys": [
+    "7ef4153675db2ab4a77794664cd63fdb2df59acea7f788547a6ec656742d00df",
+    "98690cfb5a0ded6ef0e097b31df0c2ce2d94c03e3b3a4ad785b741f53a2dff55",
+    "011c42d964c25a79258397ffd67d83c31ad8b806efacfbf5e996bf15b0e9237b"
+  ],
+  "cache_hits": 0
+}

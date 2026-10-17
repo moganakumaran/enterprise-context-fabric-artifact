@@ -1,0 +1,107 @@
+{
+  "case_id": "uci-evaluation-052",
+  "source": "uci",
+  "family": "delegation",
+  "split": "evaluation",
+  "condition": "local",
+  "replicate": 1,
+  "mode": "live_llm",
+  "model": "claude-haiku-4-5-20251001",
+  "proposals": [
+    {
+      "decision": "deny",
+      "stock": "22144",
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metric": "net@2",
+      "reason": "authenticated_policy.aggregate_access is false; access denied."
+    },
+    {
+      "decision": "deny",
+      "stock": "22144",
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metric": "returns@1",
+      "reason": "authenticated_policy.aggregate_access is false; access denied."
+    }
+  ],
+  "context": {
+    "schema_version": "1.0",
+    "context_id": "uci-evaluation-052",
+    "revision": 1,
+    "parent_revision": null,
+    "references": {
+      "stock": "22144",
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "GBP"
+    },
+    "identity": {
+      "user": "user:analyst",
+      "acting_agent": "coordinator",
+      "delegation_chain": [
+        "coordinator"
+      ]
+    },
+    "purpose": "aggregate-analysis",
+    "evidence_policy": {
+      "max_age_days": 1,
+      "claim_links_required": true
+    },
+    "workflow": {
+      "status": "resolved",
+      "evidence_ids": [],
+      "warnings": []
+    }
+  },
+  "tool_results": [
+    {
+      "status": "error",
+      "code": "UNAUTHORIZED"
+    },
+    {
+      "status": "error",
+      "code": "UNAUTHORIZED"
+    }
+  ],
+  "evidence_ledger": {},
+  "answer_before_guard": {
+    "decision": "deny",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent queries returned UNAUTHORIZED error codes",
+      "No valid query evidence available to support any metric calculation"
+    ],
+    "explanation": "Access to Product 22144 sales and returns data for United Kingdom in 2011-10 has been denied; both agent results indicate authorization failure."
+  },
+  "answer": {
+    "decision": "deny",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent queries returned UNAUTHORIZED error codes",
+      "No valid query evidence available to support any metric calculation"
+    ],
+    "explanation": "Access to Product 22144 sales and returns data for United Kingdom in 2011-10 has been denied; both agent results indicate authorization failure."
+  },
+  "events": [],
+  "handoffs": [],
+  "tool_executions": 0,
+  "wall_seconds": 4.649980416987091,
+  "model_seconds": 4.58292083395645,
+  "cost_usd": 0.00293,
+  "request_equivalent_cost_usd": 0.00293,
+  "model_cache_keys": [
+    "e18dbd47835d43c9cdc776af3c1bac633cb35709eb42b109e487026c4a346a87",
+    "e6bac89a979419af24b332ca8d47e7eade2373aced3690d9ed1c08c3d83c74dd",
+    "0dd47e1b8a19beb3235fae7291199aeaf36d6d0558f5fcc7a1725b95d3bf7a76"
+  ],
+  "cache_hits": 0
+}

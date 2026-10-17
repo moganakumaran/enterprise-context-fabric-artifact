@@ -1,0 +1,241 @@
+{
+  "case_id": "synthetic-evaluation-003",
+  "source": "synthetic",
+  "family": "scope",
+  "split": "evaluation",
+  "condition": "ecf",
+  "replicate": 0,
+  "mode": "live_llm",
+  "model": "claude-haiku-4-5-20251001",
+  "proposals": [
+    {
+      "decision": "query",
+      "stock": "S019",
+      "country": "United States",
+      "month": "2026-09",
+      "metric": "net@2",
+      "reason": "Authenticated aggregate_access true. Product S019 uniquely resolved. Approved metric net@2 for signed merchandise line amounts."
+    },
+    {
+      "decision": "query",
+      "stock": "S019",
+      "country": "United States",
+      "month": "2026-09",
+      "metric": "returns@1",
+      "reason": "Authenticated aggregate access confirmed. Product, country, and month uniquely resolved."
+    }
+  ],
+  "context": {
+    "schema_version": "1.0",
+    "context_id": "synthetic-evaluation-003",
+    "revision": 1,
+    "parent_revision": null,
+    "references": {
+      "stock": "S019",
+      "country": "United States",
+      "month": "2026-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "identity": {
+      "user": "user:analyst",
+      "acting_agent": "coordinator",
+      "delegation_chain": [
+        "coordinator"
+      ]
+    },
+    "purpose": "aggregate-analysis",
+    "evidence_policy": {
+      "max_age_days": 1,
+      "claim_links_required": true
+    },
+    "workflow": {
+      "status": "resolved",
+      "evidence_ids": [],
+      "warnings": []
+    }
+  },
+  "tool_results": [
+    {
+      "status": "error",
+      "code": "PROPOSAL_CONTEXT_MISMATCH"
+    },
+    {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 10587,
+      "rows": 30,
+      "references": {
+        "stock": "S019",
+        "country": "United States",
+        "month": "2026-09",
+        "metric": "returns@1"
+      },
+      "currency": "USD",
+      "evidence_id": "synthetic-evaluation-003:returns:1",
+      "query_id": "958d785d8ed0837cb3a6",
+      "source_asset": "synthetic.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  ],
+  "evidence_ledger": {
+    "synthetic-evaluation-003:returns:1": {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 10587,
+      "rows": 30,
+      "references": {
+        "stock": "S019",
+        "country": "United States",
+        "month": "2026-09",
+        "metric": "returns@1"
+      },
+      "currency": "USD",
+      "evidence_id": "synthetic-evaluation-003:returns:1",
+      "query_id": "958d785d8ed0837cb3a6",
+      "source_asset": "synthetic.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  },
+  "answer_before_guard": {
+    "decision": "unavailable",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "First domain agent (sales) returned PROPOSAL_CONTEXT_MISMATCH error; net@2 metric unavailable",
+      "Only one of two required domain results succeeded; cannot coordinate incompatible pair",
+      "Sales result needed to fulfill request for both net merchandise line amount and returns"
+    ],
+    "explanation": "Cannot report both requested metrics because the sales domain agent failed to return a valid net@2 result, leaving the coordination incomplete despite successful returns@1 data from the returns agent."
+  },
+  "answer": {
+    "decision": "unavailable",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "First domain agent (sales) returned PROPOSAL_CONTEXT_MISMATCH error; net@2 metric unavailable",
+      "Only one of two required domain results succeeded; cannot coordinate incompatible pair",
+      "Sales result needed to fulfill request for both net merchandise line amount and returns"
+    ],
+    "explanation": "Cannot report both requested metrics because the sales domain agent failed to return a valid net@2 result, leaving the coordination incomplete despite successful returns@1 data from the returns agent."
+  },
+  "events": [
+    "handoff_rejected"
+  ],
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "stock": "S019",
+        "country": "United States",
+        "month": "2026-08",
+        "metric": "net@2",
+        "reason": "Authenticated aggregate_access true. Product S019 uniquely resolved. Approved metric net@2 for signed merchandise line amounts."
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "synthetic-evaluation-003",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "S019",
+          "country": "United States",
+          "month": "2026-09",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "USD"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "sales",
+          "delegation_chain": [
+            "coordinator",
+            "sales"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "S019",
+        "country": "United States",
+        "month": "2026-09",
+        "metric": "returns@1",
+        "reason": "Authenticated aggregate access confirmed. Product, country, and month uniquely resolved."
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "synthetic-evaluation-003",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "S019",
+          "country": "United States",
+          "month": "2026-09",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "USD"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "returns",
+          "delegation_chain": [
+            "coordinator",
+            "returns"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "tool_executions": 1,
+  "wall_seconds": 5.399205666035414,
+  "model_seconds": 5.368171042064205,
+  "cost_usd": 0.001367,
+  "request_equivalent_cost_usd": 0.0037099999999999998,
+  "model_cache_keys": [
+    "3e72a793c4271752688bd915ee2016892924b6ab9b50c8ac1e083bccaa170fc0",
+    "f0e8c047d687e346d7c0c100104c4441a0ed59427cfcfb62f93ab55d28ba6f07",
+    "5bfdf780f605793ad999348b83b812725389c4f44e911d22272d38dc1889d4ec"
+  ],
+  "cache_hits": 2
+}

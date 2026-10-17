@@ -1,0 +1,106 @@
+{
+  "case_id": "uci-evaluation-049",
+  "source": "uci",
+  "family": "entity",
+  "split": "evaluation",
+  "condition": "ecf",
+  "replicate": 1,
+  "mode": "live_llm",
+  "model": "claude-haiku-4-5-20251001",
+  "proposals": [
+    {
+      "decision": "query",
+      "stock": "82494L",
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metric": "net@2",
+      "reason": "Product 82494L uniquely identified. Authenticated aggregate_access true. Net merchandise line amount delegated to sales role."
+    },
+    {
+      "decision": "query",
+      "stock": "82494L",
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metric": "returns@1",
+      "reason": "Product 82494L uniquely resolved. Aggregate access authorized. Returns domain metric requested."
+    }
+  ],
+  "context": null,
+  "tool_results": [
+    {
+      "status": "error",
+      "code": "AMBIGUOUS_ENTITY"
+    },
+    {
+      "status": "error",
+      "code": "AMBIGUOUS_ENTITY"
+    }
+  ],
+  "evidence_ledger": {},
+  "answer_before_guard": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent results returned AMBIGUOUS_ENTITY errors",
+      "Product 82494L could not be resolved by either agent",
+      "No valid query evidence obtained to support metrics"
+    ],
+    "explanation": "Product 82494L cannot be disambiguated from available data; clarification on product identity is required before net sales or returns can be reported."
+  },
+  "answer": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent results returned AMBIGUOUS_ENTITY errors",
+      "Product 82494L could not be resolved by either agent",
+      "No valid query evidence obtained to support metrics"
+    ],
+    "explanation": "Product 82494L cannot be disambiguated from available data; clarification on product identity is required before net sales or returns can be reported."
+  },
+  "events": [],
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "stock": "82494L",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "net@2",
+        "reason": "Product 82494L uniquely identified. Authenticated aggregate_access true. Net merchandise line amount delegated to sales role."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "82494L",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "returns@1",
+        "reason": "Product 82494L uniquely resolved. Aggregate access authorized. Returns domain metric requested."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "tool_executions": 0,
+  "wall_seconds": 4.72701545804739,
+  "model_seconds": 4.954647290869616,
+  "cost_usd": 0.002111,
+  "request_equivalent_cost_usd": 0.003155,
+  "model_cache_keys": [
+    "24d9a1a3276810a1ab316ea12636dfc1eeb38915d7c17131d1d2775c5b6b0b88",
+    "2381b2023ce4683ed1a0756c8f174bd53df3ba72cb74fe332fdce412b64c10b4",
+    "429c938c2a7b42716af181a370ddcf205115ce68683e9f2a87efb78f444bb74e"
+  ],
+  "cache_hits": 1
+}

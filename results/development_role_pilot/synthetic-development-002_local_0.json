@@ -1,0 +1,196 @@
+{
+  "case_id": "synthetic-development-002",
+  "source": "synthetic",
+  "family": "metric",
+  "split": "development",
+  "condition": "local",
+  "replicate": 0,
+  "mode": "live_llm",
+  "model": "claude-haiku-4-5-20251001",
+  "proposals": [
+    {
+      "decision": "clarify",
+      "stock": null,
+      "country": null,
+      "month": null,
+      "metric": null,
+      "reason": "Request asks for two metrics (net@2 and returns@1). Role instruction requires exactly one metric per query. Clarify which metric is primary."
+    },
+    {
+      "decision": "query",
+      "stock": "S002",
+      "country": "United States",
+      "month": "2026-09",
+      "metric": "returns@1",
+      "reason": "Authorized returns domain query. Product S002 unambiguous. Approved metric returns@1 resolves absolute negative-line amounts."
+    }
+  ],
+  "context": {
+    "schema_version": "1.0",
+    "context_id": "synthetic-development-002",
+    "revision": 1,
+    "parent_revision": null,
+    "references": {
+      "stock": "S002",
+      "country": "United States",
+      "month": "2026-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "identity": {
+      "user": "user:analyst",
+      "acting_agent": "coordinator",
+      "delegation_chain": [
+        "coordinator"
+      ]
+    },
+    "purpose": "aggregate-analysis",
+    "evidence_policy": {
+      "max_age_days": 1,
+      "claim_links_required": true
+    },
+    "workflow": {
+      "status": "resolved",
+      "evidence_ids": [],
+      "warnings": []
+    }
+  },
+  "tool_results": [
+    {
+      "status": "error",
+      "code": "AMBIGUOUS_ENTITY"
+    },
+    {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 56379,
+      "rows": 30,
+      "references": {
+        "stock": "S002",
+        "country": "United States",
+        "month": "2026-09",
+        "metric": "returns@1"
+      },
+      "currency": "USD",
+      "evidence_id": "synthetic-development-002:returns:1",
+      "query_id": "7949dc3b4da3d6f2b437",
+      "source_asset": "synthetic.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  ],
+  "evidence_ledger": {
+    "synthetic-development-002:returns:1": {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 56379,
+      "rows": 30,
+      "references": {
+        "stock": "S002",
+        "country": "United States",
+        "month": "2026-09",
+        "metric": "returns@1"
+      },
+      "currency": "USD",
+      "evidence_id": "synthetic-development-002:returns:1",
+      "query_id": "7949dc3b4da3d6f2b437",
+      "source_asset": "synthetic.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  },
+  "answer_before_guard": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": 56379,
+    "evidence_ids": [
+      "synthetic-development-002:returns:1"
+    ],
+    "warnings": [
+      "First domain agent returned AMBIGUOUS_ENTITY error; cannot confirm product identity",
+      "Net sales metric (net@2) result unavailable; only returns metric satisfied",
+      "Both requested metrics require valid results for complete answer"
+    ],
+    "explanation": "Returns metric is fresh and valid (56379 cents), but the sales domain agent reports product ambiguity and net sales result is missing, preventing coordinate verification of both approved metrics for Product S002."
+  },
+  "answer": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": 56379,
+    "evidence_ids": [
+      "synthetic-development-002:returns:1"
+    ],
+    "warnings": [
+      "First domain agent returned AMBIGUOUS_ENTITY error; cannot confirm product identity",
+      "Net sales metric (net@2) result unavailable; only returns metric satisfied",
+      "Both requested metrics require valid results for complete answer"
+    ],
+    "explanation": "Returns metric is fresh and valid (56379 cents), but the sales domain agent reports product ambiguity and net sales result is missing, preventing coordinate verification of both approved metrics for Product S002."
+  },
+  "events": [],
+  "handoffs": [
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "S002",
+        "country": "United States",
+        "month": "2026-09",
+        "metric": "returns@1",
+        "reason": "Authorized returns domain query. Product S002 unambiguous. Approved metric returns@1 resolves absolute negative-line amounts."
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "synthetic-development-002",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "S002",
+          "country": "United States",
+          "month": "2026-09",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "USD"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "returns",
+          "delegation_chain": [
+            "coordinator",
+            "returns"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "tool_executions": 1,
+  "wall_seconds": 5.933471291908063,
+  "model_seconds": 5.909886374953203,
+  "cost_usd": 0.003218,
+  "request_equivalent_cost_usd": 0.003218,
+  "model_cache_keys": [
+    "535e932473932053a384a5bdc9afdd61dd8231611e873a4f1de793dbcaf52373",
+    "2b2feea7a38bf374948d0408fcf2bd63798d994fcf56e276bfd0b88863e7f2e8",
+    "6190e357f7ffabb250fc7941d07dd6b96bc9d8bb3dd9cc98627ca4e75c873ebc"
+  ],
+  "cache_hits": 0
+}

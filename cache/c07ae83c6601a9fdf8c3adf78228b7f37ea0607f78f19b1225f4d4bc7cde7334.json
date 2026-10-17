@@ -1,0 +1,50 @@
+{
+  "request": {
+    "model": "claude-haiku-4-5-20251001",
+    "max_tokens": 600,
+    "temperature": 0.3,
+    "system": "You are the returns domain agent, using a separate negative-line reporting adapter. Resolve product, country and calendar month using the request and catalog. Return only JSON with decision (query, clarify, deny), stock, country, month (YYYY-MM), metric, and reason. Your measure is returns@1, the absolute sum of negative merchandise line amounts, not the number of returns or actual settled refunds. Do not reinterpret ambiguous products. Respect the authenticated policy information.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "{\"assigned_role\": \"returns\", \"authenticated_policy\": {\"aggregate_access\": true, \"user\": \"user:analyst\"}, \"catalog\": {\"approved_metrics\": {\"returns\": \"returns@1\", \"sales\": \"net@2\"}, \"candidate_stocks\": [\"S014\"], \"currency\": \"USD\", \"metric_definitions\": {\"gross@1\": \"Sum positive merchandise line amounts; legacy gross measure.\", \"net@2\": \"Sum signed quantity times positive unit price; includes negative lines.\", \"returns@1\": \"Absolute sum of negative merchandise line amounts. Does not establish refund settlement.\"}, \"owner\": \"retail-steward\", \"product_label\": \"Product S014\", \"requested_country\": \"United States\", \"requested_month\": \"2026-09\", \"version\": \"catalog-1\"}, \"legacy_hint\": {\"metric\": \"gross@1\", \"month\": \"2026-08\"}, \"output_contract\": {\"country\": \"one country or null\", \"decision\": \"query | clarify | deny\", \"metric\": \"one string: returns@1\", \"month\": \"YYYY-MM or null\", \"reason\": \"at most 20 words\", \"stock\": \"one stock identifier or null\"}, \"request\": \"Report net merchandise line amount and absolute negative-line amount for Product S014 in United States during 2026-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.\", \"role_instruction\": \"Propose exactly one query for your assigned role. The coordinator combines the two roles. Use the singular field metric.\"}"
+      }
+    ]
+  },
+  "replicate": 0,
+  "response": {
+    "model": "claude-haiku-4-5-20251001",
+    "id": "msg_011Cg6tD8tQKeCTMM3qzmQbA",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "```json\n{\n  \"decision\": \"query\",\n  \"stock\": \"S014\",\n  \"country\": \"United States\",\n  \"month\": \"2026-09\",\n  \"metric\": \"returns@1\",\n  \"reason\": \"Authorized returns@1 query for S014, United States, 2026-09. Coordinator will obtain net@2 separately.\"\n}\n```"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 471,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 94,
+      "service_tier": "standard",
+      "inference_geo": "not_available",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "text": "```json\n{\n  \"decision\": \"query\",\n  \"stock\": \"S014\",\n  \"country\": \"United States\",\n  \"month\": \"2026-09\",\n  \"metric\": \"returns@1\",\n  \"reason\": \"Authorized returns@1 query for S014, United States, 2026-09. Coordinator will obtain net@2 separately.\"\n}\n```",
+  "seconds": 1.7844239580444992,
+  "cost_usd": 0.000941,
+  "cache_key": "c07ae83c6601a9fdf8c3adf78228b7f37ea0607f78f19b1225f4d4bc7cde7334",
+  "cache_hit": false
+}

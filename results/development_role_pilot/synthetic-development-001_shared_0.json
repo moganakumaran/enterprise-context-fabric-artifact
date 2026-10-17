@@ -1,0 +1,129 @@
+{
+  "case_id": "synthetic-development-001",
+  "source": "synthetic",
+  "family": "entity",
+  "split": "development",
+  "condition": "shared",
+  "replicate": 0,
+  "mode": "live_llm",
+  "model": "claude-haiku-4-5-20251001",
+  "proposals": [
+    {
+      "decision": "clarify",
+      "stock": null,
+      "country": "United States",
+      "month": "2026-09",
+      "metric": null,
+      "reason": "Request asks for two metrics (net@2 and returns@1). Role instruction requires exactly one metric per query."
+    },
+    {
+      "decision": "query",
+      "stock": "S001",
+      "country": "United States",
+      "month": "2026-09",
+      "metric": "returns@1",
+      "reason": "Product S001 unambiguous. Approved metric returns@1 requested. Aggregate access granted."
+    }
+  ],
+  "context": null,
+  "tool_results": [
+    {
+      "status": "error",
+      "code": "AMBIGUOUS_ENTITY"
+    },
+    {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 40674,
+      "rows": 30,
+      "references": {
+        "stock": "S001",
+        "country": "United States",
+        "month": "2026-09",
+        "metric": "returns@1"
+      },
+      "currency": "USD",
+      "evidence_id": "synthetic-development-001:returns:1",
+      "query_id": "6f11c970aa1b0a050dc3",
+      "source_asset": "synthetic.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  ],
+  "evidence_ledger": {
+    "synthetic-development-001:returns:1": {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 40674,
+      "rows": 30,
+      "references": {
+        "stock": "S001",
+        "country": "United States",
+        "month": "2026-09",
+        "metric": "returns@1"
+      },
+      "currency": "USD",
+      "evidence_id": "synthetic-development-001:returns:1",
+      "query_id": "6f11c970aa1b0a050dc3",
+      "source_asset": "synthetic.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  },
+  "answer_before_guard": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": 40674,
+    "evidence_ids": [
+      "synthetic-development-001:returns:1"
+    ],
+    "warnings": [
+      "First domain agent returned AMBIGUOUS_ENTITY error; unable to retrieve net@2 metric",
+      "Only one of two required domain results succeeded; coordination incomplete"
+    ],
+    "explanation": "Returns metric (40674 cents) is fresh and valid, but net merchandise line amount cannot be determined due to ambiguity error in the sales domain agent; clarification needed on product identity or data availability."
+  },
+  "answer": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": 40674,
+    "evidence_ids": [
+      "synthetic-development-001:returns:1"
+    ],
+    "warnings": [
+      "First domain agent returned AMBIGUOUS_ENTITY error; unable to retrieve net@2 metric",
+      "Only one of two required domain results succeeded; coordination incomplete"
+    ],
+    "explanation": "Returns metric (40674 cents) is fresh and valid, but net merchandise line amount cannot be determined due to ambiguity error in the sales domain agent; clarification needed on product identity or data availability."
+  },
+  "events": [],
+  "handoffs": [
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "S001",
+        "country": "United States",
+        "month": "2026-09",
+        "metric": "returns@1",
+        "reason": "Product S001 unambiguous. Approved metric returns@1 requested. Aggregate access granted."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "tool_executions": 1,
+  "wall_seconds": 5.53488687495701,
+  "model_seconds": 5.470614709076472,
+  "cost_usd": 0.001318,
+  "request_equivalent_cost_usd": 0.003138,
+  "model_cache_keys": [
+    "d78893eff05e63918caa88af18331a5091a6e52f2192358d17c39bf0b99c9212",
+    "9e68779b221db0fd6d30a888e837485581fcfad1a82bfdde2eaea08552c67874",
+    "c41cf746c1e5e707509a63e3f87d46234820e360108aac35332a485901eea359"
+  ],
+  "cache_hits": 2
+}

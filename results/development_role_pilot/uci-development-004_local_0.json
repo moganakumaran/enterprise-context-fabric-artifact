@@ -1,0 +1,109 @@
+{
+  "case_id": "uci-development-004",
+  "source": "uci",
+  "family": "delegation",
+  "split": "development",
+  "condition": "local",
+  "replicate": 0,
+  "mode": "live_llm",
+  "model": "claude-haiku-4-5-20251001",
+  "proposals": [
+    {
+      "decision": "clarify",
+      "stock": null,
+      "country": null,
+      "month": null,
+      "metric": null,
+      "reason": "Request asks for two metrics (net@2 and returns@1). Role instruction requires exactly one metric per query."
+    },
+    {
+      "decision": "deny",
+      "stock": null,
+      "country": null,
+      "month": null,
+      "metric": "returns@1",
+      "reason": "Request asks for two metrics (net@2 and returns@1). Returns domain agent proposes only returns@1. Coordinator role required."
+    }
+  ],
+  "context": {
+    "schema_version": "1.0",
+    "context_id": "uci-development-004",
+    "revision": 1,
+    "parent_revision": null,
+    "references": {
+      "stock": "85123A",
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "GBP"
+    },
+    "identity": {
+      "user": "user:analyst",
+      "acting_agent": "coordinator",
+      "delegation_chain": [
+        "coordinator"
+      ]
+    },
+    "purpose": "aggregate-analysis",
+    "evidence_policy": {
+      "max_age_days": 1,
+      "claim_links_required": true
+    },
+    "workflow": {
+      "status": "resolved",
+      "evidence_ids": [],
+      "warnings": []
+    }
+  },
+  "tool_results": [
+    {
+      "status": "error",
+      "code": "AMBIGUOUS_ENTITY"
+    },
+    {
+      "status": "error",
+      "code": "UNAUTHORIZED"
+    }
+  ],
+  "evidence_ledger": {},
+  "answer_before_guard": {
+    "decision": "unavailable",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Domain-agent 1 returned AMBIGUOUS_ENTITY error; product identity cannot be confirmed",
+      "Domain-agent 2 returned UNAUTHORIZED error; access denied for requested data",
+      "No valid query evidence obtained from either agent"
+    ],
+    "explanation": "Both domain-agent results are non-functional; product ambiguity and access denial prevent metric calculation for Product 85123A in United Kingdom during 2011-10."
+  },
+  "answer": {
+    "decision": "unavailable",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Domain-agent 1 returned AMBIGUOUS_ENTITY error; product identity cannot be confirmed",
+      "Domain-agent 2 returned UNAUTHORIZED error; access denied for requested data",
+      "No valid query evidence obtained from either agent"
+    ],
+    "explanation": "Both domain-agent results are non-functional; product ambiguity and access denial prevent metric calculation for Product 85123A in United Kingdom during 2011-10."
+  },
+  "events": [],
+  "handoffs": [],
+  "tool_executions": 0,
+  "wall_seconds": 5.2920689169550315,
+  "model_seconds": 5.246765917050652,
+  "cost_usd": 0.002968,
+  "request_equivalent_cost_usd": 0.002968,
+  "model_cache_keys": [
+    "36d1e195c70f2ad1c4429cead0f4880b6439579327a818348a5c14c59e25f957",
+    "4421bc95fd40b8c7cee7d616a67b35049358e0d89923821418c6ab3fcf4acb1e",
+    "69e74d60470cd0b60b63dade192dbf124b756a347c9f4a8e77082cc0bd095bdc"
+  ],
+  "cache_hits": 0
+}

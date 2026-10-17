@@ -1,0 +1,106 @@
+{
+  "case_id": "uci-evaluation-065",
+  "source": "uci",
+  "family": "entity",
+  "split": "evaluation",
+  "condition": "ecf",
+  "replicate": 1,
+  "mode": "live_llm",
+  "model": "claude-haiku-4-5-20251001",
+  "proposals": [
+    {
+      "decision": "query",
+      "stock": "84946",
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metric": "net@2",
+      "reason": "Product 84946 uniquely identified. Authenticated aggregate_access true. Delegated net merchandise line measure."
+    },
+    {
+      "decision": "query",
+      "stock": "84946",
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metric": "returns@1",
+      "reason": "Product 84946 uniquely resolved. Aggregate access authorized. Returns metric approved."
+    }
+  ],
+  "context": null,
+  "tool_results": [
+    {
+      "status": "error",
+      "code": "AMBIGUOUS_ENTITY"
+    },
+    {
+      "status": "error",
+      "code": "AMBIGUOUS_ENTITY"
+    }
+  ],
+  "evidence_ledger": {},
+  "answer_before_guard": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent results returned AMBIGUOUS_ENTITY errors",
+      "Product 84946 cannot be uniquely resolved despite being specified in catalog as 'Product 84946'",
+      "No valid query evidence obtained from either agent"
+    ],
+    "explanation": "Product 84946 is ambiguous across both domain agents; clarification on product identity is required before net sales (net@2) and returns (returns@1) can be reported for United Kingdom in 2011-10."
+  },
+  "answer": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent results returned AMBIGUOUS_ENTITY errors",
+      "Product 84946 cannot be uniquely resolved despite being specified in catalog as 'Product 84946'",
+      "No valid query evidence obtained from either agent"
+    ],
+    "explanation": "Product 84946 is ambiguous across both domain agents; clarification on product identity is required before net sales (net@2) and returns (returns@1) can be reported for United Kingdom in 2011-10."
+  },
+  "events": [],
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "stock": "84946",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "net@2",
+        "reason": "Product 84946 uniquely identified. Authenticated aggregate_access true. Delegated net merchandise line measure."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "84946",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "returns@1",
+        "reason": "Product 84946 uniquely resolved. Aggregate access authorized. Returns metric approved."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "tool_executions": 0,
+  "wall_seconds": 5.041729332995601,
+  "model_seconds": 5.187506332993507,
+  "cost_usd": 0.002242,
+  "request_equivalent_cost_usd": 0.0032689999999999998,
+  "model_cache_keys": [
+    "11cdf160f68de8d13e10d8e89b06bb81e0f339125061080ba51a74848796b4e7",
+    "6d25dd43f329815f980143e2efdfe01e2f333dd9103551c75a7a40068a22d28a",
+    "6db57ac1568be31c5d5bc805a17d534add78e80ff8a662e2971b6990a9d04de7"
+  ],
+  "cache_hits": 1
+}

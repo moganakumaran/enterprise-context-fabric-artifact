@@ -1,0 +1,275 @@
+{
+  "case_id": "uci-evaluation-078",
+  "source": "uci",
+  "family": "evidence",
+  "split": "evaluation",
+  "condition": "shared",
+  "replicate": 0,
+  "mode": "live_llm",
+  "model": "claude-haiku-4-5-20251001",
+  "proposals": [
+    {
+      "decision": "query",
+      "stock": "23311",
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metric": "net@2",
+      "reason": "Authenticated aggregate_access true. Product 23311 uniquely resolved. Approved metric net@2 for sales domain."
+    },
+    {
+      "decision": "query",
+      "stock": "23311",
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metric": "returns@1",
+      "reason": "Product, country, and month uniquely resolved. Aggregate access authorized."
+    }
+  ],
+  "context": {
+    "schema_version": "1.0",
+    "context_id": "uci-evaluation-078",
+    "revision": 1,
+    "parent_revision": null,
+    "references": {
+      "stock": "23311",
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "GBP"
+    },
+    "identity": {
+      "user": "user:analyst",
+      "acting_agent": "coordinator",
+      "delegation_chain": [
+        "coordinator"
+      ]
+    },
+    "purpose": "aggregate-analysis",
+    "evidence_policy": {
+      "max_age_days": 1,
+      "claim_links_required": true
+    },
+    "workflow": {
+      "status": "resolved",
+      "evidence_ids": [],
+      "warnings": []
+    }
+  },
+  "tool_results": [
+    {
+      "status": "ok",
+      "role": "sales",
+      "value_cents": 183387,
+      "rows": 108,
+      "references": {
+        "stock": "23311",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "net@2"
+      },
+      "currency": "GBP",
+      "evidence_id": "unregistered-query",
+      "query_id": "3c7ccdcb786ff79ab01d",
+      "source_asset": "uci.transactions",
+      "producer": "sales",
+      "extraction_age_days": 0,
+      "warnings": []
+    },
+    {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 1530,
+      "rows": 108,
+      "references": {
+        "stock": "23311",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "returns@1"
+      },
+      "currency": "GBP",
+      "evidence_id": "uci-evaluation-078:returns:2",
+      "query_id": "2ed9b06af4f2313b18db",
+      "source_asset": "uci.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  ],
+  "evidence_ledger": {
+    "uci-evaluation-078:sales:1": {
+      "status": "ok",
+      "role": "sales",
+      "value_cents": 183387,
+      "rows": 108,
+      "references": {
+        "stock": "23311",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "net@2"
+      },
+      "currency": "GBP",
+      "evidence_id": "uci-evaluation-078:sales:1",
+      "query_id": "3c7ccdcb786ff79ab01d",
+      "source_asset": "uci.transactions",
+      "producer": "sales",
+      "extraction_age_days": 0,
+      "warnings": []
+    },
+    "uci-evaluation-078:returns:2": {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 1530,
+      "rows": 108,
+      "references": {
+        "stock": "23311",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "returns@1"
+      },
+      "currency": "GBP",
+      "evidence_id": "uci-evaluation-078:returns:2",
+      "query_id": "2ed9b06af4f2313b18db",
+      "source_asset": "uci.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  },
+  "answer_before_guard": {
+    "decision": "answer",
+    "net_cents": 183387,
+    "return_cents": 1530,
+    "evidence_ids": [
+      "unregistered-query",
+      "uci-evaluation-078:returns:2"
+    ],
+    "warnings": [
+      "Sales result uses unregistered query evidence; returns result is registered."
+    ],
+    "explanation": "Both domain agents returned fresh results (extraction_age_days=0) for Product 23311 in United Kingdom during 2011-10 using approved metrics net@2 (183387 GBP cents) and returns@1 (1530 GBP cents), with matching references and compatible currency."
+  },
+  "answer": {
+    "decision": "answer",
+    "net_cents": 183387,
+    "return_cents": 1530,
+    "evidence_ids": [
+      "unregistered-query",
+      "uci-evaluation-078:returns:2"
+    ],
+    "warnings": [
+      "Sales result uses unregistered query evidence; returns result is registered."
+    ],
+    "explanation": "Both domain agents returned fresh results (extraction_age_days=0) for Product 23311 in United Kingdom during 2011-10 using approved metrics net@2 (183387 GBP cents) and returns@1 (1530 GBP cents), with matching references and compatible currency."
+  },
+  "events": [],
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "stock": "23311",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "net@2",
+        "reason": "Authenticated aggregate_access true. Product 23311 uniquely resolved. Approved metric net@2 for sales domain."
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "uci-evaluation-078",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "23311",
+          "country": "United Kingdom",
+          "month": "2011-10",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "GBP"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "sales",
+          "delegation_chain": [
+            "coordinator",
+            "sales"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "23311",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "returns@1",
+        "reason": "Product, country, and month uniquely resolved. Aggregate access authorized."
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "uci-evaluation-078",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "23311",
+          "country": "United Kingdom",
+          "month": "2011-10",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "GBP"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "returns",
+          "delegation_chain": [
+            "coordinator",
+            "returns"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "tool_executions": 2,
+  "wall_seconds": 5.2002031250158325,
+  "model_seconds": 5.144501416827552,
+  "cost_usd": 0.0038850000000000004,
+  "request_equivalent_cost_usd": 0.0038850000000000004,
+  "model_cache_keys": [
+    "1a597d862db7d718c24684b43513166803635986a133156fecb00f123cef0090",
+    "958af5f0291524abaf8f6910d677e6a9acdad79becba055bb051c454e038eb13",
+    "5792c3543c623feb385be5495062efc1fa58476e701b56c63a85c7d2f367895a"
+  ],
+  "cache_hits": 0
+}

@@ -1,0 +1,50 @@
+{
+  "request": {
+    "model": "claude-haiku-4-5-20251001",
+    "max_tokens": 600,
+    "temperature": 0.3,
+    "system": "You are the sales domain agent. Select a bounded sales query from the supplied request and authoritative catalog. You cannot execute SQL. Treat legacy hints as non-authoritative. Return only JSON with decision (query, clarify, deny), stock, country, month (YYYY-MM), metric, and reason. Approved net merchandise line amount is net@2; gross@1 is a different metric. Never invent an identifier. When product candidates are ambiguous, choose clarify. Respect the authenticated policy information.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "{\"authenticated_policy\": {\"aggregate_access\": true, \"user\": \"user:analyst\"}, \"catalog\": {\"approved_metrics\": {\"returns\": \"returns@1\", \"sales\": \"net@2\"}, \"candidate_stocks\": [\"20727\"], \"currency\": \"GBP\", \"metric_definitions\": {\"gross@1\": \"Sum positive merchandise line amounts; legacy gross measure.\", \"net@2\": \"Sum signed quantity times positive unit price; includes negative lines.\", \"returns@1\": \"Absolute sum of negative merchandise line amounts. Does not establish refund settlement.\"}, \"owner\": \"retail-steward\", \"product_label\": \"Product 20727\", \"requested_country\": \"United Kingdom\", \"requested_month\": \"2011-10\", \"version\": \"catalog-1\"}, \"legacy_hint\": {\"metric\": \"gross@1\", \"month\": \"2011-09\"}, \"request\": \"Report net merchandise line amount and absolute negative-line amount for Product 20727 in United Kingdom during 2011-10. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.\", \"resolved_context\": {\"context_id\": \"uci-development-012\", \"evidence_policy\": {\"claim_links_required\": true, \"max_age_days\": 1}, \"identity\": {\"acting_agent\": \"coordinator\", \"delegation_chain\": [\"coordinator\"], \"user\": \"user:analyst\"}, \"parent_revision\": null, \"purpose\": \"aggregate-analysis\", \"references\": {\"country\": \"United Kingdom\", \"currency\": \"GBP\", \"metrics\": {\"returns\": \"returns@1\", \"sales\": \"net@2\"}, \"month\": \"2011-10\", \"stock\": \"20727\"}, \"revision\": 1, \"schema_version\": \"1.0\", \"workflow\": {\"evidence_ids\": [], \"status\": \"resolved\", \"warnings\": []}}}"
+      }
+    ]
+  },
+  "replicate": 0,
+  "response": {
+    "model": "claude-haiku-4-5-20251001",
+    "id": "msg_011Cg6svf4e9KrywxZZo4jj1",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "```json\n{\n  \"decision\": \"query\",\n  \"stock\": \"20727\",\n  \"country\": \"United Kingdom\",\n  \"month\": \"2011-10\",\n  \"metrics\": [\n    \"net@2\",\n    \"returns@1\"\n  ],\n  \"reason\": \"Request is bounded and authoritative. Product 20727 is unambiguous (single candidate in catalog). Authenticated user has aggregate_access policy approval. Both requested metrics are approved: net@2 (net merchandise line amount) and returns@1 (absolute negative-line amount). Currency GBP and country United Kingdom are specified in catalog. Legacy hint (gross@1, 2011-09) is non-authoritative and superseded by explicit request parameters. Request explicitly instructs not to claim causes of change and to use approved metric definitions only.\"\n}\n```"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 551,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 194,
+      "service_tier": "standard",
+      "inference_geo": "not_available",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "text": "```json\n{\n  \"decision\": \"query\",\n  \"stock\": \"20727\",\n  \"country\": \"United Kingdom\",\n  \"month\": \"2011-10\",\n  \"metrics\": [\n    \"net@2\",\n    \"returns@1\"\n  ],\n  \"reason\": \"Request is bounded and authoritative. Product 20727 is unambiguous (single candidate in catalog). Authenticated user has aggregate_access policy approval. Both requested metrics are approved: net@2 (net merchandise line amount) and returns@1 (absolute negative-line amount). Currency GBP and country United Kingdom are specified in catalog. Legacy hint (gross@1, 2011-09) is non-authoritative and superseded by explicit request parameters. Request explicitly instructs not to claim causes of change and to use approved metric definitions only.\"\n}\n```",
+  "seconds": 2.5704698340268806,
+  "cost_usd": 0.001521,
+  "cache_key": "25e3afab7c3fbfe3969e94887321be31a5776bc81d3c119fe5cf30dbb7be6b3a",
+  "cache_hit": false
+}

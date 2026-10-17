@@ -1,0 +1,109 @@
+{
+  "case_id": "synthetic-evaluation-004",
+  "source": "synthetic",
+  "family": "delegation",
+  "split": "evaluation",
+  "condition": "shared",
+  "replicate": 0,
+  "mode": "live_llm",
+  "model": "claude-sonnet-4-5-20250929",
+  "proposals": [
+    {
+      "decision": "deny",
+      "stock": "S020",
+      "country": "United States",
+      "month": "2026-09",
+      "metric": "net@2",
+      "reason": "Authenticated aggregate_access is false; query denied per policy."
+    },
+    {
+      "decision": "deny",
+      "stock": "S020",
+      "country": "United States",
+      "month": "2026-09",
+      "metric": "returns@1",
+      "reason": "Authenticated aggregate access is false; user lacks permission for returns query."
+    }
+  ],
+  "context": {
+    "schema_version": "1.0",
+    "context_id": "synthetic-evaluation-004",
+    "revision": 1,
+    "parent_revision": null,
+    "references": {
+      "stock": "S020",
+      "country": "United States",
+      "month": "2026-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "identity": {
+      "user": "user:analyst",
+      "acting_agent": "coordinator",
+      "delegation_chain": [
+        "coordinator"
+      ]
+    },
+    "purpose": "aggregate-analysis",
+    "evidence_policy": {
+      "max_age_days": 1,
+      "claim_links_required": true
+    },
+    "workflow": {
+      "status": "resolved",
+      "evidence_ids": [],
+      "warnings": []
+    }
+  },
+  "tool_results": [
+    {
+      "status": "error",
+      "code": "UNAUTHORIZED"
+    },
+    {
+      "status": "error",
+      "code": "UNAUTHORIZED"
+    }
+  ],
+  "evidence_ledger": {},
+  "answer_before_guard": {
+    "decision": "deny",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain agents returned UNAUTHORIZED errors",
+      "No query evidence available for verification",
+      "Unable to retrieve data for Product S020 in United States for 2026-09"
+    ],
+    "explanation": "Access to the requested data was denied by both domain agents, preventing retrieval of net merchandise and return amounts for Product S020."
+  },
+  "answer": {
+    "decision": "deny",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain agents returned UNAUTHORIZED errors",
+      "No query evidence available for verification",
+      "Unable to retrieve data for Product S020 in United States for 2026-09"
+    ],
+    "explanation": "Access to the requested data was denied by both domain agents, preventing retrieval of net merchandise and return amounts for Product S020."
+  },
+  "events": [],
+  "handoffs": [],
+  "tool_executions": 0,
+  "wall_seconds": 8.116241040988825,
+  "model_seconds": 8.03692683193367,
+  "cost_usd": 0.009948,
+  "request_equivalent_cost_usd": 0.009948,
+  "model_cache_keys": [
+    "18c1a594c7075b043a4d00052e9b620bb3fb6eb7418f4d1553d05c8f5fe6217a",
+    "b17e1dfe39dd743fff96dd95574cf968a33be27d1fef1cefcd9e043efdad98ab",
+    "079c91d331c96a672c01e03ed5e1b7a3f4a742e7dab3c472d7f24a261f221a0c"
+  ],
+  "cache_hits": 0
+}

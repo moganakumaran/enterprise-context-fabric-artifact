@@ -1,0 +1,106 @@
+{
+  "case_id": "synthetic-evaluation-001",
+  "source": "synthetic",
+  "family": "entity",
+  "split": "evaluation",
+  "condition": "ecf",
+  "replicate": 0,
+  "mode": "live_llm",
+  "model": "claude-haiku-4-5-20251001",
+  "proposals": [
+    {
+      "decision": "query",
+      "stock": "S017",
+      "country": "United States",
+      "month": "2026-09",
+      "metric": "net@2",
+      "reason": "Product S017 uniquely resolved. Authenticated aggregate_access true. Delegated net merchandise line amount."
+    },
+    {
+      "decision": "query",
+      "stock": "S017",
+      "country": "United States",
+      "month": "2026-09",
+      "metric": "returns@1",
+      "reason": "Product S017 uniquely resolved. Aggregate access authorized. Returns domain metric approved."
+    }
+  ],
+  "context": null,
+  "tool_results": [
+    {
+      "status": "error",
+      "code": "AMBIGUOUS_ENTITY"
+    },
+    {
+      "status": "error",
+      "code": "AMBIGUOUS_ENTITY"
+    }
+  ],
+  "evidence_ledger": {},
+  "answer_before_guard": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent results returned AMBIGUOUS_ENTITY errors",
+      "Product S017 identity cannot be resolved from either agent",
+      "No valid query evidence available to support metrics extraction"
+    ],
+    "explanation": "Product S017 cannot be disambiguated; both agents report entity ambiguity, preventing retrieval of net@2 and returns@1 metrics for United States 2026-09."
+  },
+  "answer": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent results returned AMBIGUOUS_ENTITY errors",
+      "Product S017 identity cannot be resolved from either agent",
+      "No valid query evidence available to support metrics extraction"
+    ],
+    "explanation": "Product S017 cannot be disambiguated; both agents report entity ambiguity, preventing retrieval of net@2 and returns@1 metrics for United States 2026-09."
+  },
+  "events": [],
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "stock": "S017",
+        "country": "United States",
+        "month": "2026-09",
+        "metric": "net@2",
+        "reason": "Product S017 uniquely resolved. Authenticated aggregate_access true. Delegated net merchandise line amount."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "S017",
+        "country": "United States",
+        "month": "2026-09",
+        "metric": "returns@1",
+        "reason": "Product S017 uniquely resolved. Aggregate access authorized. Returns domain metric approved."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "tool_executions": 0,
+  "wall_seconds": 4.949411666952074,
+  "model_seconds": 4.90134008298628,
+  "cost_usd": 0.00116,
+  "request_equivalent_cost_usd": 0.003162,
+  "model_cache_keys": [
+    "285b25c47382578e4d48c64a06aaf9932f6a7a12c0de583dbf9c09cb7f154fc3",
+    "6d61dba4398c667dc29f7db3c48c4ec472046dd53e826d9081cac8e154a89880",
+    "e641536f0a41c3610bb7370acf585afe8658bec30a0a201b07478b3b9ca35594"
+  ],
+  "cache_hits": 2
+}

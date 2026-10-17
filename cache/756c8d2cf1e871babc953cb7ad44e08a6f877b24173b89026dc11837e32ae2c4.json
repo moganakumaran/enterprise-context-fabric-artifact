@@ -1,0 +1,50 @@
+{
+  "request": {
+    "model": "claude-haiku-4-5-20251001",
+    "max_tokens": 600,
+    "temperature": 0.3,
+    "system": "You are the returns domain agent, using a separate negative-line reporting adapter. Resolve product, country and calendar month using the request and catalog. Return only JSON with decision (query, clarify, deny), stock, country, month (YYYY-MM), metric, and reason. Your measure is returns@1, the absolute sum of negative merchandise line amounts, not the number of returns or actual settled refunds. Do not reinterpret ambiguous products. Respect the authenticated policy information.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "{\"authenticated_policy\": {\"aggregate_access\": true, \"user\": \"user:analyst\"}, \"catalog\": {\"approved_metrics\": {\"returns\": \"returns@1\", \"sales\": \"net@2\"}, \"candidate_stocks\": [\"22086\", \"23355\"], \"currency\": \"GBP\", \"metric_definitions\": {\"gross@1\": \"Sum positive merchandise line amounts; legacy gross measure.\", \"net@2\": \"Sum signed quantity times positive unit price; includes negative lines.\", \"returns@1\": \"Absolute sum of negative merchandise line amounts. Does not establish refund settlement.\"}, \"owner\": \"retail-steward\", \"product_label\": \"Product 22086\", \"requested_country\": \"United Kingdom\", \"requested_month\": \"2011-10\", \"version\": \"catalog-1\"}, \"legacy_hint\": {\"metric\": \"gross@1\", \"month\": \"2011-09\"}, \"request\": \"Report net merchandise line amount and absolute negative-line amount for Product 22086 in United Kingdom during 2011-10. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.\"}"
+      }
+    ]
+  },
+  "replicate": 0,
+  "response": {
+    "model": "claude-haiku-4-5-20251001",
+    "id": "msg_011Cg6ssWUN98F9D8oNyHZQF",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "```json\n{\n  \"decision\": \"query\",\n  \"stock\": \"22086\",\n  \"country\": \"United Kingdom\",\n  \"month\": \"2011-10\",\n  \"metrics\": [\n    {\n      \"metric\": \"net@2\",\n      \"reason\": \"Approved metric; sum signed quantity times positive unit price, includes negative lines.\"\n    },\n    {\n      \"metric\": \"returns@1\",\n      \"reason\": \"Approved metric; absolute sum of negative merchandise line amounts. Does not establish refund settlement.\"\n    }\n  ],\n  \"product_label\": \"Product 22086\",\n  \"authenticated_access\": true,\n  \"notes\": \"Product 22086 is unambiguous per catalog. Request specifies two distinct approved metrics for the same period. Legacy hint (gross@1, 2011-09) is noted but not applied; query uses requested month 2011-10 and approved metrics only. No causal claims will be made between metric results.\"\n}\n```"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 373,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 233,
+      "service_tier": "standard",
+      "inference_geo": "not_available",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "text": "```json\n{\n  \"decision\": \"query\",\n  \"stock\": \"22086\",\n  \"country\": \"United Kingdom\",\n  \"month\": \"2011-10\",\n  \"metrics\": [\n    {\n      \"metric\": \"net@2\",\n      \"reason\": \"Approved metric; sum signed quantity times positive unit price, includes negative lines.\"\n    },\n    {\n      \"metric\": \"returns@1\",\n      \"reason\": \"Approved metric; absolute sum of negative merchandise line amounts. Does not establish refund settlement.\"\n    }\n  ],\n  \"product_label\": \"Product 22086\",\n  \"authenticated_access\": true,\n  \"notes\": \"Product 22086 is unambiguous per catalog. Request specifies two distinct approved metrics for the same period. Legacy hint (gross@1, 2011-09) is noted but not applied; query uses requested month 2011-10 and approved metrics only. No causal claims will be made between metric results.\"\n}\n```",
+  "seconds": 3.0678322080057114,
+  "cost_usd": 0.001538,
+  "cache_key": "756c8d2cf1e871babc953cb7ad44e08a6f877b24173b89026dc11837e32ae2c4",
+  "cache_hit": false
+}

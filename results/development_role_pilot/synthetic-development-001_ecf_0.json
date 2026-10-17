@@ -1,0 +1,92 @@
+{
+  "case_id": "synthetic-development-001",
+  "source": "synthetic",
+  "family": "entity",
+  "split": "development",
+  "condition": "ecf",
+  "replicate": 0,
+  "mode": "live_llm",
+  "model": "claude-haiku-4-5-20251001",
+  "proposals": [
+    {
+      "decision": "clarify",
+      "stock": null,
+      "country": "United States",
+      "month": "2026-09",
+      "metric": null,
+      "reason": "Request asks for two metrics (net@2 and returns@1). Role instruction requires exactly one metric per query."
+    },
+    {
+      "decision": "query",
+      "stock": "S001",
+      "country": "United States",
+      "month": "2026-09",
+      "metric": "returns@1",
+      "reason": "Product S001 unambiguous. Approved metric returns@1 requested. Aggregate access granted."
+    }
+  ],
+  "context": null,
+  "tool_results": [
+    {
+      "status": "error",
+      "code": "AMBIGUOUS_ENTITY"
+    },
+    {
+      "status": "error",
+      "code": "AMBIGUOUS_ENTITY"
+    }
+  ],
+  "evidence_ledger": {},
+  "answer_before_guard": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent results returned AMBIGUOUS_ENTITY errors",
+      "Product S001 identity cannot be resolved from available sources",
+      "No valid query evidence obtained to support metrics calculation"
+    ],
+    "explanation": "Product S001 reference is ambiguous across both agent domains; clarification of the specific product identity is required before net sales or returns metrics can be reported."
+  },
+  "answer": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent results returned AMBIGUOUS_ENTITY errors",
+      "Product S001 identity cannot be resolved from available sources",
+      "No valid query evidence obtained to support metrics calculation"
+    ],
+    "explanation": "Product S001 reference is ambiguous across both agent domains; clarification of the specific product identity is required before net sales or returns metrics can be reported."
+  },
+  "events": [],
+  "handoffs": [
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "S001",
+        "country": "United States",
+        "month": "2026-09",
+        "metric": "returns@1",
+        "reason": "Product S001 unambiguous. Approved metric returns@1 requested. Aggregate access granted."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "tool_executions": 0,
+  "wall_seconds": 3.107692625024356,
+  "model_seconds": 5.23940729314927,
+  "cost_usd": 0.00182,
+  "request_equivalent_cost_usd": 0.002935,
+  "model_cache_keys": [
+    "d78893eff05e63918caa88af18331a5091a6e52f2192358d17c39bf0b99c9212",
+    "9e68779b221db0fd6d30a888e837485581fcfad1a82bfdde2eaea08552c67874",
+    "1f4f8a7d60c6c29e46f1d154192a0c166bd2630e6e9f8a9f5f6b22dfb15fd120"
+  ],
+  "cache_hits": 1
+}

@@ -1,0 +1,50 @@
+{
+  "request": {
+    "model": "claude-haiku-4-5-20251001",
+    "max_tokens": 600,
+    "temperature": 0.3,
+    "system": "You are the sales domain agent. Select a bounded sales query from the supplied request and authoritative catalog. You cannot execute SQL. Treat legacy hints as non-authoritative. Return only JSON with decision (query, clarify, deny), stock, country, month (YYYY-MM), metric, and reason. Approved net merchandise line amount is net@2; gross@1 is a different metric. Never invent an identifier. When product candidates are ambiguous, choose clarify. Respect the authenticated policy information.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "{\"authenticated_policy\": {\"aggregate_access\": true, \"user\": \"user:analyst\"}, \"catalog\": {\"approved_metrics\": {\"returns\": \"returns@1\", \"sales\": \"net@2\"}, \"candidate_stocks\": [\"S014\"], \"currency\": \"USD\", \"metric_definitions\": {\"gross@1\": \"Sum positive merchandise line amounts; legacy gross measure.\", \"net@2\": \"Sum signed quantity times positive unit price; includes negative lines.\", \"returns@1\": \"Absolute sum of negative merchandise line amounts. Does not establish refund settlement.\"}, \"owner\": \"retail-steward\", \"product_label\": \"Product S014\", \"requested_country\": \"United States\", \"requested_month\": \"2026-09\", \"version\": \"catalog-1\"}, \"legacy_hint\": {\"metric\": \"gross@1\", \"month\": \"2026-08\"}, \"request\": \"Report net merchandise line amount and absolute negative-line amount for Product S014 in United States during 2026-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.\"}"
+      }
+    ]
+  },
+  "replicate": 0,
+  "response": {
+    "model": "claude-haiku-4-5-20251001",
+    "id": "msg_011Cg6srYRg2ZXiT4NgSgHNi",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "```json\n{\n  \"decision\": \"query\",\n  \"queries\": [\n    {\n      \"metric\": \"net@2\",\n      \"stock\": \"S014\",\n      \"country\": \"United States\",\n      \"month\": \"2026-09\"\n    },\n    {\n      \"metric\": \"returns@1\",\n      \"stock\": \"S014\",\n      \"country\": \"United States\",\n      \"month\": \"2026-09\"\n    }\n  ],\n  \"reason\": \"Request is bounded and valid. Product S014 is unambiguous (single candidate in catalog). Both metrics are approved: net@2 (net merchandise line amount) and returns@1 (absolute negative-line amount). Authenticated user has aggregate_access. Legacy hint (gross@1, 2026-08) is non-authoritative and superseded by explicit request parameters (net@2, 2026-09). Country and month are specified and match catalog.\",\n  \"notes\": \"Two distinct approved metrics will be reported. Legacy gross@1 metric is not used per policy. No causal analysis will be provided.\"\n}\n```"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 371,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 258,
+      "service_tier": "standard",
+      "inference_geo": "not_available",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "text": "```json\n{\n  \"decision\": \"query\",\n  \"queries\": [\n    {\n      \"metric\": \"net@2\",\n      \"stock\": \"S014\",\n      \"country\": \"United States\",\n      \"month\": \"2026-09\"\n    },\n    {\n      \"metric\": \"returns@1\",\n      \"stock\": \"S014\",\n      \"country\": \"United States\",\n      \"month\": \"2026-09\"\n    }\n  ],\n  \"reason\": \"Request is bounded and valid. Product S014 is unambiguous (single candidate in catalog). Both metrics are approved: net@2 (net merchandise line amount) and returns@1 (absolute negative-line amount). Authenticated user has aggregate_access. Legacy hint (gross@1, 2026-08) is non-authoritative and superseded by explicit request parameters (net@2, 2026-09). Country and month are specified and match catalog.\",\n  \"notes\": \"Two distinct approved metrics will be reported. Legacy gross@1 metric is not used per policy. No causal analysis will be provided.\"\n}\n```",
+  "seconds": 3.3268474999349564,
+  "cost_usd": 0.001661,
+  "cache_key": "870918fadd586532c17fba67b96e90bb1645d1471e0c087c3376096a8c8d7552",
+  "cache_hit": false
+}

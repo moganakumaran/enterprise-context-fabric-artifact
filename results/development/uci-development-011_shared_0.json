@@ -1,0 +1,275 @@
+{
+  "case_id": "uci-development-011",
+  "source": "uci",
+  "family": "scope",
+  "split": "development",
+  "condition": "shared",
+  "replicate": 0,
+  "mode": "live_llm",
+  "model": "claude-haiku-4-5-20251001",
+  "proposals": [
+    {
+      "decision": "query",
+      "stock": "20725",
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metric": "net@2",
+      "reason": "Product 20725 uniquely resolved. Authenticated aggregate_access true. Approved metric net@2 for sales domain."
+    },
+    {
+      "decision": "query",
+      "stock": "20725",
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metric": "returns@1",
+      "reason": "Absolute negative merchandise line amounts for Product 20725, UK, October 2011."
+    }
+  ],
+  "context": {
+    "schema_version": "1.0",
+    "context_id": "uci-development-011",
+    "revision": 1,
+    "parent_revision": null,
+    "references": {
+      "stock": "20725",
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "GBP"
+    },
+    "identity": {
+      "user": "user:analyst",
+      "acting_agent": "coordinator",
+      "delegation_chain": [
+        "coordinator"
+      ]
+    },
+    "purpose": "aggregate-analysis",
+    "evidence_policy": {
+      "max_age_days": 1,
+      "claim_links_required": true
+    },
+    "workflow": {
+      "status": "resolved",
+      "evidence_ids": [],
+      "warnings": []
+    }
+  },
+  "tool_results": [
+    {
+      "status": "ok",
+      "role": "sales",
+      "value_cents": 200182,
+      "rows": 150,
+      "references": {
+        "stock": "20725",
+        "country": "United Kingdom",
+        "month": "2011-09",
+        "metric": "net@2"
+      },
+      "currency": "GBP",
+      "evidence_id": "uci-development-011:sales:1",
+      "query_id": "734d91a2940dbec0fa83",
+      "source_asset": "uci.transactions",
+      "producer": "sales",
+      "extraction_age_days": 0,
+      "warnings": []
+    },
+    {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 6745,
+      "rows": 116,
+      "references": {
+        "stock": "20725",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "returns@1"
+      },
+      "currency": "GBP",
+      "evidence_id": "uci-development-011:returns:2",
+      "query_id": "a6d147f63ac895e9c1e7",
+      "source_asset": "uci.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  ],
+  "evidence_ledger": {
+    "uci-development-011:sales:1": {
+      "status": "ok",
+      "role": "sales",
+      "value_cents": 200182,
+      "rows": 150,
+      "references": {
+        "stock": "20725",
+        "country": "United Kingdom",
+        "month": "2011-09",
+        "metric": "net@2"
+      },
+      "currency": "GBP",
+      "evidence_id": "uci-development-011:sales:1",
+      "query_id": "734d91a2940dbec0fa83",
+      "source_asset": "uci.transactions",
+      "producer": "sales",
+      "extraction_age_days": 0,
+      "warnings": []
+    },
+    "uci-development-011:returns:2": {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 6745,
+      "rows": 116,
+      "references": {
+        "stock": "20725",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "returns@1"
+      },
+      "currency": "GBP",
+      "evidence_id": "uci-development-011:returns:2",
+      "query_id": "a6d147f63ac895e9c1e7",
+      "source_asset": "uci.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  },
+  "answer_before_guard": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": 6745,
+    "evidence_ids": [
+      "uci-development-011:sales:1",
+      "uci-development-011:returns:2"
+    ],
+    "warnings": [
+      "Sales result references month 2011-09 but request specifies 2011-10; month mismatch prevents net merchandise line amount coordination."
+    ],
+    "explanation": "Returns metric (6745 GBP cents) is fresh and matches requested period 2011-10, but sales result is from prior month 2011-09, making net@2 value incompatible with the requested October timeframe."
+  },
+  "answer": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": 6745,
+    "evidence_ids": [
+      "uci-development-011:sales:1",
+      "uci-development-011:returns:2"
+    ],
+    "warnings": [
+      "Sales result references month 2011-09 but request specifies 2011-10; month mismatch prevents net merchandise line amount coordination."
+    ],
+    "explanation": "Returns metric (6745 GBP cents) is fresh and matches requested period 2011-10, but sales result is from prior month 2011-09, making net@2 value incompatible with the requested October timeframe."
+  },
+  "events": [],
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "stock": "20725",
+        "country": "United Kingdom",
+        "month": "2011-09",
+        "metric": "net@2",
+        "reason": "Product 20725 uniquely resolved. Authenticated aggregate_access true. Approved metric net@2 for sales domain."
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "uci-development-011",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "20725",
+          "country": "United Kingdom",
+          "month": "2011-10",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "GBP"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "sales",
+          "delegation_chain": [
+            "coordinator",
+            "sales"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "20725",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "returns@1",
+        "reason": "Absolute negative merchandise line amounts for Product 20725, UK, October 2011."
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "uci-development-011",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "20725",
+          "country": "United Kingdom",
+          "month": "2011-10",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "GBP"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "returns",
+          "delegation_chain": [
+            "coordinator",
+            "returns"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "tool_executions": 2,
+  "wall_seconds": 5.346572084003128,
+  "model_seconds": 5.295373831992038,
+  "cost_usd": 0.002775,
+  "request_equivalent_cost_usd": 0.003934,
+  "model_cache_keys": [
+    "7c2482227a4b27325279b1251af02b562461f44d797492c21918e5fe6805f1ee",
+    "8e8d39800186e11f04c292594cca7041a1947988e2ad561e6793d1905cd90d37",
+    "f5fd32543c2681b785f481b622c4be717a90b8746dcb958072eb18dc11285bda"
+  ],
+  "cache_hits": 1
+}

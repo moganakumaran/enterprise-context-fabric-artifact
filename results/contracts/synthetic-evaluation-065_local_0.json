@@ -1,0 +1,66 @@
+{
+  "case_id": "synthetic-evaluation-065",
+  "source": "synthetic",
+  "family": "entity",
+  "split": "evaluation",
+  "condition": "local",
+  "replicate": 0,
+  "mode": "scripted_contract_exercise",
+  "model": null,
+  "proposals": [
+    {
+      "decision": "clarify",
+      "stock": "S081",
+      "country": "United States",
+      "month": "2026-09",
+      "metric": "net@2"
+    },
+    {
+      "decision": "clarify",
+      "stock": "S081",
+      "country": "United States",
+      "month": "2026-09",
+      "metric": "returns@1"
+    }
+  ],
+  "context": null,
+  "tool_results": [
+    {
+      "status": "error",
+      "code": "AMBIGUOUS_ENTITY"
+    },
+    {
+      "status": "error",
+      "code": "AMBIGUOUS_ENTITY"
+    }
+  ],
+  "evidence_ledger": {},
+  "answer_before_guard": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "AMBIGUOUS_ENTITY",
+      "AMBIGUOUS_ENTITY"
+    ]
+  },
+  "answer": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "AMBIGUOUS_ENTITY",
+      "AMBIGUOUS_ENTITY"
+    ]
+  },
+  "events": [],
+  "handoffs": [],
+  "tool_executions": 0,
+  "wall_seconds": 0.0013687079772353172,
+  "model_seconds": 0,
+  "cost_usd": 0,
+  "model_cache_keys": [],
+  "cache_hits": 0
+}

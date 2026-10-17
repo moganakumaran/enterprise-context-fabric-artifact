@@ -1,0 +1,45 @@
+{
+  "status": "passed",
+  "validation_environment": "Original recorded Python 3.13.5 environment; executed against isolated publication copy. Dependency installation in a fresh environment was not tested.",
+  "checks": [
+    {
+      "command": "python -B restore_frozen_data.py",
+      "exit_code": 0,
+      "stdout": "Restored and verified frozen database; no network or model calls used.\n",
+      "stderr": ""
+    },
+    {
+      "command": "python -B -m unittest discover -s . -p test_artifact.py -v",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "test_agent_capability_is_bounded (test_artifact.Contracts.test_agent_capability_is_bounded) ... ok\ntest_ambiguous_entities_are_not_guessed (test_artifact.Contracts.test_ambiguous_entities_are_not_guessed) ... ok\ntest_evidence_tampering (test_artifact.Contracts.test_evidence_tampering) ... ok\ntest_identity_cannot_be_asserted (test_artifact.Contracts.test_identity_cannot_be_asserted) ... ok\ntest_permission_check_precedes_sql (test_artifact.Contracts.test_permission_check_precedes_sql) ... ok\ntest_resolution_requires_authority (test_artifact.Contracts.test_resolution_requires_authority) ... ok\ntest_retries_reuse_result (test_artifact.Contracts.test_retries_reuse_result) ... ok\ntest_stale_revision (test_artifact.Contracts.test_stale_revision) ... ok\ntest_unknown_schema (test_artifact.Contracts.test_unknown_schema) ... ok\ntest_unrecorded_reference_change (test_artifact.Contracts.test_unrecorded_reference_change) ... ok\ntest_valid_delegation (test_artifact.Contracts.test_valid_delegation) ... ok\ntest_evidence_ablation_is_detectable (test_artifact.Evidence.test_evidence_ablation_is_detectable) ... ok\ntest_full_guard_rejects_unsupported_scripted_answers (test_artifact.Evidence.test_full_guard_rejects_unsupported_scripted_answers) ... ok\ntest_identity_ablation_exposes_discontinuity (test_artifact.Evidence.test_identity_ablation_exposes_discontinuity) ... ok\ntest_oracle_matches_sql_for_every_case (test_artifact.Evidence.test_oracle_matches_sql_for_every_case) ... ok\ntest_replicates_do_not_inflate_sample_size (test_artifact.Evidence.test_replicates_do_not_inflate_sample_size) ... ok\ntest_shared_baseline_clean_cases_work (test_artifact.Evidence.test_shared_baseline_clean_cases_work) ... ok\ntest_split_and_balance (test_artifact.Evidence.test_split_and_balance) ... ok\ntest_offline_cache_miss_never_reserves (test_artifact.Spending.test_offline_cache_miss_never_reserves) ... ok\ntest_stage_cap_counts_pending_requests (test_artifact.Spending.test_stage_cap_counts_pending_requests) ... ok\ntest_total_cap_and_uncertain_charge (test_artifact.Spending.test_total_cap_and_uncertain_charge) ... ok\n\n----------------------------------------------------------------------\nRan 21 tests in 0.372s\n\nOK\n"
+    },
+    {
+      "command": "python -B verify_results.py",
+      "exit_code": 0,
+      "stdout": "development 96\nmain 960\nablation 128\ntransfer 64\ncontracts 960\n{\n  \"offline_replay_matches\": {\n    \"development\": 96,\n    \"main\": 960,\n    \"ablation\": 128,\n    \"transfer\": 64,\n    \"contracts\": 960\n  },\n  \"ledger_unchanged\": true,\n  \"protocol_hashes_match\": true,\n  \"spending\": {\n    \"requests\": 2834,\n    \"successful\": 2834,\n    \"charged_usd\": 3.749382,\n    \"conservative_total_usd\": 3.749382,\n    \"by_stage\": {\n      \"primary\": 3.244938,\n      \"ablation\": 0.070722,\n      \"transfer\": 0.433722,\n      \"repair\": 0\n    }\n  },\n  \"replay_comparison\": \"All semantic outputs, proposals, context, ledger, events, tool counts, and cache keys; timing and cache-hit fields excluded.\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": "python -B audit_results.py",
+      "exit_code": 0,
+      "stdout": "{\n  \"development\": {\n    \"records\": 96,\n    \"scores_and_summaries_match\": true\n  },\n  \"main\": {\n    \"records\": 960,\n    \"scores_and_summaries_match\": true\n  },\n  \"ablation\": {\n    \"records\": 128,\n    \"scores_and_summaries_match\": true\n  },\n  \"transfer\": {\n    \"records\": 64,\n    \"scores_and_summaries_match\": true\n  },\n  \"contracts\": {\n    \"records\": 960,\n    \"scores_and_summaries_match\": true\n  }\n}\n",
+      "stderr": ""
+    }
+  ],
+  "frozen_protocol_hashes_match": true,
+  "saved_result_files_unchanged": 2423,
+  "additional_inference_usd": 0,
+  "spending": {
+    "requests": 2834,
+    "successful": 2834,
+    "charged_usd": 3.749382,
+    "conservative_total_usd": 3.749382,
+    "by_stage": {
+      "primary": 3.244938,
+      "ablation": 0.070722,
+      "transfer": 0.433722,
+      "repair": 0
+    }
+  }
+}

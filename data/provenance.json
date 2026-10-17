@@ -1,0 +1,18 @@
+{
+  "source_url": "https://archive.ics.uci.edu/dataset/352/online+retail",
+  "doi": "10.24432/C5BW33",
+  "license": "CC BY 4.0",
+  "archive_sha256": "f5385cbb54bbebf7196389109c6b0621faab0c304e3702548165e71c84aede8b",
+  "raw_rows": 541909,
+  "included_rows": 539392,
+  "excluded_rows": 2517,
+  "rules": "Exclude missing required transaction fields, non-positive prices and zero quantities; retain signed negative quantities. Customer IDs are not imported. Round unit prices to nearest penny before multiplication; use local calendar dates as supplied, without inferring UTC timestamps.",
+  "negative_quantity_rows": 9288,
+  "synthetic_rows": 11520,
+  "development_cases": 32,
+  "evaluation_cases": 160,
+  "independent_units": "Distinct stock code per case within each source; no product overlaps development and evaluation.",
+  "public_scope": "UK transactions, October 2011; September 2011 available for scope-drift tests. No physical store, inventory, user or authorization observations exist in UCI data.",
+  "synthetic_scope": "Seed 20261016; September 2026 target and August 2026 comparison; all policies, identities and perturbations simulated.",
+  "case_sha256": "d44f61522f94ea198f4cc962436715d080e70b8187b955f2b08efcc5ad1330e5"
+}

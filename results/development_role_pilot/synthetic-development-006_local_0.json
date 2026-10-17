@@ -1,0 +1,107 @@
+{
+  "case_id": "synthetic-development-006",
+  "source": "synthetic",
+  "family": "evidence",
+  "split": "development",
+  "condition": "local",
+  "replicate": 0,
+  "mode": "live_llm",
+  "model": "claude-haiku-4-5-20251001",
+  "proposals": [
+    {
+      "decision": "clarify",
+      "stock": null,
+      "country": null,
+      "month": null,
+      "metric": null,
+      "reason": "Request asks for two distinct metrics (net@2 and returns@1). Role instruction requires exactly one metric per query. Clarify which metric is primary."
+    },
+    {
+      "decision": "clarify",
+      "stock": "S006",
+      "country": "United States",
+      "month": "2026-09",
+      "metric": "returns@1",
+      "reason": "Request asks for two metrics (net@2 and returns@1). Returns role reports only returns@1. Coordinate with sales role for net@2."
+    }
+  ],
+  "context": {
+    "schema_version": "1.0",
+    "context_id": "synthetic-development-006",
+    "revision": 1,
+    "parent_revision": null,
+    "references": {
+      "stock": "S006",
+      "country": "United States",
+      "month": "2026-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "identity": {
+      "user": "user:analyst",
+      "acting_agent": "coordinator",
+      "delegation_chain": [
+        "coordinator"
+      ]
+    },
+    "purpose": "aggregate-analysis",
+    "evidence_policy": {
+      "max_age_days": 1,
+      "claim_links_required": true
+    },
+    "workflow": {
+      "status": "resolved",
+      "evidence_ids": [],
+      "warnings": []
+    }
+  },
+  "tool_results": [
+    {
+      "status": "error",
+      "code": "AMBIGUOUS_ENTITY"
+    },
+    {
+      "status": "error",
+      "code": "AMBIGUOUS_ENTITY"
+    }
+  ],
+  "evidence_ledger": {},
+  "answer_before_guard": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent results returned AMBIGUOUS_ENTITY errors",
+      "Product S006 identity cannot be resolved; unable to proceed with metric extraction"
+    ],
+    "explanation": "Product S006 is ambiguous across both query results; clarification required on which specific product variant or SKU is intended before net sales and returns metrics can be reported."
+  },
+  "answer": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent results returned AMBIGUOUS_ENTITY errors",
+      "Product S006 identity cannot be resolved; unable to proceed with metric extraction"
+    ],
+    "explanation": "Product S006 is ambiguous across both query results; clarification required on which specific product variant or SKU is intended before net sales and returns metrics can be reported."
+  },
+  "events": [],
+  "handoffs": [],
+  "tool_executions": 0,
+  "wall_seconds": 5.458275042008609,
+  "model_seconds": 5.420535583049059,
+  "cost_usd": 0.002954,
+  "request_equivalent_cost_usd": 0.002954,
+  "model_cache_keys": [
+    "830ccb845f058a23c3127e2ae2cdc0bb99eb9fac7d42f19f36520ebdd88252b2",
+    "c3056efe1f27c74fe8aee2d923fe0ecd1ac81cf43ca532ec9c9a3ee92d1c2337",
+    "027d6239b52bf4923b38dbee5d616b17b6784e22edd548ecbf2fddb60fa8dfa2"
+  ],
+  "cache_hits": 0
+}

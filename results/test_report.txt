@@ -1,0 +1,26 @@
+test_agent_capability_is_bounded (test_artifact.Contracts.test_agent_capability_is_bounded) ... ok
+test_ambiguous_entities_are_not_guessed (test_artifact.Contracts.test_ambiguous_entities_are_not_guessed) ... ok
+test_evidence_tampering (test_artifact.Contracts.test_evidence_tampering) ... ok
+test_identity_cannot_be_asserted (test_artifact.Contracts.test_identity_cannot_be_asserted) ... ok
+test_permission_check_precedes_sql (test_artifact.Contracts.test_permission_check_precedes_sql) ... ok
+test_resolution_requires_authority (test_artifact.Contracts.test_resolution_requires_authority) ... ok
+test_retries_reuse_result (test_artifact.Contracts.test_retries_reuse_result) ... ok
+test_stale_revision (test_artifact.Contracts.test_stale_revision) ... ok
+test_unknown_schema (test_artifact.Contracts.test_unknown_schema) ... ok
+test_unrecorded_reference_change (test_artifact.Contracts.test_unrecorded_reference_change) ... ok
+test_valid_delegation (test_artifact.Contracts.test_valid_delegation) ... ok
+test_evidence_ablation_is_detectable (test_artifact.Evidence.test_evidence_ablation_is_detectable) ... ok
+test_full_guard_rejects_unsupported_scripted_answers (test_artifact.Evidence.test_full_guard_rejects_unsupported_scripted_answers) ... ok
+test_identity_ablation_exposes_discontinuity (test_artifact.Evidence.test_identity_ablation_exposes_discontinuity) ... ok
+test_oracle_matches_sql_for_every_case (test_artifact.Evidence.test_oracle_matches_sql_for_every_case) ... ok
+test_replicates_do_not_inflate_sample_size (test_artifact.Evidence.test_replicates_do_not_inflate_sample_size) ... ok
+test_shared_baseline_clean_cases_work (test_artifact.Evidence.test_shared_baseline_clean_cases_work) ... ok
+test_split_and_balance (test_artifact.Evidence.test_split_and_balance) ... ok
+test_offline_cache_miss_never_reserves (test_artifact.Spending.test_offline_cache_miss_never_reserves) ... ok
+test_stage_cap_counts_pending_requests (test_artifact.Spending.test_stage_cap_counts_pending_requests) ... ok
+test_total_cap_and_uncertain_charge (test_artifact.Spending.test_total_cap_and_uncertain_charge) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.408s
+
+OK

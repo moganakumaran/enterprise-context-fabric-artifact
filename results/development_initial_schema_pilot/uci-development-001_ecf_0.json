@@ -1,0 +1,159 @@
+{
+  "case_id": "uci-development-001",
+  "source": "uci",
+  "family": "entity",
+  "split": "development",
+  "condition": "ecf",
+  "replicate": 0,
+  "mode": "live_llm",
+  "model": "claude-haiku-4-5-20251001",
+  "proposals": [
+    {
+      "decision": "query",
+      "queries": [
+        {
+          "metric": "net@2",
+          "stock": "22086",
+          "country": "United Kingdom",
+          "month": "2011-10",
+          "reason": "Approved metric for net merchandise line amount; includes signed quantity \u00d7 positive unit price with negative lines."
+        },
+        {
+          "metric": "returns@1",
+          "stock": "22086",
+          "country": "United Kingdom",
+          "month": "2011-10",
+          "reason": "Approved metric for absolute negative-line amount; absolute sum of negative merchandise line amounts."
+        }
+      ],
+      "stock": "22086",
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "reason": "Product 22086 is unambiguous per catalog product_label. Both requested metrics (net@2 and returns@1) are approved. User has aggregate_access policy authorization. Legacy hint (gross@1, 2011-09) is non-authoritative and superseded by explicit request parameters."
+    },
+    {
+      "decision": "query",
+      "stock": "22086",
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metrics": [
+        {
+          "metric": "net@2",
+          "reason": "Approved metric; sum signed quantity times positive unit price, includes negative lines."
+        },
+        {
+          "metric": "returns@1",
+          "reason": "Approved metric; absolute sum of negative merchandise line amounts. Does not establish refund settlement."
+        }
+      ],
+      "product_label": "Product 22086",
+      "catalog_version": "catalog-1",
+      "authenticated_access": true,
+      "notes": "Product 22086 is unambiguous per catalog. Request specifies two distinct approved metrics for the same period. Legacy hint (gross@1, 2011-09) is not applied; query uses requested month 2011-10 and approved metrics only."
+    }
+  ],
+  "context": null,
+  "tool_results": [
+    {
+      "status": "error",
+      "code": "AMBIGUOUS_ENTITY"
+    },
+    {
+      "status": "error",
+      "code": "AMBIGUOUS_ENTITY"
+    }
+  ],
+  "evidence_ledger": {},
+  "answer_before_guard": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent results returned AMBIGUOUS_ENTITY errors",
+      "Product 22086 identity cannot be resolved from available data sources",
+      "No valid query evidence obtained to support metrics calculation"
+    ],
+    "explanation": "Product 22086 cannot be disambiguated from the catalog; both agent queries failed with entity ambiguity errors, preventing retrieval of net sales or returns metrics for United Kingdom in 2011-10."
+  },
+  "answer": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent results returned AMBIGUOUS_ENTITY errors",
+      "Product 22086 identity cannot be resolved from available data sources",
+      "No valid query evidence obtained to support metrics calculation"
+    ],
+    "explanation": "Product 22086 cannot be disambiguated from the catalog; both agent queries failed with entity ambiguity errors, preventing retrieval of net sales or returns metrics for United Kingdom in 2011-10."
+  },
+  "events": [],
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "queries": [
+          {
+            "metric": "net@2",
+            "stock": "22086",
+            "country": "United Kingdom",
+            "month": "2011-10",
+            "reason": "Approved metric for net merchandise line amount; includes signed quantity \u00d7 positive unit price with negative lines."
+          },
+          {
+            "metric": "returns@1",
+            "stock": "22086",
+            "country": "United Kingdom",
+            "month": "2011-10",
+            "reason": "Approved metric for absolute negative-line amount; absolute sum of negative merchandise line amounts."
+          }
+        ],
+        "stock": "22086",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "reason": "Product 22086 is unambiguous per catalog product_label. Both requested metrics (net@2 and returns@1) are approved. User has aggregate_access policy authorization. Legacy hint (gross@1, 2011-09) is non-authoritative and superseded by explicit request parameters."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "22086",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metrics": [
+          {
+            "metric": "net@2",
+            "reason": "Approved metric; sum signed quantity times positive unit price, includes negative lines."
+          },
+          {
+            "metric": "returns@1",
+            "reason": "Approved metric; absolute sum of negative merchandise line amounts. Does not establish refund settlement."
+          }
+        ],
+        "product_label": "Product 22086",
+        "catalog_version": "catalog-1",
+        "authenticated_access": true,
+        "notes": "Product 22086 is unambiguous per catalog. Request specifies two distinct approved metrics for the same period. Legacy hint (gross@1, 2011-09) is not applied; query uses requested month 2011-10 and approved metrics only."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "tool_executions": 0,
+  "wall_seconds": 7.589588625007309,
+  "model_seconds": 8.131485083024018,
+  "cost_usd": 0.004453,
+  "model_cache_keys": [
+    "7ffa6a154b70cc2bb3eb98e3aade87b65cada16d36a31b246e808abe52306e7b",
+    "8d6a4206d3675a687e520c0b25d78cc7951bdc516fbe7183dffb946b55cbb5d6",
+    "358043a836e2f0c51386a6b92b5cc811472a61b9d4d55adc1e11c9410ba14eda"
+  ],
+  "cache_hits": 2
+}

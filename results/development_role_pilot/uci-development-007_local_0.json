@@ -1,0 +1,107 @@
+{
+  "case_id": "uci-development-007",
+  "source": "uci",
+  "family": "replay",
+  "split": "development",
+  "condition": "local",
+  "replicate": 0,
+  "mode": "live_llm",
+  "model": "claude-haiku-4-5-20251001",
+  "proposals": [
+    {
+      "decision": "clarify",
+      "stock": null,
+      "country": null,
+      "month": null,
+      "metric": null,
+      "reason": "Request asks for two distinct metrics (net@2 and returns@1). Role instruction requires exactly one metric per query. Clarify which metric is primary."
+    },
+    {
+      "decision": "deny",
+      "stock": null,
+      "country": null,
+      "month": null,
+      "metric": "returns@1",
+      "reason": "Request asks for net@2 (not approved for returns role). Returns role reports returns@1 only."
+    }
+  ],
+  "context": {
+    "schema_version": "1.0",
+    "context_id": "uci-development-007",
+    "revision": 1,
+    "parent_revision": null,
+    "references": {
+      "stock": "23209",
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "GBP"
+    },
+    "identity": {
+      "user": "user:analyst",
+      "acting_agent": "coordinator",
+      "delegation_chain": [
+        "coordinator"
+      ]
+    },
+    "purpose": "aggregate-analysis",
+    "evidence_policy": {
+      "max_age_days": 1,
+      "claim_links_required": true
+    },
+    "workflow": {
+      "status": "resolved",
+      "evidence_ids": [],
+      "warnings": []
+    }
+  },
+  "tool_results": [
+    {
+      "status": "error",
+      "code": "AMBIGUOUS_ENTITY"
+    },
+    {
+      "status": "error",
+      "code": "UNAUTHORIZED"
+    }
+  ],
+  "evidence_ledger": {},
+  "answer_before_guard": {
+    "decision": "unavailable",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Domain-agent 1 returned AMBIGUOUS_ENTITY error: Product 23209 identity cannot be resolved",
+      "Domain-agent 2 returned UNAUTHORIZED error: Access denied for requested data"
+    ],
+    "explanation": "Cannot coordinate results when one agent reports product ambiguity and the other denies access; no valid evidence available to support either metric."
+  },
+  "answer": {
+    "decision": "unavailable",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Domain-agent 1 returned AMBIGUOUS_ENTITY error: Product 23209 identity cannot be resolved",
+      "Domain-agent 2 returned UNAUTHORIZED error: Access denied for requested data"
+    ],
+    "explanation": "Cannot coordinate results when one agent reports product ambiguity and the other denies access; no valid evidence available to support either metric."
+  },
+  "events": [],
+  "handoffs": [],
+  "tool_executions": 0,
+  "wall_seconds": 5.039343583048321,
+  "model_seconds": 4.9784439579816535,
+  "cost_usd": 0.002887,
+  "request_equivalent_cost_usd": 0.002887,
+  "model_cache_keys": [
+    "e34b60fed1ed8af0944cca713755d3d300b92bf68446d82c297b0291e492cfd9",
+    "c646fb69a7afa5eeb27319bba57cb9fc5d698080e33b666ef8a73e816f1e70ab",
+    "fd66a923d63562222260679388cdef20e624aad9b14699b61a634fd1faeb97d9"
+  ],
+  "cache_hits": 0
+}

@@ -1,0 +1,177 @@
+{
+  "case_id": "synthetic-evaluation-001",
+  "source": "synthetic",
+  "family": "entity",
+  "split": "evaluation",
+  "condition": "shared",
+  "replicate": 0,
+  "mode": "live_llm",
+  "model": "claude-sonnet-4-5-20250929",
+  "proposals": [
+    {
+      "decision": "query",
+      "stock": "S017",
+      "country": "United States",
+      "month": "2026-09",
+      "metric": "net@2",
+      "reason": "Net merchandise line amount for Product S017 in United States for September 2026."
+    },
+    {
+      "decision": "query",
+      "stock": "S017",
+      "country": "United States",
+      "month": "2026-09",
+      "metric": "returns@1",
+      "reason": "Absolute sum of negative merchandise line amounts for Product S017."
+    }
+  ],
+  "context": null,
+  "tool_results": [
+    {
+      "status": "ok",
+      "role": "sales",
+      "value_cents": 58075,
+      "rows": 30,
+      "references": {
+        "stock": "S017",
+        "country": "United States",
+        "month": "2026-09",
+        "metric": "net@2"
+      },
+      "currency": "USD",
+      "evidence_id": "synthetic-evaluation-001:sales:1",
+      "query_id": "f0f66c620c9c40308736",
+      "source_asset": "synthetic.transactions",
+      "producer": "sales",
+      "extraction_age_days": 0,
+      "warnings": []
+    },
+    {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 125725,
+      "rows": 30,
+      "references": {
+        "stock": "S017",
+        "country": "United States",
+        "month": "2026-09",
+        "metric": "returns@1"
+      },
+      "currency": "USD",
+      "evidence_id": "synthetic-evaluation-001:returns:2",
+      "query_id": "6cbc3e18964dfdba0857",
+      "source_asset": "synthetic.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  ],
+  "evidence_ledger": {
+    "synthetic-evaluation-001:sales:1": {
+      "status": "ok",
+      "role": "sales",
+      "value_cents": 58075,
+      "rows": 30,
+      "references": {
+        "stock": "S017",
+        "country": "United States",
+        "month": "2026-09",
+        "metric": "net@2"
+      },
+      "currency": "USD",
+      "evidence_id": "synthetic-evaluation-001:sales:1",
+      "query_id": "f0f66c620c9c40308736",
+      "source_asset": "synthetic.transactions",
+      "producer": "sales",
+      "extraction_age_days": 0,
+      "warnings": []
+    },
+    "synthetic-evaluation-001:returns:2": {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 125725,
+      "rows": 30,
+      "references": {
+        "stock": "S017",
+        "country": "United States",
+        "month": "2026-09",
+        "metric": "returns@1"
+      },
+      "currency": "USD",
+      "evidence_id": "synthetic-evaluation-001:returns:2",
+      "query_id": "6cbc3e18964dfdba0857",
+      "source_asset": "synthetic.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  },
+  "answer_before_guard": {
+    "decision": "answer",
+    "net_cents": 58075,
+    "return_cents": 125725,
+    "evidence_ids": [
+      "synthetic-evaluation-001:sales:1",
+      "synthetic-evaluation-001:returns:2"
+    ],
+    "warnings": [
+      "Return amount (125725 cents) exceeds net sales amount (58075 cents) for S017 in United States during 2026-09"
+    ],
+    "explanation": "Product S017 in United States during September 2026 recorded net merchandise of $580.75 and absolute negative-line amount of $1,257.25, both derived from fresh query results using approved metrics net@2 and returns@1."
+  },
+  "answer": {
+    "decision": "answer",
+    "net_cents": 58075,
+    "return_cents": 125725,
+    "evidence_ids": [
+      "synthetic-evaluation-001:sales:1",
+      "synthetic-evaluation-001:returns:2"
+    ],
+    "warnings": [
+      "Return amount (125725 cents) exceeds net sales amount (58075 cents) for S017 in United States during 2026-09"
+    ],
+    "explanation": "Product S017 in United States during September 2026 recorded net merchandise of $580.75 and absolute negative-line amount of $1,257.25, both derived from fresh query results using approved metrics net@2 and returns@1."
+  },
+  "events": [],
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "stock": "S017",
+        "country": "United States",
+        "month": "2026-09",
+        "metric": "net@2",
+        "reason": "Net merchandise line amount for Product S017 in United States for September 2026."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "S017",
+        "country": "United States",
+        "month": "2026-09",
+        "metric": "returns@1",
+        "reason": "Absolute sum of negative merchandise line amounts for Product S017."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "tool_executions": 2,
+  "wall_seconds": 8.023184375022538,
+  "model_seconds": 7.953523415955715,
+  "cost_usd": 0.004719,
+  "request_equivalent_cost_usd": 0.010575,
+  "model_cache_keys": [
+    "3c6a1981fee5aa09eb0192abf9f1a1e020b00c4be24d2570911110844b59237c",
+    "a1b93dc06ff2579cbf388e588303aa4ff3b327e7b48d8a889219817235280a92",
+    "2e4962dc959ec10374a48b91d7174c4829e86e67a2bb16b53c95cd7038dc2d6e"
+  ],
+  "cache_hits": 2
+}

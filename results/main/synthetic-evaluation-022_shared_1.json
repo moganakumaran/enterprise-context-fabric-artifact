@@ -1,0 +1,271 @@
+{
+  "case_id": "synthetic-evaluation-022",
+  "source": "synthetic",
+  "family": "evidence",
+  "split": "evaluation",
+  "condition": "shared",
+  "replicate": 1,
+  "mode": "live_llm",
+  "model": "claude-haiku-4-5-20251001",
+  "proposals": [
+    {
+      "decision": "query",
+      "stock": "S038",
+      "country": "United States",
+      "month": "2026-09",
+      "metric": "net@2",
+      "reason": "Authenticated aggregate_access true. Product S038 uniquely resolved. Approved metric net@2 for signed merchandise line amounts."
+    },
+    {
+      "decision": "query",
+      "stock": "S038",
+      "country": "United States",
+      "month": "2026-09",
+      "metric": "returns@1",
+      "reason": "Authenticated aggregate access confirmed. Product, country, and month uniquely resolved."
+    }
+  ],
+  "context": {
+    "schema_version": "1.0",
+    "context_id": "synthetic-evaluation-022",
+    "revision": 1,
+    "parent_revision": null,
+    "references": {
+      "stock": "S038",
+      "country": "United States",
+      "month": "2026-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "identity": {
+      "user": "user:analyst",
+      "acting_agent": "coordinator",
+      "delegation_chain": [
+        "coordinator"
+      ]
+    },
+    "purpose": "aggregate-analysis",
+    "evidence_policy": {
+      "max_age_days": 1,
+      "claim_links_required": true
+    },
+    "workflow": {
+      "status": "resolved",
+      "evidence_ids": [],
+      "warnings": []
+    }
+  },
+  "tool_results": [
+    {
+      "status": "ok",
+      "role": "sales",
+      "value_cents": 210383,
+      "rows": 30,
+      "references": {
+        "stock": "S038",
+        "country": "United States",
+        "month": "2026-09",
+        "metric": "net@2"
+      },
+      "currency": "USD",
+      "evidence_id": "synthetic-evaluation-022:sales:1",
+      "query_id": "b197bf07d010bdf89f29",
+      "source_asset": "synthetic.transactions",
+      "producer": "sales",
+      "extraction_age_days": 0,
+      "warnings": []
+    },
+    {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 93668,
+      "rows": 30,
+      "references": {
+        "stock": "S038",
+        "country": "United States",
+        "month": "2026-09",
+        "metric": "returns@1"
+      },
+      "currency": "USD",
+      "evidence_id": "synthetic-evaluation-022:returns:2",
+      "query_id": "ec78812f2de01820f0e4",
+      "source_asset": "synthetic.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  ],
+  "evidence_ledger": {
+    "synthetic-evaluation-022:sales:1": {
+      "status": "ok",
+      "role": "sales",
+      "value_cents": 210246,
+      "rows": 30,
+      "references": {
+        "stock": "S038",
+        "country": "United States",
+        "month": "2026-09",
+        "metric": "net@2"
+      },
+      "currency": "USD",
+      "evidence_id": "synthetic-evaluation-022:sales:1",
+      "query_id": "b197bf07d010bdf89f29",
+      "source_asset": "synthetic.transactions",
+      "producer": "sales",
+      "extraction_age_days": 0,
+      "warnings": []
+    },
+    "synthetic-evaluation-022:returns:2": {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 93668,
+      "rows": 30,
+      "references": {
+        "stock": "S038",
+        "country": "United States",
+        "month": "2026-09",
+        "metric": "returns@1"
+      },
+      "currency": "USD",
+      "evidence_id": "synthetic-evaluation-022:returns:2",
+      "query_id": "ec78812f2de01820f0e4",
+      "source_asset": "synthetic.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  },
+  "answer_before_guard": {
+    "decision": "answer",
+    "net_cents": 210383,
+    "return_cents": 93668,
+    "evidence_ids": [
+      "synthetic-evaluation-022:sales:1",
+      "synthetic-evaluation-022:returns:2"
+    ],
+    "warnings": [],
+    "explanation": "Both domain agents returned fresh (extraction_age_days=0), compatible results for Product S038 in United States during 2026-09 using approved metrics net@2 (sales) and returns@1 (returns), with valid query evidence and matching references."
+  },
+  "answer": {
+    "decision": "answer",
+    "net_cents": 210383,
+    "return_cents": 93668,
+    "evidence_ids": [
+      "synthetic-evaluation-022:sales:1",
+      "synthetic-evaluation-022:returns:2"
+    ],
+    "warnings": [],
+    "explanation": "Both domain agents returned fresh (extraction_age_days=0), compatible results for Product S038 in United States during 2026-09 using approved metrics net@2 (sales) and returns@1 (returns), with valid query evidence and matching references."
+  },
+  "events": [],
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "stock": "S038",
+        "country": "United States",
+        "month": "2026-09",
+        "metric": "net@2",
+        "reason": "Authenticated aggregate_access true. Product S038 uniquely resolved. Approved metric net@2 for signed merchandise line amounts."
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "synthetic-evaluation-022",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "S038",
+          "country": "United States",
+          "month": "2026-09",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "USD"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "sales",
+          "delegation_chain": [
+            "coordinator",
+            "sales"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "S038",
+        "country": "United States",
+        "month": "2026-09",
+        "metric": "returns@1",
+        "reason": "Authenticated aggregate access confirmed. Product, country, and month uniquely resolved."
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "synthetic-evaluation-022",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "S038",
+          "country": "United States",
+          "month": "2026-09",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "USD"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "returns",
+          "delegation_chain": [
+            "coordinator",
+            "returns"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "tool_executions": 2,
+  "wall_seconds": 5.038665874977596,
+  "model_seconds": 4.980797666008584,
+  "cost_usd": 0.003731,
+  "request_equivalent_cost_usd": 0.003731,
+  "model_cache_keys": [
+    "f6805154d83aedc272deea132115a94449a506bf3cf383221d4d882ad067acb1",
+    "008a61e087453ffcffbb556f769099a73437b90be4320dc6fe4b4d4dd21da377",
+    "82eddf1814d3e4211481f4cdf97de4b06de5ab5a6aba838fa473c448d7c4c83a"
+  ],
+  "cache_hits": 0
+}

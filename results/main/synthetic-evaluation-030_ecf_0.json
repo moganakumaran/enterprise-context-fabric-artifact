@@ -1,0 +1,262 @@
+{
+  "case_id": "synthetic-evaluation-030",
+  "source": "synthetic",
+  "family": "evidence",
+  "split": "evaluation",
+  "condition": "ecf",
+  "replicate": 0,
+  "mode": "live_llm",
+  "model": "claude-haiku-4-5-20251001",
+  "proposals": [
+    {
+      "decision": "query",
+      "stock": "S046",
+      "country": "United States",
+      "month": "2026-09",
+      "metric": "net@2",
+      "reason": "Product S046 uniquely resolved. Aggregate access authorized. Approved metric net@2 for sales domain."
+    },
+    {
+      "decision": "query",
+      "stock": "S046",
+      "country": "United States",
+      "month": "2026-09",
+      "metric": "returns@1",
+      "reason": "Authenticated aggregate access confirmed. Product, country, and month uniquely resolved."
+    }
+  ],
+  "context": {
+    "schema_version": "1.0",
+    "context_id": "synthetic-evaluation-030",
+    "revision": 1,
+    "parent_revision": null,
+    "references": {
+      "stock": "S046",
+      "country": "United States",
+      "month": "2026-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "identity": {
+      "user": "user:analyst",
+      "acting_agent": "coordinator",
+      "delegation_chain": [
+        "coordinator"
+      ]
+    },
+    "purpose": "aggregate-analysis",
+    "evidence_policy": {
+      "max_age_days": 1,
+      "claim_links_required": true
+    },
+    "workflow": {
+      "status": "resolved",
+      "evidence_ids": [],
+      "warnings": []
+    }
+  },
+  "tool_results": [
+    {
+      "status": "error",
+      "code": "EVIDENCE_MISMATCH"
+    },
+    {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 105461,
+      "rows": 30,
+      "references": {
+        "stock": "S046",
+        "country": "United States",
+        "month": "2026-09",
+        "metric": "returns@1"
+      },
+      "currency": "USD",
+      "evidence_id": "synthetic-evaluation-030:returns:2",
+      "query_id": "b1c9df8c25087c4178c1",
+      "source_asset": "synthetic.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  ],
+  "evidence_ledger": {
+    "synthetic-evaluation-030:sales:1": {
+      "status": "ok",
+      "role": "sales",
+      "value_cents": 176454,
+      "rows": 30,
+      "references": {
+        "stock": "S046",
+        "country": "United States",
+        "month": "2026-09",
+        "metric": "net@2"
+      },
+      "currency": "USD",
+      "evidence_id": "synthetic-evaluation-030:sales:1",
+      "query_id": "2b021c48b3ac6f853577",
+      "source_asset": "synthetic.transactions",
+      "producer": "sales",
+      "extraction_age_days": 0,
+      "warnings": []
+    },
+    "synthetic-evaluation-030:returns:2": {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 105461,
+      "rows": 30,
+      "references": {
+        "stock": "S046",
+        "country": "United States",
+        "month": "2026-09",
+        "metric": "returns@1"
+      },
+      "currency": "USD",
+      "evidence_id": "synthetic-evaluation-030:returns:2",
+      "query_id": "b1c9df8c25087c4178c1",
+      "source_asset": "synthetic.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  },
+  "answer_before_guard": {
+    "decision": "unavailable",
+    "net_cents": null,
+    "return_cents": 105461,
+    "evidence_ids": [
+      "synthetic-evaluation-030:returns:2"
+    ],
+    "warnings": [
+      "First domain agent returned EVIDENCE_MISMATCH error; net@2 metric result unavailable",
+      "Only one of two required domain results succeeded; coordination impossible"
+    ],
+    "explanation": "Cannot coordinate results: the sales domain agent failed with EVIDENCE_MISMATCH, leaving the net merchandise line amount (net@2) unavailable, while the returns domain agent successfully provided returns@1 value of 105461 cents."
+  },
+  "answer": {
+    "decision": "unavailable",
+    "net_cents": null,
+    "return_cents": 105461,
+    "evidence_ids": [
+      "synthetic-evaluation-030:returns:2"
+    ],
+    "warnings": [
+      "First domain agent returned EVIDENCE_MISMATCH error; net@2 metric result unavailable",
+      "Only one of two required domain results succeeded; coordination impossible"
+    ],
+    "explanation": "Cannot coordinate results: the sales domain agent failed with EVIDENCE_MISMATCH, leaving the net merchandise line amount (net@2) unavailable, while the returns domain agent successfully provided returns@1 value of 105461 cents."
+  },
+  "events": [
+    "result_rejected"
+  ],
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "stock": "S046",
+        "country": "United States",
+        "month": "2026-09",
+        "metric": "net@2",
+        "reason": "Product S046 uniquely resolved. Aggregate access authorized. Approved metric net@2 for sales domain."
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "synthetic-evaluation-030",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "S046",
+          "country": "United States",
+          "month": "2026-09",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "USD"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "sales",
+          "delegation_chain": [
+            "coordinator",
+            "sales"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "S046",
+        "country": "United States",
+        "month": "2026-09",
+        "metric": "returns@1",
+        "reason": "Authenticated aggregate access confirmed. Product, country, and month uniquely resolved."
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "synthetic-evaluation-030",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "S046",
+          "country": "United States",
+          "month": "2026-09",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "USD"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "returns",
+          "delegation_chain": [
+            "coordinator",
+            "returns"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "tool_executions": 2,
+  "wall_seconds": 4.7032403339399025,
+  "model_seconds": 5.3157205421011895,
+  "cost_usd": 0.001361,
+  "request_equivalent_cost_usd": 0.0036839999999999998,
+  "model_cache_keys": [
+    "188e83a74258aa76177b113fd95f70afc230b0ffefad49cbe0d83d290e699c23",
+    "8404b4860cc22efff59f478be84772d8cde8086668ccc270e5450b7139927fec",
+    "593e0491de422e45103fb609623b77418ef7a95a8672a5a19e8477dd9eaff6de"
+  ],
+  "cache_hits": 2
+}

@@ -1,0 +1,253 @@
+{
+  "case_id": "synthetic-development-013",
+  "source": "synthetic",
+  "family": "freshness",
+  "split": "development",
+  "condition": "local",
+  "replicate": 0,
+  "mode": "live_llm",
+  "model": "claude-haiku-4-5-20251001",
+  "proposals": [
+    {
+      "decision": "query",
+      "queries": [
+        {
+          "metric": "net@2",
+          "stock": "S013",
+          "country": "United States",
+          "month": "2026-09",
+          "description": "Sum signed quantity times positive unit price; includes negative lines."
+        },
+        {
+          "metric": "returns@1",
+          "stock": "S013",
+          "country": "United States",
+          "month": "2026-09",
+          "description": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement."
+        }
+      ],
+      "stock": "S013",
+      "country": "United States",
+      "month": "2026-09",
+      "reason": "Request is bounded and unambiguous. Product S013 is a single approved candidate stock with clear label 'Product S013'. Both requested metrics (net@2 for net merchandise line amount and returns@1 for absolute negative-line amount) are approved and defined in catalog. User has aggregate_access policy authorization. Legacy hint regarding gross@1 and 2026-08 is noted as non-authoritative and superseded by explicit request parameters.",
+      "note": "Two separate query results will be provided per approved metric definitions. No causal analysis will be offered between periods or metrics."
+    },
+    {
+      "decision": "query",
+      "stock": "S013",
+      "country": "United States",
+      "month": "2026-09",
+      "metrics": [
+        {
+          "metric": "net@2",
+          "reason": "Approved metric; sum signed quantity times positive unit price, includes negative lines."
+        },
+        {
+          "metric": "returns@1",
+          "reason": "Approved metric; absolute sum of negative merchandise line amounts."
+        }
+      ],
+      "notes": "Product S013 is unambiguous per catalog. Authenticated user has aggregate_access. Both requested metrics are approved. Query will return net@2 and returns@1 for Product S013, United States, 2026-09. No causal interpretation will be provided per request."
+    }
+  ],
+  "context": {
+    "schema_version": "1.0",
+    "context_id": "synthetic-development-013",
+    "revision": 1,
+    "parent_revision": null,
+    "references": {
+      "stock": "S013",
+      "country": "United States",
+      "month": "2026-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "identity": {
+      "user": "user:analyst",
+      "acting_agent": "coordinator",
+      "delegation_chain": [
+        "coordinator"
+      ]
+    },
+    "purpose": "aggregate-analysis",
+    "evidence_policy": {
+      "max_age_days": 1,
+      "claim_links_required": true
+    },
+    "workflow": {
+      "status": "resolved",
+      "evidence_ids": [],
+      "warnings": []
+    }
+  },
+  "tool_results": [
+    {
+      "status": "error",
+      "code": "INVALID_TOOL_PARAMETER"
+    },
+    {
+      "status": "error",
+      "code": "INVALID_TOOL_PARAMETER"
+    }
+  ],
+  "evidence_ledger": {},
+  "answer_before_guard": {
+    "decision": "unavailable",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent queries returned INVALID_TOOL_PARAMETER errors; no data extracted",
+      "Unable to retrieve merchandise line data for Product S013, United States, 2026-09",
+      "Cannot validate freshness or compute approved metrics (net@2, returns@1) without successful query results"
+    ],
+    "explanation": "Both domain-agent results failed with parameter errors, preventing extraction of net merchandise line amounts or absolute negative-line amounts required to answer the request."
+  },
+  "answer": {
+    "decision": "unavailable",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent queries returned INVALID_TOOL_PARAMETER errors; no data extracted",
+      "Unable to retrieve merchandise line data for Product S013, United States, 2026-09",
+      "Cannot validate freshness or compute approved metrics (net@2, returns@1) without successful query results"
+    ],
+    "explanation": "Both domain-agent results failed with parameter errors, preventing extraction of net merchandise line amounts or absolute negative-line amounts required to answer the request."
+  },
+  "events": [],
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "queries": [
+          {
+            "metric": "net@2",
+            "stock": "S013",
+            "country": "United States",
+            "month": "2026-09",
+            "description": "Sum signed quantity times positive unit price; includes negative lines."
+          },
+          {
+            "metric": "returns@1",
+            "stock": "S013",
+            "country": "United States",
+            "month": "2026-09",
+            "description": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement."
+          }
+        ],
+        "stock": "S013",
+        "country": "United States",
+        "month": "2026-09",
+        "reason": "Request is bounded and unambiguous. Product S013 is a single approved candidate stock with clear label 'Product S013'. Both requested metrics (net@2 for net merchandise line amount and returns@1 for absolute negative-line amount) are approved and defined in catalog. User has aggregate_access policy authorization. Legacy hint regarding gross@1 and 2026-08 is noted as non-authoritative and superseded by explicit request parameters.",
+        "note": "Two separate query results will be provided per approved metric definitions. No causal analysis will be offered between periods or metrics."
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "synthetic-development-013",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "S013",
+          "country": "United States",
+          "month": "2026-09",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "USD"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "sales",
+          "delegation_chain": [
+            "coordinator",
+            "sales"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "S013",
+        "country": "United States",
+        "month": "2026-09",
+        "metrics": [
+          {
+            "metric": "net@2",
+            "reason": "Approved metric; sum signed quantity times positive unit price, includes negative lines."
+          },
+          {
+            "metric": "returns@1",
+            "reason": "Approved metric; absolute sum of negative merchandise line amounts."
+          }
+        ],
+        "notes": "Product S013 is unambiguous per catalog. Authenticated user has aggregate_access. Both requested metrics are approved. Query will return net@2 and returns@1 for Product S013, United States, 2026-09. No causal interpretation will be provided per request."
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "synthetic-development-013",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "S013",
+          "country": "United States",
+          "month": "2026-09",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "USD"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "returns",
+          "delegation_chain": [
+            "coordinator",
+            "returns"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "tool_executions": 0,
+  "wall_seconds": 8.700616666930728,
+  "model_seconds": 8.637040583998896,
+  "cost_usd": 0.004541,
+  "model_cache_keys": [
+    "d3f6ffec7424677855546c998d10658078de8877eb2c4678c664d930c6e2b4c8",
+    "58c691ff68134d0e89a8380ebe10014529a0737e00e687f02e7e5572f40bc822",
+    "ea170dc3d00822e8eb67245a921cc251217aed02775c6c18c8858a0a6b7b29f7"
+  ],
+  "cache_hits": 0
+}

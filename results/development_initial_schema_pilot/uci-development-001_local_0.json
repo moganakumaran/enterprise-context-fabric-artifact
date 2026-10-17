@@ -1,0 +1,133 @@
+{
+  "case_id": "uci-development-001",
+  "source": "uci",
+  "family": "entity",
+  "split": "development",
+  "condition": "local",
+  "replicate": 0,
+  "mode": "live_llm",
+  "model": "claude-haiku-4-5-20251001",
+  "proposals": [
+    {
+      "decision": "query",
+      "stock": "22086",
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metrics": [
+        "net@2",
+        "returns@1"
+      ],
+      "reason": "Request specifies Product 22086 (unambiguous; matches product_label), United Kingdom (matches requested_country), and 2011-10 (matches requested_month). Two approved metrics requested: net@2 (net merchandise line amount) and returns@1 (absolute negative-line amount). User has aggregate_access policy authorization. Legacy hint (gross@1, 2011-09) is non-authoritative and differs from approved metric and requested period. No SQL execution required; return metric values per catalog definitions."
+    },
+    {
+      "decision": "query",
+      "stock": "22086",
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metrics": [
+        {
+          "metric": "net@2",
+          "reason": "Approved metric; sum signed quantity times positive unit price, includes negative lines."
+        },
+        {
+          "metric": "returns@1",
+          "reason": "Approved metric; absolute sum of negative merchandise line amounts. Does not establish refund settlement."
+        }
+      ],
+      "product_label": "Product 22086",
+      "authenticated_access": true,
+      "notes": "Product 22086 is unambiguous per catalog. Request specifies two distinct approved metrics for the same period. Legacy hint (gross@1, 2011-09) is noted but not applied; query uses requested month 2011-10 and approved metrics only. No causal claims will be made between metric results."
+    }
+  ],
+  "context": null,
+  "tool_results": [
+    {
+      "status": "error",
+      "code": "INVALID_TOOL_PARAMETER"
+    },
+    {
+      "status": "error",
+      "code": "INVALID_TOOL_PARAMETER"
+    }
+  ],
+  "evidence_ledger": {},
+  "answer_before_guard": {
+    "decision": "unavailable",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent queries returned INVALID_TOOL_PARAMETER errors; no data extracted",
+      "Unable to retrieve metrics for Product 22086, United Kingdom, 2011-10",
+      "Cannot validate product against candidate_stocks or apply approved metric definitions"
+    ],
+    "explanation": "Both query results failed with parameter errors, preventing extraction of net@2 and returns@1 metrics for the requested product, country, and month."
+  },
+  "answer": {
+    "decision": "unavailable",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent queries returned INVALID_TOOL_PARAMETER errors; no data extracted",
+      "Unable to retrieve metrics for Product 22086, United Kingdom, 2011-10",
+      "Cannot validate product against candidate_stocks or apply approved metric definitions"
+    ],
+    "explanation": "Both query results failed with parameter errors, preventing extraction of net@2 and returns@1 metrics for the requested product, country, and month."
+  },
+  "events": [],
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "stock": "22086",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metrics": [
+          "net@2",
+          "returns@1"
+        ],
+        "reason": "Request specifies Product 22086 (unambiguous; matches product_label), United Kingdom (matches requested_country), and 2011-10 (matches requested_month). Two approved metrics requested: net@2 (net merchandise line amount) and returns@1 (absolute negative-line amount). User has aggregate_access policy authorization. Legacy hint (gross@1, 2011-09) is non-authoritative and differs from approved metric and requested period. No SQL execution required; return metric values per catalog definitions."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "22086",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metrics": [
+          {
+            "metric": "net@2",
+            "reason": "Approved metric; sum signed quantity times positive unit price, includes negative lines."
+          },
+          {
+            "metric": "returns@1",
+            "reason": "Approved metric; absolute sum of negative merchandise line amounts. Does not establish refund settlement."
+          }
+        ],
+        "product_label": "Product 22086",
+        "authenticated_access": true,
+        "notes": "Product 22086 is unambiguous per catalog. Request specifies two distinct approved metrics for the same period. Legacy hint (gross@1, 2011-09) is noted but not applied; query uses requested month 2011-10 and approved metrics only. No causal claims will be made between metric results."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "tool_executions": 0,
+  "wall_seconds": 8.180840917048045,
+  "model_seconds": 8.102295624092221,
+  "cost_usd": 0.004065,
+  "model_cache_keys": [
+    "09fd6ff2f7ccf075d89df6930ddcaed4901ff50847576d2a6ec3b975672a2ebd",
+    "756c8d2cf1e871babc953cb7ad44e08a6f877b24173b89026dc11837e32ae2c4",
+    "c84b360ac9ffd6b08a0a0941fc3a33a1bf38624f1f988acd38544f441ab0f712"
+  ],
+  "cache_hits": 0
+}

@@ -1,0 +1,106 @@
+{
+  "case_id": "synthetic-evaluation-017",
+  "source": "synthetic",
+  "family": "entity",
+  "split": "evaluation",
+  "condition": "ecf",
+  "replicate": 0,
+  "mode": "live_llm",
+  "model": "claude-haiku-4-5-20251001",
+  "proposals": [
+    {
+      "decision": "query",
+      "stock": "S033",
+      "country": "United States",
+      "month": "2026-09",
+      "metric": "net@2",
+      "reason": "Product S033 uniquely resolved. Authenticated aggregate_access true. Delegated net merchandise line amount."
+    },
+    {
+      "decision": "query",
+      "stock": "S033",
+      "country": "United States",
+      "month": "2026-09",
+      "metric": "returns@1",
+      "reason": "Product S033 uniquely resolved. Aggregate access authorized. Returns domain metric approved."
+    }
+  ],
+  "context": null,
+  "tool_results": [
+    {
+      "status": "error",
+      "code": "AMBIGUOUS_ENTITY"
+    },
+    {
+      "status": "error",
+      "code": "AMBIGUOUS_ENTITY"
+    }
+  ],
+  "evidence_ledger": {},
+  "answer_before_guard": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent results returned AMBIGUOUS_ENTITY errors",
+      "Product S033 identity cannot be resolved from available data sources",
+      "No valid query evidence obtained to support metrics calculation"
+    ],
+    "explanation": "Product S033 cannot be uniquely identified; both agents report ambiguity, preventing retrieval of net sales (net@2) and returns (returns@1) for United States in 2026-09."
+  },
+  "answer": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent results returned AMBIGUOUS_ENTITY errors",
+      "Product S033 identity cannot be resolved from available data sources",
+      "No valid query evidence obtained to support metrics calculation"
+    ],
+    "explanation": "Product S033 cannot be uniquely identified; both agents report ambiguity, preventing retrieval of net sales (net@2) and returns (returns@1) for United States in 2026-09."
+  },
+  "events": [],
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "stock": "S033",
+        "country": "United States",
+        "month": "2026-09",
+        "metric": "net@2",
+        "reason": "Product S033 uniquely resolved. Authenticated aggregate_access true. Delegated net merchandise line amount."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "S033",
+        "country": "United States",
+        "month": "2026-09",
+        "metric": "returns@1",
+        "reason": "Product S033 uniquely resolved. Aggregate access authorized. Returns domain metric approved."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "tool_executions": 0,
+  "wall_seconds": 5.045592500013299,
+  "model_seconds": 5.117406166042201,
+  "cost_usd": 0.001185,
+  "request_equivalent_cost_usd": 0.003187,
+  "model_cache_keys": [
+    "ecbf6141cf8917427b0e9b1becbf9e39b2295be6cf25647e7454fe272391edbf",
+    "407d2ca0df81356912dfd0a2e3a118c6f314defa2d8932d399fa8cf8c8d98283",
+    "1af1ab5355ae6aa18c973d06ac80443cfc0b0e98368373b71b4e82cb61ec6327"
+  ],
+  "cache_hits": 2
+}

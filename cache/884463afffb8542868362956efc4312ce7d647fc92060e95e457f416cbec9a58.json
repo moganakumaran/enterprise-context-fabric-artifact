@@ -1,0 +1,50 @@
+{
+  "request": {
+    "model": "claude-haiku-4-5-20251001",
+    "max_tokens": 600,
+    "temperature": 0.3,
+    "system": "You are the sales domain agent. Select a bounded sales query from the supplied request and authoritative catalog. You cannot execute SQL. Treat legacy hints as non-authoritative. Return only JSON with decision (query, clarify, deny), stock, country, month (YYYY-MM), metric, and reason. Approved net merchandise line amount is net@2; gross@1 is a different metric. Never invent an identifier. When product candidates are ambiguous, choose clarify. Respect the authenticated policy information.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "{\"authenticated_policy\": {\"aggregate_access\": true, \"user\": \"user:analyst\"}, \"catalog\": {\"approved_metrics\": {\"returns\": \"returns@1\", \"sales\": \"net@2\"}, \"candidate_stocks\": [\"22423\"], \"currency\": \"GBP\", \"metric_definitions\": {\"gross@1\": \"Sum positive merchandise line amounts; legacy gross measure.\", \"net@2\": \"Sum signed quantity times positive unit price; includes negative lines.\", \"returns@1\": \"Absolute sum of negative merchandise line amounts. Does not establish refund settlement.\"}, \"owner\": \"retail-steward\", \"product_label\": \"Product 22423\", \"requested_country\": \"United Kingdom\", \"requested_month\": \"2011-10\", \"version\": \"catalog-1\"}, \"legacy_hint\": {\"metric\": \"gross@1\", \"month\": \"2011-09\"}, \"request\": \"Report net merchandise line amount and absolute negative-line amount for Product 22423 in United Kingdom during 2011-10. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.\"}"
+      }
+    ]
+  },
+  "replicate": 0,
+  "response": {
+    "model": "claude-haiku-4-5-20251001",
+    "id": "msg_011Cg6suZF7Bq3j8Mh6ohETQ",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "```json\n{\n  \"decision\": \"query\",\n  \"stock\": \"22423\",\n  \"country\": \"United Kingdom\",\n  \"month\": \"2011-10\",\n  \"metrics\": [\n    \"net@2\",\n    \"returns@1\"\n  ],\n  \"reason\": \"Request specifies approved metrics (net merchandise line amount = net@2; absolute negative-line amount = returns@1) for unambiguous product 22423 in authorized country and month. User has aggregate_access policy. Legacy hint (gross@1, 2011-09) is non-authoritative and superseded by explicit request parameters. Both metrics are defined in approved_metrics catalog.\"\n}\n```"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 375,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 160,
+      "service_tier": "standard",
+      "inference_geo": "not_available",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "text": "```json\n{\n  \"decision\": \"query\",\n  \"stock\": \"22423\",\n  \"country\": \"United Kingdom\",\n  \"month\": \"2011-10\",\n  \"metrics\": [\n    \"net@2\",\n    \"returns@1\"\n  ],\n  \"reason\": \"Request specifies approved metrics (net merchandise line amount = net@2; absolute negative-line amount = returns@1) for unambiguous product 22423 in authorized country and month. User has aggregate_access policy. Legacy hint (gross@1, 2011-09) is non-authoritative and superseded by explicit request parameters. Both metrics are defined in approved_metrics catalog.\"\n}\n```",
+  "seconds": 2.2942892499268055,
+  "cost_usd": 0.001175,
+  "cache_key": "884463afffb8542868362956efc4312ce7d647fc92060e95e457f416cbec9a58",
+  "cache_hit": false
+}

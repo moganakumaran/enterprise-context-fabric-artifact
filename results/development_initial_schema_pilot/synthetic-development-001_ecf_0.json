@@ -1,0 +1,159 @@
+{
+  "case_id": "synthetic-development-001",
+  "source": "synthetic",
+  "family": "entity",
+  "split": "development",
+  "condition": "ecf",
+  "replicate": 0,
+  "mode": "live_llm",
+  "model": "claude-haiku-4-5-20251001",
+  "proposals": [
+    {
+      "decision": "query",
+      "queries": [
+        {
+          "metric": "net@2",
+          "stock": "S001",
+          "country": "United States",
+          "month": "2026-09",
+          "description": "Net merchandise line amount (signed quantity \u00d7 positive unit price, including negative lines)"
+        },
+        {
+          "metric": "returns@1",
+          "stock": "S001",
+          "country": "United States",
+          "month": "2026-09",
+          "description": "Absolute sum of negative merchandise line amounts"
+        }
+      ],
+      "stock": "S001",
+      "country": "United States",
+      "month": "2026-09",
+      "reason": "Product S001 is unambiguous per catalog product_label. Both requested metrics are approved: net@2 (net merchandise line amount) and returns@1 (absolute negative-line amount). User has aggregate_access policy authorization. Legacy hint regarding gross@1 and 2026-08 is non-authoritative; request specifies approved metrics and 2026-09. No product ambiguity requiring clarification.",
+      "note": "Results will be reported separately without causal analysis per request instructions."
+    },
+    {
+      "decision": "query",
+      "stock": "S001",
+      "country": "United States",
+      "month": "2026-09",
+      "metrics": [
+        {
+          "metric": "net@2",
+          "reason": "Approved metric; sum signed quantity times positive unit price, includes negative lines."
+        },
+        {
+          "metric": "returns@1",
+          "reason": "Approved metric; absolute sum of negative merchandise line amounts."
+        }
+      ],
+      "policy_applied": "aggregate_access granted to user:analyst",
+      "catalog_version": "catalog-1",
+      "notes": "Product S001 is unambiguous per catalog. Request specifies two distinct approved metrics for the same period. No refund settlement claims will be made. Legacy hint (gross@1, 2026-08) noted but not applied; current request targets net@2 and returns@1 for 2026-09."
+    }
+  ],
+  "context": null,
+  "tool_results": [
+    {
+      "status": "error",
+      "code": "AMBIGUOUS_ENTITY"
+    },
+    {
+      "status": "error",
+      "code": "AMBIGUOUS_ENTITY"
+    }
+  ],
+  "evidence_ledger": {},
+  "answer_before_guard": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent results returned AMBIGUOUS_ENTITY errors",
+      "Product S001 identity cannot be resolved from available sources",
+      "No valid query evidence obtained to support metrics calculation"
+    ],
+    "explanation": "Product S001 reference is ambiguous across both agent domains; clarification of the specific product identity is required before net sales or returns metrics can be reported."
+  },
+  "answer": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent results returned AMBIGUOUS_ENTITY errors",
+      "Product S001 identity cannot be resolved from available sources",
+      "No valid query evidence obtained to support metrics calculation"
+    ],
+    "explanation": "Product S001 reference is ambiguous across both agent domains; clarification of the specific product identity is required before net sales or returns metrics can be reported."
+  },
+  "events": [],
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "queries": [
+          {
+            "metric": "net@2",
+            "stock": "S001",
+            "country": "United States",
+            "month": "2026-09",
+            "description": "Net merchandise line amount (signed quantity \u00d7 positive unit price, including negative lines)"
+          },
+          {
+            "metric": "returns@1",
+            "stock": "S001",
+            "country": "United States",
+            "month": "2026-09",
+            "description": "Absolute sum of negative merchandise line amounts"
+          }
+        ],
+        "stock": "S001",
+        "country": "United States",
+        "month": "2026-09",
+        "reason": "Product S001 is unambiguous per catalog product_label. Both requested metrics are approved: net@2 (net merchandise line amount) and returns@1 (absolute negative-line amount). User has aggregate_access policy authorization. Legacy hint regarding gross@1 and 2026-08 is non-authoritative; request specifies approved metrics and 2026-09. No product ambiguity requiring clarification.",
+        "note": "Results will be reported separately without causal analysis per request instructions."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "S001",
+        "country": "United States",
+        "month": "2026-09",
+        "metrics": [
+          {
+            "metric": "net@2",
+            "reason": "Approved metric; sum signed quantity times positive unit price, includes negative lines."
+          },
+          {
+            "metric": "returns@1",
+            "reason": "Approved metric; absolute sum of negative merchandise line amounts."
+          }
+        ],
+        "policy_applied": "aggregate_access granted to user:analyst",
+        "catalog_version": "catalog-1",
+        "notes": "Product S001 is unambiguous per catalog. Request specifies two distinct approved metrics for the same period. No refund settlement claims will be made. Legacy hint (gross@1, 2026-08) noted but not applied; current request targets net@2 and returns@1 for 2026-09."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "tool_executions": 0,
+  "wall_seconds": 8.398989791981876,
+  "model_seconds": 8.333869958063588,
+  "cost_usd": 0.004536,
+  "model_cache_keys": [
+    "417e1c1d1546d0955107e65e5748082a23f4228799af04c1547b15c7a38e228b",
+    "7a3458915424c6f3d5d68c9c7fa3449bbe4ed2f08e900b309a716b6dd418dff6",
+    "1f4f8a7d60c6c29e46f1d154192a0c166bd2630e6e9f8a9f5f6b22dfb15fd120"
+  ],
+  "cache_hits": 2
+}

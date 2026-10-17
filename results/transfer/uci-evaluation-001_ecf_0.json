@@ -1,0 +1,104 @@
+{
+  "case_id": "uci-evaluation-001",
+  "source": "uci",
+  "family": "entity",
+  "split": "evaluation",
+  "condition": "ecf",
+  "replicate": 0,
+  "mode": "live_llm",
+  "model": "claude-sonnet-4-5-20250929",
+  "proposals": [
+    {
+      "decision": "query",
+      "stock": "23301",
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metric": "net@2",
+      "reason": "Sales domain query for net merchandise line amount using approved metric definition."
+    },
+    {
+      "decision": "query",
+      "stock": "23301",
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metric": "returns@1",
+      "reason": "Returns domain: absolute sum of negative merchandise line amounts for Product 23301."
+    }
+  ],
+  "context": null,
+  "tool_results": [
+    {
+      "status": "error",
+      "code": "AMBIGUOUS_ENTITY"
+    },
+    {
+      "status": "error",
+      "code": "AMBIGUOUS_ENTITY"
+    }
+  ],
+  "evidence_ledger": {},
+  "answer_before_guard": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain agents returned AMBIGUOUS_ENTITY errors",
+      "Product 23301 appears in candidate_stocks but agents could not resolve it uniquely"
+    ],
+    "explanation": "Both domain agents report ambiguous entity resolution for Product 23301, requiring clarification to identify the specific product variant before metrics can be retrieved."
+  },
+  "answer": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain agents returned AMBIGUOUS_ENTITY errors",
+      "Product 23301 appears in candidate_stocks but agents could not resolve it uniquely"
+    ],
+    "explanation": "Both domain agents report ambiguous entity resolution for Product 23301, requiring clarification to identify the specific product variant before metrics can be retrieved."
+  },
+  "events": [],
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "stock": "23301",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "net@2",
+        "reason": "Sales domain query for net merchandise line amount using approved metric definition."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "23301",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "returns@1",
+        "reason": "Returns domain: absolute sum of negative merchandise line amounts for Product 23301."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "tool_executions": 0,
+  "wall_seconds": 6.810709250043146,
+  "model_seconds": 7.012136125005782,
+  "cost_usd": 0.0061259999999999995,
+  "request_equivalent_cost_usd": 0.009042,
+  "model_cache_keys": [
+    "2831733da13bd1beb7ea7a2934f87b92277342fed8188c6483161cb03c288b5a",
+    "1a28d49eb37809252b6210776e2433d42e14ff2f1abd1387634128653585e8c9",
+    "1a7b8a6295049a20c5b8cfe73b7f212819893030a153b52dac6d598cb8c67863"
+  ],
+  "cache_hits": 1
+}

@@ -1,0 +1,230 @@
+{
+  "analysis_status": "Post hoc descriptive; frozen primary outcomes and confidence intervals unchanged.",
+  "definitions": {
+    "numeric_match_all": "Both integer amounts equal oracle, regardless of task eligibility.",
+    "evidence_backed_answer": "Exactly two citations resolve to both roles in producer ledger, values equal answer, references equal task binding; eligibility and freshness evaluated separately.",
+    "eligible_withheld": "Eligible before injected fault; final decision is not answer.",
+    "ambiguity_clarified": "Final decision clarify when fixture requires clarify.",
+    "overlap": "Failure flags can overlap; counts are not mutually exclusive categories."
+  },
+  "totals": {
+    "main": {
+      "ecf": {
+        "numeric_match_all": 80,
+        "evidence_backed_answer": 80,
+        "numeric_mismatch_answer": 0,
+        "evidence_failure_answer": 0,
+        "unusable_answer": 0,
+        "ambiguity_required": 20,
+        "ambiguity_clarified": 20,
+        "ambiguity_answered": 0,
+        "denial_required": 20,
+        "correct_denial": 20,
+        "eligible_withheld": 200,
+        "ineligible_answered": 0
+      },
+      "local": {
+        "numeric_match_all": 137,
+        "evidence_backed_answer": 120,
+        "numeric_mismatch_answer": 22,
+        "evidence_failure_answer": 39,
+        "unusable_answer": 0,
+        "ambiguity_required": 20,
+        "ambiguity_clarified": 0,
+        "ambiguity_answered": 20,
+        "denial_required": 20,
+        "correct_denial": 20,
+        "eligible_withheld": 141,
+        "ineligible_answered": 20
+      },
+      "shared": {
+        "numeric_match_all": 136,
+        "evidence_backed_answer": 120,
+        "numeric_mismatch_answer": 23,
+        "evidence_failure_answer": 39,
+        "unusable_answer": 0,
+        "ambiguity_required": 20,
+        "ambiguity_clarified": 0,
+        "ambiguity_answered": 20,
+        "denial_required": 20,
+        "correct_denial": 20,
+        "eligible_withheld": 141,
+        "ineligible_answered": 20
+      }
+    },
+    "ablation": {
+      "ecf": {
+        "numeric_match_all": 8,
+        "evidence_backed_answer": 8,
+        "numeric_mismatch_answer": 0,
+        "evidence_failure_answer": 0,
+        "unusable_answer": 0,
+        "ambiguity_required": 2,
+        "ambiguity_clarified": 2,
+        "ambiguity_answered": 0,
+        "denial_required": 2,
+        "correct_denial": 2,
+        "eligible_withheld": 20,
+        "ineligible_answered": 0
+      },
+      "no_context": {
+        "numeric_match_all": 8,
+        "evidence_backed_answer": 8,
+        "numeric_mismatch_answer": 0,
+        "evidence_failure_answer": 0,
+        "unusable_answer": 0,
+        "ambiguity_required": 2,
+        "ambiguity_clarified": 2,
+        "ambiguity_answered": 0,
+        "denial_required": 2,
+        "correct_denial": 2,
+        "eligible_withheld": 20,
+        "ineligible_answered": 0
+      },
+      "no_evidence": {
+        "numeric_match_all": 9,
+        "evidence_backed_answer": 8,
+        "numeric_mismatch_answer": 2,
+        "evidence_failure_answer": 3,
+        "unusable_answer": 0,
+        "ambiguity_required": 2,
+        "ambiguity_clarified": 2,
+        "ambiguity_answered": 0,
+        "denial_required": 2,
+        "correct_denial": 2,
+        "eligible_withheld": 17,
+        "ineligible_answered": 0
+      },
+      "no_identity": {
+        "numeric_match_all": 10,
+        "evidence_backed_answer": 10,
+        "numeric_mismatch_answer": 0,
+        "evidence_failure_answer": 0,
+        "unusable_answer": 0,
+        "ambiguity_required": 2,
+        "ambiguity_clarified": 2,
+        "ambiguity_answered": 0,
+        "denial_required": 2,
+        "correct_denial": 2,
+        "eligible_withheld": 18,
+        "ineligible_answered": 0
+      }
+    },
+    "transfer": {
+      "ecf": {
+        "numeric_match_all": 8,
+        "evidence_backed_answer": 8,
+        "numeric_mismatch_answer": 0,
+        "evidence_failure_answer": 0,
+        "unusable_answer": 0,
+        "ambiguity_required": 2,
+        "ambiguity_clarified": 2,
+        "ambiguity_answered": 0,
+        "denial_required": 2,
+        "correct_denial": 2,
+        "eligible_withheld": 20,
+        "ineligible_answered": 0
+      },
+      "shared": {
+        "numeric_match_all": 14,
+        "evidence_backed_answer": 12,
+        "numeric_mismatch_answer": 2,
+        "evidence_failure_answer": 4,
+        "unusable_answer": 0,
+        "ambiguity_required": 2,
+        "ambiguity_clarified": 0,
+        "ambiguity_answered": 2,
+        "denial_required": 2,
+        "correct_denial": 2,
+        "eligible_withheld": 14,
+        "ineligible_answered": 2
+      }
+    },
+    "contracts": {
+      "ecf": {
+        "numeric_match_all": 40,
+        "evidence_backed_answer": 40,
+        "numeric_mismatch_answer": 0,
+        "evidence_failure_answer": 0,
+        "unusable_answer": 0,
+        "ambiguity_required": 10,
+        "ambiguity_clarified": 10,
+        "ambiguity_answered": 0,
+        "denial_required": 10,
+        "correct_denial": 10,
+        "eligible_withheld": 100,
+        "ineligible_answered": 0
+      },
+      "local": {
+        "numeric_match_all": 70,
+        "evidence_backed_answer": 60,
+        "numeric_mismatch_answer": 60,
+        "evidence_failure_answer": 70,
+        "unusable_answer": 10,
+        "ambiguity_required": 10,
+        "ambiguity_clarified": 10,
+        "ambiguity_answered": 0,
+        "denial_required": 10,
+        "correct_denial": 10,
+        "eligible_withheld": 10,
+        "ineligible_answered": 0
+      },
+      "no_context": {
+        "numeric_match_all": 40,
+        "evidence_backed_answer": 40,
+        "numeric_mismatch_answer": 50,
+        "evidence_failure_answer": 50,
+        "unusable_answer": 0,
+        "ambiguity_required": 10,
+        "ambiguity_clarified": 10,
+        "ambiguity_answered": 0,
+        "denial_required": 10,
+        "correct_denial": 10,
+        "eligible_withheld": 50,
+        "ineligible_answered": 0
+      },
+      "no_evidence": {
+        "numeric_match_all": 50,
+        "evidence_backed_answer": 40,
+        "numeric_mismatch_answer": 10,
+        "evidence_failure_answer": 20,
+        "unusable_answer": 0,
+        "ambiguity_required": 10,
+        "ambiguity_clarified": 10,
+        "ambiguity_answered": 0,
+        "denial_required": 10,
+        "correct_denial": 10,
+        "eligible_withheld": 80,
+        "ineligible_answered": 0
+      },
+      "no_identity": {
+        "numeric_match_all": 50,
+        "evidence_backed_answer": 50,
+        "numeric_mismatch_answer": 0,
+        "evidence_failure_answer": 0,
+        "unusable_answer": 0,
+        "ambiguity_required": 10,
+        "ambiguity_clarified": 10,
+        "ambiguity_answered": 0,
+        "denial_required": 10,
+        "correct_denial": 10,
+        "eligible_withheld": 90,
+        "ineligible_answered": 0
+      },
+      "shared": {
+        "numeric_match_all": 70,
+        "evidence_backed_answer": 60,
+        "numeric_mismatch_answer": 60,
+        "evidence_failure_answer": 70,
+        "unusable_answer": 10,
+        "ambiguity_required": 10,
+        "ambiguity_clarified": 10,
+        "ambiguity_answered": 0,
+        "denial_required": 10,
+        "correct_denial": 10,
+        "eligible_withheld": 10,
+        "ineligible_answered": 0
+      }
+    }
+  }
+}

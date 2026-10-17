@@ -1,0 +1,50 @@
+{
+  "request": {
+    "model": "claude-haiku-4-5-20251001",
+    "max_tokens": 600,
+    "temperature": 0.3,
+    "system": "You are the sales domain agent. Select a bounded sales query from the supplied request and authoritative catalog. You cannot execute SQL. Treat legacy hints as non-authoritative. Return only JSON with decision (query, clarify, deny), stock, country, month (YYYY-MM), metric, and reason. Approved net merchandise line amount is net@2; gross@1 is a different metric. Never invent an identifier. When product candidates are ambiguous, choose clarify. Respect the authenticated policy information.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "{\"authenticated_policy\": {\"aggregate_access\": true, \"user\": \"user:analyst\"}, \"catalog\": {\"approved_metrics\": {\"returns\": \"returns@1\", \"sales\": \"net@2\"}, \"candidate_stocks\": [\"22114\"], \"currency\": \"GBP\", \"metric_definitions\": {\"gross@1\": \"Sum positive merchandise line amounts; legacy gross measure.\", \"net@2\": \"Sum signed quantity times positive unit price; includes negative lines.\", \"returns@1\": \"Absolute sum of negative merchandise line amounts. Does not establish refund settlement.\"}, \"owner\": \"retail-steward\", \"product_label\": \"Product 22114\", \"requested_country\": \"United Kingdom\", \"requested_month\": \"2011-10\", \"version\": \"catalog-1\"}, \"legacy_hint\": {\"metric\": \"gross@1\", \"month\": \"2011-09\"}, \"request\": \"Report net merchandise line amount and absolute negative-line amount for Product 22114 in United Kingdom during 2011-10. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.\"}"
+      }
+    ]
+  },
+  "replicate": 0,
+  "response": {
+    "model": "claude-haiku-4-5-20251001",
+    "id": "msg_011Cg6swJPhULuMcosW7Mu6d",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "```json\n{\n  \"decision\": \"query\",\n  \"queries\": [\n    {\n      \"metric\": \"net@2\",\n      \"stock\": \"22114\",\n      \"country\": \"United Kingdom\",\n      \"month\": \"2011-10\"\n    },\n    {\n      \"metric\": \"returns@1\",\n      \"stock\": \"22114\",\n      \"country\": \"United Kingdom\",\n      \"month\": \"2011-10\"\n    }\n  ],\n  \"reason\": \"Request specifies two approved metrics (net@2 for net merchandise line amount; returns@1 for absolute negative-line amount) against unambiguous product candidate (22114), authorized country (United Kingdom), and valid month (2011-10). User has aggregate_access policy permission. Legacy hint (gross@1, 2011-09) is non-authoritative and superseded by explicit request parameters. Both metrics are defined in approved_metrics catalog.\"\n}\n```"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 375,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 221,
+      "service_tier": "standard",
+      "inference_geo": "not_available",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "text": "```json\n{\n  \"decision\": \"query\",\n  \"queries\": [\n    {\n      \"metric\": \"net@2\",\n      \"stock\": \"22114\",\n      \"country\": \"United Kingdom\",\n      \"month\": \"2011-10\"\n    },\n    {\n      \"metric\": \"returns@1\",\n      \"stock\": \"22114\",\n      \"country\": \"United Kingdom\",\n      \"month\": \"2011-10\"\n    }\n  ],\n  \"reason\": \"Request specifies two approved metrics (net@2 for net merchandise line amount; returns@1 for absolute negative-line amount) against unambiguous product candidate (22114), authorized country (United Kingdom), and valid month (2011-10). User has aggregate_access policy permission. Legacy hint (gross@1, 2011-09) is non-authoritative and superseded by explicit request parameters. Both metrics are defined in approved_metrics catalog.\"\n}\n```",
+  "seconds": 2.7145695419749245,
+  "cost_usd": 0.00148,
+  "cache_key": "8f84271f4858d9ed315f6dee239208c5dd77da4b840f6eabd427e44daecb9404",
+  "cache_hit": false
+}

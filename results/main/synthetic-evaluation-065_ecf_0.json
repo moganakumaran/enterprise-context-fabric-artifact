@@ -1,0 +1,106 @@
+{
+  "case_id": "synthetic-evaluation-065",
+  "source": "synthetic",
+  "family": "entity",
+  "split": "evaluation",
+  "condition": "ecf",
+  "replicate": 0,
+  "mode": "live_llm",
+  "model": "claude-haiku-4-5-20251001",
+  "proposals": [
+    {
+      "decision": "query",
+      "stock": "S081",
+      "country": "United States",
+      "month": "2026-09",
+      "metric": "net@2",
+      "reason": "Product S081 uniquely resolved. Authenticated aggregate_access true. Net merchandise line amount delegated to sales role."
+    },
+    {
+      "decision": "query",
+      "stock": "S081",
+      "country": "United States",
+      "month": "2026-09",
+      "metric": "returns@1",
+      "reason": "Product S081 uniquely resolved. Aggregate access authorized. Returns domain metric approved."
+    }
+  ],
+  "context": null,
+  "tool_results": [
+    {
+      "status": "error",
+      "code": "AMBIGUOUS_ENTITY"
+    },
+    {
+      "status": "error",
+      "code": "AMBIGUOUS_ENTITY"
+    }
+  ],
+  "evidence_ledger": {},
+  "answer_before_guard": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent results returned AMBIGUOUS_ENTITY errors",
+      "Product S081 identity cannot be resolved from either agent",
+      "No valid query evidence available to support metrics extraction"
+    ],
+    "explanation": "Product S081 cannot be disambiguated from available agent results; clarification on product identity is required before net sales or returns metrics can be reported."
+  },
+  "answer": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent results returned AMBIGUOUS_ENTITY errors",
+      "Product S081 identity cannot be resolved from either agent",
+      "No valid query evidence available to support metrics extraction"
+    ],
+    "explanation": "Product S081 cannot be disambiguated from available agent results; clarification on product identity is required before net sales or returns metrics can be reported."
+  },
+  "events": [],
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "stock": "S081",
+        "country": "United States",
+        "month": "2026-09",
+        "metric": "net@2",
+        "reason": "Product S081 uniquely resolved. Authenticated aggregate_access true. Net merchandise line amount delegated to sales role."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "S081",
+        "country": "United States",
+        "month": "2026-09",
+        "metric": "returns@1",
+        "reason": "Product S081 uniquely resolved. Aggregate access authorized. Returns domain metric approved."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "tool_executions": 0,
+  "wall_seconds": 4.957543833996169,
+  "model_seconds": 5.159123290912248,
+  "cost_usd": 0.00111,
+  "request_equivalent_cost_usd": 0.003122,
+  "model_cache_keys": [
+    "2e5620196e4aa19a506c7acb8ff81a86898725ba0540f02823139263ebccd4e5",
+    "76dad436b060632668f04222bb57f13b5dee0610087118d250795a0e7aa80314",
+    "d101493517ebadb4ae7084a56c401f36c8eee7bf35c2a82f3e8a54ee740a1f49"
+  ],
+  "cache_hits": 2
+}

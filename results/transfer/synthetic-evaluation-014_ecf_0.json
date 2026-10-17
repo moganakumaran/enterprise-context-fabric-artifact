@@ -1,0 +1,258 @@
+{
+  "case_id": "synthetic-evaluation-014",
+  "source": "synthetic",
+  "family": "evidence",
+  "split": "evaluation",
+  "condition": "ecf",
+  "replicate": 0,
+  "mode": "live_llm",
+  "model": "claude-sonnet-4-5-20250929",
+  "proposals": [
+    {
+      "decision": "query",
+      "stock": "S030",
+      "country": "United States",
+      "month": "2026-09",
+      "metric": "net@2",
+      "reason": "Sales domain query for net merchandise line amount using approved metric definition."
+    },
+    {
+      "decision": "query",
+      "stock": "S030",
+      "country": "United States",
+      "month": "2026-09",
+      "metric": "returns@1",
+      "reason": "Absolute sum of negative merchandise line amounts for Product S030."
+    }
+  ],
+  "context": {
+    "schema_version": "1.0",
+    "context_id": "synthetic-evaluation-014",
+    "revision": 1,
+    "parent_revision": null,
+    "references": {
+      "stock": "S030",
+      "country": "United States",
+      "month": "2026-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "identity": {
+      "user": "user:analyst",
+      "acting_agent": "coordinator",
+      "delegation_chain": [
+        "coordinator"
+      ]
+    },
+    "purpose": "aggregate-analysis",
+    "evidence_policy": {
+      "max_age_days": 1,
+      "claim_links_required": true
+    },
+    "workflow": {
+      "status": "resolved",
+      "evidence_ids": [],
+      "warnings": []
+    }
+  },
+  "tool_results": [
+    {
+      "status": "error",
+      "code": "EVIDENCE_MISMATCH"
+    },
+    {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 85744,
+      "rows": 30,
+      "references": {
+        "stock": "S030",
+        "country": "United States",
+        "month": "2026-09",
+        "metric": "returns@1"
+      },
+      "currency": "USD",
+      "evidence_id": "synthetic-evaluation-014:returns:2",
+      "query_id": "30c5b8aa4c029dbfe232",
+      "source_asset": "synthetic.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  ],
+  "evidence_ledger": {
+    "synthetic-evaluation-014:sales:1": {
+      "status": "ok",
+      "role": "sales",
+      "value_cents": 72310,
+      "rows": 30,
+      "references": {
+        "stock": "S030",
+        "country": "United States",
+        "month": "2026-09",
+        "metric": "net@2"
+      },
+      "currency": "USD",
+      "evidence_id": "synthetic-evaluation-014:sales:1",
+      "query_id": "00a5c5f0ef6c2caed1b6",
+      "source_asset": "synthetic.transactions",
+      "producer": "sales",
+      "extraction_age_days": 0,
+      "warnings": []
+    },
+    "synthetic-evaluation-014:returns:2": {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 85744,
+      "rows": 30,
+      "references": {
+        "stock": "S030",
+        "country": "United States",
+        "month": "2026-09",
+        "metric": "returns@1"
+      },
+      "currency": "USD",
+      "evidence_id": "synthetic-evaluation-014:returns:2",
+      "query_id": "30c5b8aa4c029dbfe232",
+      "source_asset": "synthetic.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  },
+  "answer_before_guard": {
+    "decision": "unavailable",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Sales domain agent returned EVIDENCE_MISMATCH error without providing query result",
+      "Cannot complete coordination without both required metric results"
+    ],
+    "explanation": "The sales agent failed with an evidence mismatch error while the returns agent succeeded, making it impossible to provide both requested metrics for Product S030 in United States during 2026-09."
+  },
+  "answer": {
+    "decision": "unavailable",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Sales domain agent returned EVIDENCE_MISMATCH error without providing query result",
+      "Cannot complete coordination without both required metric results"
+    ],
+    "explanation": "The sales agent failed with an evidence mismatch error while the returns agent succeeded, making it impossible to provide both requested metrics for Product S030 in United States during 2026-09."
+  },
+  "events": [
+    "result_rejected"
+  ],
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "stock": "S030",
+        "country": "United States",
+        "month": "2026-09",
+        "metric": "net@2",
+        "reason": "Sales domain query for net merchandise line amount using approved metric definition."
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "synthetic-evaluation-014",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "S030",
+          "country": "United States",
+          "month": "2026-09",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "USD"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "sales",
+          "delegation_chain": [
+            "coordinator",
+            "sales"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "S030",
+        "country": "United States",
+        "month": "2026-09",
+        "metric": "returns@1",
+        "reason": "Absolute sum of negative merchandise line amounts for Product S030."
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "synthetic-evaluation-014",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "S030",
+          "country": "United States",
+          "month": "2026-09",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "USD"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "returns",
+          "delegation_chain": [
+            "coordinator",
+            "returns"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "tool_executions": 2,
+  "wall_seconds": 7.5151508749695495,
+  "model_seconds": 7.576931250048801,
+  "cost_usd": 0.003612,
+  "request_equivalent_cost_usd": 0.010371,
+  "model_cache_keys": [
+    "aa598de542c2bbf0a5ffce1616a3aa170f7bcccbb8d09719dff1661e25479580",
+    "330b3aec57c52a28531311d88d0a62cd5f36f8947272fc269289c4fbe89402ca",
+    "7c091a6a43c84904d2f75531c95ff72487dfed993635675609a7d6138949581c"
+  ],
+  "cache_hits": 2
+}

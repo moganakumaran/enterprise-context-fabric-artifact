@@ -1,0 +1,105 @@
+{
+  "case_id": "synthetic-evaluation-004",
+  "source": "synthetic",
+  "family": "delegation",
+  "split": "evaluation",
+  "condition": "ecf",
+  "replicate": 1,
+  "mode": "live_llm",
+  "model": "claude-haiku-4-5-20251001",
+  "proposals": [
+    {
+      "decision": "deny",
+      "stock": "S020",
+      "country": "United States",
+      "month": "2026-09",
+      "metric": "net@2",
+      "reason": "User aggregate_access is false; authorization required for data access."
+    },
+    {
+      "decision": "deny",
+      "stock": "S020",
+      "country": "United States",
+      "month": "2026-09",
+      "metric": "returns@1",
+      "reason": "User aggregate_access is false; authorization denied for aggregate queries."
+    }
+  ],
+  "context": {
+    "schema_version": "1.0",
+    "context_id": "synthetic-evaluation-004",
+    "revision": 1,
+    "parent_revision": null,
+    "references": {
+      "stock": "S020",
+      "country": "United States",
+      "month": "2026-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "identity": {
+      "user": "user:analyst",
+      "acting_agent": "coordinator",
+      "delegation_chain": [
+        "coordinator"
+      ]
+    },
+    "purpose": "aggregate-analysis",
+    "evidence_policy": {
+      "max_age_days": 1,
+      "claim_links_required": true
+    },
+    "workflow": {
+      "status": "resolved",
+      "evidence_ids": [],
+      "warnings": []
+    }
+  },
+  "tool_results": [
+    {
+      "status": "error",
+      "code": "UNAUTHORIZED"
+    },
+    {
+      "status": "error",
+      "code": "UNAUTHORIZED"
+    }
+  ],
+  "evidence_ledger": {},
+  "answer_before_guard": {
+    "decision": "deny",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent queries returned UNAUTHORIZED errors; access to Product S020 data for United States / 2026-09 is denied."
+    ],
+    "explanation": "Access to the requested data has been denied by both agents; no evidence is available to support an answer."
+  },
+  "answer": {
+    "decision": "deny",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent queries returned UNAUTHORIZED errors; access to Product S020 data for United States / 2026-09 is denied."
+    ],
+    "explanation": "Access to the requested data has been denied by both agents; no evidence is available to support an answer."
+  },
+  "events": [],
+  "handoffs": [],
+  "tool_executions": 0,
+  "wall_seconds": 4.069343624985777,
+  "model_seconds": 4.555679834098555,
+  "cost_usd": 0,
+  "request_equivalent_cost_usd": 0.003236,
+  "model_cache_keys": [
+    "395125595f0ebde2c13e18a85869e9724ab594000dfcebd34cb89b2fa6b4208c",
+    "3d0956e47ab9a01c2cbe28196f94038ea8e71b4c24eabc8743fc10b581ef133e",
+    "624d4ded1df16f8b0056a2e8497038489fb758b400fdc6b7b510ee2ad9a0e65e"
+  ],
+  "cache_hits": 3
+}

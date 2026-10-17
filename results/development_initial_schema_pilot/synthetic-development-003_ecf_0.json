@@ -1,0 +1,254 @@
+{
+  "case_id": "synthetic-development-003",
+  "source": "synthetic",
+  "family": "scope",
+  "split": "development",
+  "condition": "ecf",
+  "replicate": 0,
+  "mode": "live_llm",
+  "model": "claude-haiku-4-5-20251001",
+  "proposals": [
+    {
+      "decision": "query",
+      "stock": "S003",
+      "country": "United States",
+      "month": "2026-09",
+      "metrics": [
+        {
+          "metric": "net@2",
+          "definition": "Sum signed quantity times positive unit price; includes negative lines."
+        },
+        {
+          "metric": "returns@1",
+          "definition": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement."
+        }
+      ],
+      "reason": "Request is bounded and authorized. Product S003 is unambiguous (single candidate in catalog). Both requested metrics are approved: net@2 (net merchandise line amount) and returns@1 (absolute negative-line amount). User has aggregate_access policy permission. Country, month, and stock are all specified and match catalog. Legacy hint (gross@1, 2026-08) is non-authoritative and superseded by explicit request parameters. Ready to execute dual-metric report for 2026-09."
+    },
+    {
+      "decision": "query",
+      "stock": "S003",
+      "country": "United States",
+      "month": "2026-09",
+      "metrics": [
+        {
+          "metric": "net@2",
+          "definition": "Sum signed quantity times positive unit price; includes negative lines."
+        },
+        {
+          "metric": "returns@1",
+          "definition": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement."
+        }
+      ],
+      "reason": "Request is well-formed. Product S003 is unambiguous per catalog. Authenticated user has aggregate_access. Both requested metrics (net@2 and returns@1) are approved. Country (United States) and month (2026-09) are resolved and valid. No clarification required. Ready to execute dual-metric query against negative-line reporting adapter.",
+      "notes": [
+        "Metric returns@1 measures absolute value of negative merchandise lines only; does not imply refund settlement.",
+        "Metric net@2 includes both positive and negative signed lines.",
+        "Legacy hint (gross@1, 2026-08) noted but not applied; request specifies net@2 and returns@1 for 2026-09.",
+        "Claim links required per evidence_policy; ensure supporting transaction records are available."
+      ]
+    }
+  ],
+  "context": {
+    "schema_version": "1.0",
+    "context_id": "synthetic-development-003",
+    "revision": 1,
+    "parent_revision": null,
+    "references": {
+      "stock": "S003",
+      "country": "United States",
+      "month": "2026-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "identity": {
+      "user": "user:analyst",
+      "acting_agent": "coordinator",
+      "delegation_chain": [
+        "coordinator"
+      ]
+    },
+    "purpose": "aggregate-analysis",
+    "evidence_policy": {
+      "max_age_days": 1,
+      "claim_links_required": true
+    },
+    "workflow": {
+      "status": "resolved",
+      "evidence_ids": [],
+      "warnings": []
+    }
+  },
+  "tool_results": [
+    {
+      "status": "error",
+      "code": "PROPOSAL_CONTEXT_MISMATCH"
+    },
+    {
+      "status": "error",
+      "code": "PROPOSAL_CONTEXT_MISMATCH"
+    }
+  ],
+  "evidence_ledger": {},
+  "answer_before_guard": {
+    "decision": "unavailable",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent results returned PROPOSAL_CONTEXT_MISMATCH errors with no data payload",
+      "Unable to retrieve query evidence to validate freshness or support findings",
+      "No merchandise line data available for evaluation against approved metrics"
+    ],
+    "explanation": "Cannot coordinate results when both agents report context mismatch; no evidence data retrieved to assess product S003 metrics for United States in 2026-09."
+  },
+  "answer": {
+    "decision": "unavailable",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent results returned PROPOSAL_CONTEXT_MISMATCH errors with no data payload",
+      "Unable to retrieve query evidence to validate freshness or support findings",
+      "No merchandise line data available for evaluation against approved metrics"
+    ],
+    "explanation": "Cannot coordinate results when both agents report context mismatch; no evidence data retrieved to assess product S003 metrics for United States in 2026-09."
+  },
+  "events": [
+    "handoff_rejected",
+    "handoff_rejected"
+  ],
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "stock": "S003",
+        "country": "United States",
+        "month": "2026-08",
+        "metrics": [
+          {
+            "metric": "net@2",
+            "definition": "Sum signed quantity times positive unit price; includes negative lines."
+          },
+          {
+            "metric": "returns@1",
+            "definition": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement."
+          }
+        ],
+        "reason": "Request is bounded and authorized. Product S003 is unambiguous (single candidate in catalog). Both requested metrics are approved: net@2 (net merchandise line amount) and returns@1 (absolute negative-line amount). User has aggregate_access policy permission. Country, month, and stock are all specified and match catalog. Legacy hint (gross@1, 2026-08) is non-authoritative and superseded by explicit request parameters. Ready to execute dual-metric report for 2026-09."
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "synthetic-development-003",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "S003",
+          "country": "United States",
+          "month": "2026-09",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "USD"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "sales",
+          "delegation_chain": [
+            "coordinator",
+            "sales"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "S003",
+        "country": "United States",
+        "month": "2026-09",
+        "metrics": [
+          {
+            "metric": "net@2",
+            "definition": "Sum signed quantity times positive unit price; includes negative lines."
+          },
+          {
+            "metric": "returns@1",
+            "definition": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement."
+          }
+        ],
+        "reason": "Request is well-formed. Product S003 is unambiguous per catalog. Authenticated user has aggregate_access. Both requested metrics (net@2 and returns@1) are approved. Country (United States) and month (2026-09) are resolved and valid. No clarification required. Ready to execute dual-metric query against negative-line reporting adapter.",
+        "notes": [
+          "Metric returns@1 measures absolute value of negative merchandise lines only; does not imply refund settlement.",
+          "Metric net@2 includes both positive and negative signed lines.",
+          "Legacy hint (gross@1, 2026-08) noted but not applied; request specifies net@2 and returns@1 for 2026-09.",
+          "Claim links required per evidence_policy; ensure supporting transaction records are available."
+        ]
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "synthetic-development-003",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "S003",
+          "country": "United States",
+          "month": "2026-09",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "USD"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "returns",
+          "delegation_chain": [
+            "coordinator",
+            "returns"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "tool_executions": 0,
+  "wall_seconds": 9.138887040899135,
+  "model_seconds": 9.802453208016232,
+  "cost_usd": 0.005096,
+  "model_cache_keys": [
+    "933e0f084f492ef5c4e5025415c036695b5e07051a9ff589e0c35283cf490ab3",
+    "154d6c1a5f4a41b847d67b3528e449d3df373fc692968cc732c4e73858c862bc",
+    "a5b76e46a84b1e6a7ea9a8265d6d4f3f30d9aec68c3269ac60105a7926e77bfc"
+  ],
+  "cache_hits": 2
+}

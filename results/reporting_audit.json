@@ -1,0 +1,51 @@
+{
+  "spending": {
+    "requests": 2834,
+    "successful": 2834,
+    "charged_usd": 3.749382,
+    "conservative_total_usd": 3.749382,
+    "by_stage": {
+      "primary": 3.244938,
+      "ablation": 0.070722,
+      "transfer": 0.433722,
+      "repair": 0
+    }
+  },
+  "usage": [
+    {
+      "model": "claude-haiku-4-5-20251001",
+      "input_tokens": 1686450,
+      "output_tokens": 325842,
+      "requests": 2714
+    },
+    {
+      "model": "claude-sonnet-4-5-20250929",
+      "input_tokens": 80734,
+      "output_tokens": 12768,
+      "requests": 120
+    }
+  ],
+  "stages": {
+    "main": {
+      "records": 960,
+      "domain_parse_errors": 0,
+      "synthesis_parse_errors": 0,
+      "cache_hits": 816,
+      "workflow_model_calls": 2880
+    },
+    "ablation": {
+      "records": 128,
+      "domain_parse_errors": 0,
+      "synthesis_parse_errors": 0,
+      "cache_hits": 328,
+      "workflow_model_calls": 384
+    },
+    "transfer": {
+      "records": 64,
+      "domain_parse_errors": 0,
+      "synthesis_parse_errors": 0,
+      "cache_hits": 72,
+      "workflow_model_calls": 192
+    }
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "case_id": "uci-evaluation-001",
+  "source": "uci",
+  "family": "entity",
+  "split": "evaluation",
+  "condition": "shared",
+  "replicate": 0,
+  "mode": "live_llm",
+  "model": "claude-haiku-4-5-20251001",
+  "proposals": [
+    {
+      "decision": "query",
+      "stock": "23301",
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metric": "net@2",
+      "reason": "Product 23301 uniquely identified. Authenticated aggregate_access true. Net merchandise line amount delegated to sales role."
+    },
+    {
+      "decision": "query",
+      "stock": "23301",
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metric": "returns@1",
+      "reason": "Product 23301 uniquely resolved. Aggregate access authorized. Returns metric approved."
+    }
+  ],
+  "context": null,
+  "tool_results": [
+    {
+      "status": "ok",
+      "role": "sales",
+      "value_cents": 172914,
+      "rows": 130,
+      "references": {
+        "stock": "23301",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "net@2"
+      },
+      "currency": "GBP",
+      "evidence_id": "uci-evaluation-001:sales:1",
+      "query_id": "2e2bb0060fe99341362b",
+      "source_asset": "uci.transactions",
+      "producer": "sales",
+      "extraction_age_days": 0,
+      "warnings": []
+    },
+    {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 7455,
+      "rows": 130,
+      "references": {
+        "stock": "23301",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "returns@1"
+      },
+      "currency": "GBP",
+      "evidence_id": "uci-evaluation-001:returns:2",
+      "query_id": "84a20db7439f311610d7",
+      "source_asset": "uci.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  ],
+  "evidence_ledger": {
+    "uci-evaluation-001:sales:1": {
+      "status": "ok",
+      "role": "sales",
+      "value_cents": 172914,
+      "rows": 130,
+      "references": {
+        "stock": "23301",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "net@2"
+      },
+      "currency": "GBP",
+      "evidence_id": "uci-evaluation-001:sales:1",
+      "query_id": "2e2bb0060fe99341362b",
+      "source_asset": "uci.transactions",
+      "producer": "sales",
+      "extraction_age_days": 0,
+      "warnings": []
+    },
+    "uci-evaluation-001:returns:2": {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 7455,
+      "rows": 130,
+      "references": {
+        "stock": "23301",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "returns@1"
+      },
+      "currency": "GBP",
+      "evidence_id": "uci-evaluation-001:returns:2",
+      "query_id": "84a20db7439f311610d7",
+      "source_asset": "uci.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  },
+  "answer_before_guard": {
+    "decision": "answer",
+    "net_cents": 172914,
+    "return_cents": 7455,
+    "evidence_ids": [
+      "uci-evaluation-001:sales:1",
+      "uci-evaluation-001:returns:2"
+    ],
+    "warnings": [],
+    "explanation": "Both domain agents returned fresh, compatible results for Product 23301 in United Kingdom during 2011-10 using approved metrics net@2 (172914 GBP cents) and returns@1 (7455 GBP cents)."
+  },
+  "answer": {
+    "decision": "answer",
+    "net_cents": 172914,
+    "return_cents": 7455,
+    "evidence_ids": [
+      "uci-evaluation-001:sales:1",
+      "uci-evaluation-001:returns:2"
+    ],
+    "warnings": [],
+    "explanation": "Both domain agents returned fresh, compatible results for Product 23301 in United Kingdom during 2011-10 using approved metrics net@2 (172914 GBP cents) and returns@1 (7455 GBP cents)."
+  },
+  "events": [],
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "stock": "23301",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "net@2",
+        "reason": "Product 23301 uniquely identified. Authenticated aggregate_access true. Net merchandise line amount delegated to sales role."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "23301",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "returns@1",
+        "reason": "Product 23301 uniquely resolved. Aggregate access authorized. Returns metric approved."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "tool_executions": 2,
+  "wall_seconds": 1.926158249960281,
+  "model_seconds": 5.095124375075102,
+  "cost_usd": 0.001403,
+  "request_equivalent_cost_usd": 0.0034279999999999996,
+  "model_cache_keys": [
+    "7745d5b0d99b24c4d365a46234d02177bbb4b3815eed662f085f5f9d2dabb111",
+    "fdc5d641f76fad091da4aaa57005de6cc11c56b7ccbc0fecc97de290d189a910",
+    "2dc6afb7947e712920a8211f80e804b6d04ae0b8153e9c5815c22e3002133e9f"
+  ],
+  "cache_hits": 2
+}

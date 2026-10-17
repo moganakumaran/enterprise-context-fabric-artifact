@@ -1,0 +1,106 @@
+{
+  "case_id": "uci-evaluation-017",
+  "source": "uci",
+  "family": "entity",
+  "split": "evaluation",
+  "condition": "ecf",
+  "replicate": 0,
+  "mode": "live_llm",
+  "model": "claude-haiku-4-5-20251001",
+  "proposals": [
+    {
+      "decision": "query",
+      "stock": "20724",
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metric": "net@2",
+      "reason": "Product 20724 uniquely identified. Authenticated aggregate_access true. Delegated net merchandise line measure."
+    },
+    {
+      "decision": "query",
+      "stock": "20724",
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metric": "returns@1",
+      "reason": "Product 20724 uniquely resolved. Aggregate access authorized. Returns domain metric approved."
+    }
+  ],
+  "context": null,
+  "tool_results": [
+    {
+      "status": "error",
+      "code": "AMBIGUOUS_ENTITY"
+    },
+    {
+      "status": "error",
+      "code": "AMBIGUOUS_ENTITY"
+    }
+  ],
+  "evidence_ledger": {},
+  "answer_before_guard": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent results returned AMBIGUOUS_ENTITY errors",
+      "Product 20724 identity cannot be resolved despite being listed in candidate_stocks",
+      "No valid query evidence obtained from either agent"
+    ],
+    "explanation": "Product 20724 cannot be disambiguated from available data; both agents report entity ambiguity, preventing metric calculation for the requested period."
+  },
+  "answer": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent results returned AMBIGUOUS_ENTITY errors",
+      "Product 20724 identity cannot be resolved despite being listed in candidate_stocks",
+      "No valid query evidence obtained from either agent"
+    ],
+    "explanation": "Product 20724 cannot be disambiguated from available data; both agents report entity ambiguity, preventing metric calculation for the requested period."
+  },
+  "events": [],
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "stock": "20724",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "net@2",
+        "reason": "Product 20724 uniquely identified. Authenticated aggregate_access true. Delegated net merchandise line measure."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "20724",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "returns@1",
+        "reason": "Product 20724 uniquely resolved. Aggregate access authorized. Returns domain metric approved."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "tool_executions": 0,
+  "wall_seconds": 4.922621583100408,
+  "model_seconds": 5.003924166900106,
+  "cost_usd": 0.0021219999999999998,
+  "request_equivalent_cost_usd": 0.003149,
+  "model_cache_keys": [
+    "3abb3b91f57d2c13d1890977f3023ef2381e1d1758fd24710f13621f29216278",
+    "b6cbabd87a93217f08ba285c3114c8c6226adbd20135cabadfa4205bd0b0aad1",
+    "91f74272e713e594b4c38e8c0fb1ba4aa7fc614d3f6e171bc44fa7b2c89ceb67"
+  ],
+  "cache_hits": 1
+}

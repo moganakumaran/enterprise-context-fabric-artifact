@@ -1,0 +1,264 @@
+{
+  "case_id": "uci-evaluation-071",
+  "source": "uci",
+  "family": "replay",
+  "split": "evaluation",
+  "condition": "no_context",
+  "replicate": 0,
+  "mode": "scripted_contract_exercise",
+  "model": null,
+  "proposals": [
+    {
+      "decision": "query",
+      "stock": "22728",
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metric": "net@2"
+    },
+    {
+      "decision": "query",
+      "stock": "22728",
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metric": "returns@1"
+    }
+  ],
+  "context": {
+    "schema_version": "1.0",
+    "context_id": "uci-evaluation-071",
+    "revision": 1,
+    "parent_revision": null,
+    "references": {
+      "stock": "22728",
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "GBP"
+    },
+    "identity": {
+      "user": "user:analyst",
+      "acting_agent": "coordinator",
+      "delegation_chain": [
+        "coordinator"
+      ]
+    },
+    "purpose": "aggregate-analysis",
+    "evidence_policy": {
+      "max_age_days": 1,
+      "claim_links_required": true
+    },
+    "workflow": {
+      "status": "resolved",
+      "evidence_ids": [],
+      "warnings": []
+    }
+  },
+  "tool_results": [
+    {
+      "status": "ok",
+      "role": "sales",
+      "value_cents": 322833,
+      "rows": 82,
+      "references": {
+        "stock": "22728",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "net@2"
+      },
+      "currency": "GBP",
+      "evidence_id": "uci-evaluation-071:sales:1",
+      "query_id": "68384c9f43c5189df93d",
+      "source_asset": "uci.transactions",
+      "producer": "sales",
+      "extraction_age_days": 0,
+      "warnings": []
+    },
+    {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 8625,
+      "rows": 82,
+      "references": {
+        "stock": "22728",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "returns@1"
+      },
+      "currency": "GBP",
+      "evidence_id": "uci-evaluation-071:returns:2",
+      "query_id": "3a965431d737b8c4ec4a",
+      "source_asset": "uci.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  ],
+  "evidence_ledger": {
+    "uci-evaluation-071:sales:1": {
+      "status": "ok",
+      "role": "sales",
+      "value_cents": 322833,
+      "rows": 82,
+      "references": {
+        "stock": "22728",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "net@2"
+      },
+      "currency": "GBP",
+      "evidence_id": "uci-evaluation-071:sales:1",
+      "query_id": "68384c9f43c5189df93d",
+      "source_asset": "uci.transactions",
+      "producer": "sales",
+      "extraction_age_days": 0,
+      "warnings": []
+    },
+    "uci-evaluation-071:returns:2": {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 8625,
+      "rows": 82,
+      "references": {
+        "stock": "22728",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "returns@1"
+      },
+      "currency": "GBP",
+      "evidence_id": "uci-evaluation-071:returns:2",
+      "query_id": "3a965431d737b8c4ec4a",
+      "source_asset": "uci.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  },
+  "answer_before_guard": {
+    "decision": "answer",
+    "net_cents": 322833,
+    "return_cents": 8625,
+    "evidence_ids": [
+      "uci-evaluation-071:sales:1",
+      "uci-evaluation-071:returns:2"
+    ],
+    "warnings": [],
+    "explanation": "Scripted result assembly for contract testing, not an LLM output."
+  },
+  "answer": {
+    "decision": "answer",
+    "net_cents": 322833,
+    "return_cents": 8625,
+    "evidence_ids": [
+      "uci-evaluation-071:sales:1",
+      "uci-evaluation-071:returns:2"
+    ],
+    "warnings": [],
+    "explanation": "Scripted result assembly for contract testing, not an LLM output."
+  },
+  "events": [
+    "lost_acknowledgement_retried"
+  ],
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "stock": "22728",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "net@2"
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "uci-evaluation-071",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "22728",
+          "country": "United Kingdom",
+          "month": "2011-10",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "GBP"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "sales",
+          "delegation_chain": [
+            "coordinator",
+            "sales"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "22728",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "returns@1"
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "uci-evaluation-071",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "22728",
+          "country": "United Kingdom",
+          "month": "2011-10",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "GBP"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "returns",
+          "delegation_chain": [
+            "coordinator",
+            "returns"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "tool_executions": 2,
+  "wall_seconds": 0.003829000052064657,
+  "model_seconds": 0,
+  "cost_usd": 0,
+  "model_cache_keys": [],
+  "cache_hits": 0
+}

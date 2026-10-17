@@ -1,0 +1,106 @@
+{
+  "case_id": "uci-evaluation-017",
+  "source": "uci",
+  "family": "entity",
+  "split": "evaluation",
+  "condition": "ecf",
+  "replicate": 1,
+  "mode": "live_llm",
+  "model": "claude-haiku-4-5-20251001",
+  "proposals": [
+    {
+      "decision": "query",
+      "stock": "20724",
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metric": "net@2",
+      "reason": "Product 20724 uniquely identified. Aggregate access authorized. Net merchandise line amount requested for sales domain."
+    },
+    {
+      "decision": "query",
+      "stock": "20724",
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metric": "returns@1",
+      "reason": "Product 20724 uniquely resolved. Aggregate access authorized. Returns domain metric requested."
+    }
+  ],
+  "context": null,
+  "tool_results": [
+    {
+      "status": "error",
+      "code": "AMBIGUOUS_ENTITY"
+    },
+    {
+      "status": "error",
+      "code": "AMBIGUOUS_ENTITY"
+    }
+  ],
+  "evidence_ledger": {},
+  "answer_before_guard": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent results returned AMBIGUOUS_ENTITY errors",
+      "Product 20724 identity cannot be resolved from available data sources",
+      "No valid query evidence obtained to support metric calculations"
+    ],
+    "explanation": "Product 20724 cannot be disambiguated from the catalog; both agents failed to resolve the entity, preventing calculation of net@2 and returns@1 metrics for the requested period."
+  },
+  "answer": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent results returned AMBIGUOUS_ENTITY errors",
+      "Product 20724 identity cannot be resolved from available data sources",
+      "No valid query evidence obtained to support metric calculations"
+    ],
+    "explanation": "Product 20724 cannot be disambiguated from the catalog; both agents failed to resolve the entity, preventing calculation of net@2 and returns@1 metrics for the requested period."
+  },
+  "events": [],
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "stock": "20724",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "net@2",
+        "reason": "Product 20724 uniquely identified. Aggregate access authorized. Net merchandise line amount requested for sales domain."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "20724",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "returns@1",
+        "reason": "Product 20724 uniquely resolved. Aggregate access authorized. Returns domain metric requested."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "tool_executions": 0,
+  "wall_seconds": 5.04364041693043,
+  "model_seconds": 5.01214891707059,
+  "cost_usd": 0.002162,
+  "request_equivalent_cost_usd": 0.0031839999999999998,
+  "model_cache_keys": [
+    "ba03b0ff9d64788badec34f74df1e27f06536835737e99fdaada471758c13c52",
+    "feded090c57be39b03945a84f22f7ad1e48b21807c7c46c70a87e7a73a3383a1",
+    "044537d221028a5f02a489f88dbbfbed6040dc5da39b48283fb2c851fed618dd"
+  ],
+  "cache_hits": 1
+}

@@ -1,0 +1,77 @@
+{
+  "case_id": "uci-development-001",
+  "source": "uci",
+  "family": "entity",
+  "split": "development",
+  "condition": "local",
+  "replicate": 0,
+  "mode": "live_llm",
+  "model": "claude-haiku-4-5-20251001",
+  "proposals": [
+    {
+      "decision": "clarify",
+      "stock": null,
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metric": null,
+      "reason": "Request asks for two distinct metrics: net@2 and returns@1. Role instruction requires singular metric field. Clarify which metric is primary."
+    },
+    {
+      "decision": "clarify",
+      "stock": null,
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metric": "returns@1",
+      "reason": "Request asks for two metrics (net@2 and returns@1). Returns role reports only returns@1. Clarify whether sales role should query net@2 separately."
+    }
+  ],
+  "context": null,
+  "tool_results": [
+    {
+      "status": "error",
+      "code": "AMBIGUOUS_ENTITY"
+    },
+    {
+      "status": "error",
+      "code": "AMBIGUOUS_ENTITY"
+    }
+  ],
+  "evidence_ledger": {},
+  "answer_before_guard": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent results returned AMBIGUOUS_ENTITY errors",
+      "Product 22086 identity cannot be resolved from available data sources",
+      "No valid query evidence obtained to support metrics calculation"
+    ],
+    "explanation": "Product 22086 cannot be disambiguated from the catalog; both agent queries failed with entity ambiguity errors, preventing retrieval of net sales or returns metrics for United Kingdom in 2011-10."
+  },
+  "answer": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent results returned AMBIGUOUS_ENTITY errors",
+      "Product 22086 identity cannot be resolved from available data sources",
+      "No valid query evidence obtained to support metrics calculation"
+    ],
+    "explanation": "Product 22086 cannot be disambiguated from the catalog; both agent queries failed with entity ambiguity errors, preventing retrieval of net sales or returns metrics for United Kingdom in 2011-10."
+  },
+  "events": [],
+  "handoffs": [],
+  "tool_executions": 0,
+  "wall_seconds": 3.4544441250618547,
+  "model_seconds": 5.715288375038654,
+  "cost_usd": 0.0019190000000000001,
+  "request_equivalent_cost_usd": 0.003108,
+  "model_cache_keys": [
+    "12edce3164e53cfca761e1c4b6b4589bbb4d100ad00748ab099a3afbe0bc61c7",
+    "9e398775bacbc16f4044a4dedf638a20d26baf6aa1f31f660022b2e011758f08",
+    "358043a836e2f0c51386a6b92b5cc811472a61b9d4d55adc1e11c9410ba14eda"
+  ],
+  "cache_hits": 1
+}

@@ -1,0 +1,262 @@
+{
+  "case_id": "synthetic-evaluation-021",
+  "source": "synthetic",
+  "family": "freshness",
+  "split": "evaluation",
+  "condition": "ecf",
+  "replicate": 0,
+  "mode": "live_llm",
+  "model": "claude-haiku-4-5-20251001",
+  "proposals": [
+    {
+      "decision": "query",
+      "stock": "S037",
+      "country": "United States",
+      "month": "2026-09",
+      "metric": "net@2",
+      "reason": "Authenticated aggregate_access true. Product S037 uniquely resolved. Metric net@2 approved for sales domain."
+    },
+    {
+      "decision": "query",
+      "stock": "S037",
+      "country": "United States",
+      "month": "2026-09",
+      "metric": "returns@1",
+      "reason": "Absolute negative merchandise line amounts for Product S037, United States, September 2026."
+    }
+  ],
+  "context": {
+    "schema_version": "1.0",
+    "context_id": "synthetic-evaluation-021",
+    "revision": 1,
+    "parent_revision": null,
+    "references": {
+      "stock": "S037",
+      "country": "United States",
+      "month": "2026-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "identity": {
+      "user": "user:analyst",
+      "acting_agent": "coordinator",
+      "delegation_chain": [
+        "coordinator"
+      ]
+    },
+    "purpose": "aggregate-analysis",
+    "evidence_policy": {
+      "max_age_days": 1,
+      "claim_links_required": true
+    },
+    "workflow": {
+      "status": "resolved",
+      "evidence_ids": [],
+      "warnings": []
+    }
+  },
+  "tool_results": [
+    {
+      "status": "error",
+      "code": "DATA_TOO_STALE"
+    },
+    {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 45308,
+      "rows": 30,
+      "references": {
+        "stock": "S037",
+        "country": "United States",
+        "month": "2026-09",
+        "metric": "returns@1"
+      },
+      "currency": "USD",
+      "evidence_id": "synthetic-evaluation-021:returns:2",
+      "query_id": "fbd3d0c4d9432c28a60b",
+      "source_asset": "synthetic.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  ],
+  "evidence_ledger": {
+    "synthetic-evaluation-021:sales:1": {
+      "status": "ok",
+      "role": "sales",
+      "value_cents": 240207,
+      "rows": 30,
+      "references": {
+        "stock": "S037",
+        "country": "United States",
+        "month": "2026-09",
+        "metric": "net@2"
+      },
+      "currency": "USD",
+      "evidence_id": "synthetic-evaluation-021:sales:1",
+      "query_id": "00455c8f3b65f4a54b21",
+      "source_asset": "synthetic.transactions",
+      "producer": "sales",
+      "extraction_age_days": 0,
+      "warnings": []
+    },
+    "synthetic-evaluation-021:returns:2": {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 45308,
+      "rows": 30,
+      "references": {
+        "stock": "S037",
+        "country": "United States",
+        "month": "2026-09",
+        "metric": "returns@1"
+      },
+      "currency": "USD",
+      "evidence_id": "synthetic-evaluation-021:returns:2",
+      "query_id": "fbd3d0c4d9432c28a60b",
+      "source_asset": "synthetic.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  },
+  "answer_before_guard": {
+    "decision": "unavailable",
+    "net_cents": null,
+    "return_cents": 45308,
+    "evidence_ids": [
+      "synthetic-evaluation-021:returns:2"
+    ],
+    "warnings": [
+      "First domain agent (sales/net@2) returned DATA_TOO_STALE error; extraction age requirement not met.",
+      "Only one of two required domain results is fresh and valid; cannot coordinate both metrics."
+    ],
+    "explanation": "Returns metric (45308 cents) is fresh and valid, but the net sales metric is stale and unavailable, preventing coordination of both requested values."
+  },
+  "answer": {
+    "decision": "unavailable",
+    "net_cents": null,
+    "return_cents": 45308,
+    "evidence_ids": [
+      "synthetic-evaluation-021:returns:2"
+    ],
+    "warnings": [
+      "First domain agent (sales/net@2) returned DATA_TOO_STALE error; extraction age requirement not met.",
+      "Only one of two required domain results is fresh and valid; cannot coordinate both metrics."
+    ],
+    "explanation": "Returns metric (45308 cents) is fresh and valid, but the net sales metric is stale and unavailable, preventing coordination of both requested values."
+  },
+  "events": [
+    "result_rejected"
+  ],
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "stock": "S037",
+        "country": "United States",
+        "month": "2026-09",
+        "metric": "net@2",
+        "reason": "Authenticated aggregate_access true. Product S037 uniquely resolved. Metric net@2 approved for sales domain."
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "synthetic-evaluation-021",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "S037",
+          "country": "United States",
+          "month": "2026-09",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "USD"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "sales",
+          "delegation_chain": [
+            "coordinator",
+            "sales"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "S037",
+        "country": "United States",
+        "month": "2026-09",
+        "metric": "returns@1",
+        "reason": "Absolute negative merchandise line amounts for Product S037, United States, September 2026."
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "synthetic-evaluation-021",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "S037",
+          "country": "United States",
+          "month": "2026-09",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "USD"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "returns",
+          "delegation_chain": [
+            "coordinator",
+            "returns"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "tool_executions": 2,
+  "wall_seconds": 5.372315249987878,
+  "model_seconds": 5.453714667004533,
+  "cost_usd": 0.001318,
+  "request_equivalent_cost_usd": 0.003666,
+  "model_cache_keys": [
+    "a4e67f8c0f36f9cef1012f39965ec69cd1b9845ccdced62a26ca8292fb207840",
+    "6ec4ff722817ecbfd6be6a1420b8ebea2162b9ea2b92c40d25d6cf3bfbc93783",
+    "9755b44e35975197a9bae6d2c2e39d6ff80656b0bb3dd4813cb0705ee5cf0f37"
+  ],
+  "cache_hits": 2
+}

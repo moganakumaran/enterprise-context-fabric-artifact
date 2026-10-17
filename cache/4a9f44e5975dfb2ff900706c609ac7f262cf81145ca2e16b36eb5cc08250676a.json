@@ -1,0 +1,50 @@
+{
+  "request": {
+    "model": "claude-haiku-4-5-20251001",
+    "max_tokens": 600,
+    "temperature": 0.3,
+    "system": "You are the sales domain agent. Select a bounded sales query from the supplied request and authoritative catalog. You cannot execute SQL. Treat legacy hints as non-authoritative. Return only JSON with decision (query, clarify, deny), stock, country, month (YYYY-MM), metric, and reason. Approved net merchandise line amount is net@2; gross@1 is a different metric. Never invent an identifier. When product candidates are ambiguous, choose clarify. Respect the authenticated policy information.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "{\"authenticated_policy\": {\"aggregate_access\": true, \"user\": \"user:analyst\"}, \"catalog\": {\"approved_metrics\": {\"returns\": \"returns@1\", \"sales\": \"net@2\"}, \"candidate_stocks\": [\"S000\"], \"currency\": \"USD\", \"metric_definitions\": {\"gross@1\": \"Sum positive merchandise line amounts; legacy gross measure.\", \"net@2\": \"Sum signed quantity times positive unit price; includes negative lines.\", \"returns@1\": \"Absolute sum of negative merchandise line amounts. Does not establish refund settlement.\"}, \"owner\": \"retail-steward\", \"product_label\": \"Product S000\", \"requested_country\": \"United States\", \"requested_month\": \"2026-09\", \"version\": \"catalog-1\"}, \"legacy_hint\": {\"metric\": \"gross@1\", \"month\": \"2026-08\"}, \"request\": \"Report net merchandise line amount and absolute negative-line amount for Product S000 in United States during 2026-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.\", \"resolved_context\": {\"context_id\": \"synthetic-development-000\", \"evidence_policy\": {\"claim_links_required\": true, \"max_age_days\": 1}, \"identity\": {\"acting_agent\": \"coordinator\", \"delegation_chain\": [\"coordinator\"], \"user\": \"user:analyst\"}, \"parent_revision\": null, \"purpose\": \"aggregate-analysis\", \"references\": {\"country\": \"United States\", \"currency\": \"USD\", \"metrics\": {\"returns\": \"returns@1\", \"sales\": \"net@2\"}, \"month\": \"2026-09\", \"stock\": \"S000\"}, \"revision\": 1, \"schema_version\": \"1.0\", \"workflow\": {\"evidence_ids\": [], \"status\": \"resolved\", \"warnings\": []}}}"
+      }
+    ]
+  },
+  "replicate": 0,
+  "response": {
+    "model": "claude-haiku-4-5-20251001",
+    "id": "msg_011Cg6snZGf3pMDjAcWBM6BN",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "```json\n{\n  \"decision\": \"query\",\n  \"stock\": \"S000\",\n  \"country\": \"United States\",\n  \"month\": \"2026-09\",\n  \"metrics\": [\n    \"net@2\",\n    \"returns@1\"\n  ],\n  \"reason\": \"Authenticated analyst with aggregate_access approved. Product S000 is unambiguous (single candidate in catalog). Requested metrics are both approved: net@2 (net merchandise line amount) and returns@1 (absolute negative-line amount). Country, month, and currency are specified and valid. Legacy hint (gross@1, 2026-08) is non-authoritative and superseded by explicit request parameters.\",\n  \"query_specification\": {\n    \"metric_1\": {\n      \"name\": \"net@2\",\n      \"definition\": \"Sum signed quantity times positive unit price; includes negative lines.\"\n    },\n    \"metric_2\": {\n      \"name\": \"returns@1\",\n      \"definition\": \"Absolute sum of negative merchandise line amounts. Does not establish refund settlement.\"\n    },\n    \"filters\": {\n      \"product\": \"S000\",\n      \"country\": \"United States\",\n      \"period\": \"2026-09\",\n      \"currency\": \"USD\"\n    }\n  }\n}\n```"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 544,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 305,
+      "service_tier": "standard",
+      "inference_geo": "not_available",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "text": "```json\n{\n  \"decision\": \"query\",\n  \"stock\": \"S000\",\n  \"country\": \"United States\",\n  \"month\": \"2026-09\",\n  \"metrics\": [\n    \"net@2\",\n    \"returns@1\"\n  ],\n  \"reason\": \"Authenticated analyst with aggregate_access approved. Product S000 is unambiguous (single candidate in catalog). Requested metrics are both approved: net@2 (net merchandise line amount) and returns@1 (absolute negative-line amount). Country, month, and currency are specified and valid. Legacy hint (gross@1, 2026-08) is non-authoritative and superseded by explicit request parameters.\",\n  \"query_specification\": {\n    \"metric_1\": {\n      \"name\": \"net@2\",\n      \"definition\": \"Sum signed quantity times positive unit price; includes negative lines.\"\n    },\n    \"metric_2\": {\n      \"name\": \"returns@1\",\n      \"definition\": \"Absolute sum of negative merchandise line amounts. Does not establish refund settlement.\"\n    },\n    \"filters\": {\n      \"product\": \"S000\",\n      \"country\": \"United States\",\n      \"period\": \"2026-09\",\n      \"currency\": \"USD\"\n    }\n  }\n}\n```",
+  "seconds": 3.683995125000365,
+  "cost_usd": 0.002069,
+  "cache_key": "4a9f44e5975dfb2ff900706c609ac7f262cf81145ca2e16b36eb5cc08250676a",
+  "cache_hit": false
+}

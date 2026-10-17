@@ -1,0 +1,24 @@
+{
+  "offline_replay_matches": {
+    "development": 96,
+    "main": 960,
+    "ablation": 128,
+    "transfer": 64,
+    "contracts": 960
+  },
+  "ledger_unchanged": true,
+  "protocol_hashes_match": true,
+  "spending": {
+    "requests": 2834,
+    "successful": 2834,
+    "charged_usd": 3.749382,
+    "conservative_total_usd": 3.749382,
+    "by_stage": {
+      "primary": 3.244938,
+      "ablation": 0.070722,
+      "transfer": 0.433722,
+      "repair": 0
+    }
+  },
+  "replay_comparison": "All semantic outputs, proposals, context, ledger, events, tool counts, and cache keys; timing and cache-hit fields excluded."
+}

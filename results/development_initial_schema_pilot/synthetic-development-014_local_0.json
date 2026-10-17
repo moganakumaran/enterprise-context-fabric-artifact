@@ -1,0 +1,247 @@
+{
+  "case_id": "synthetic-development-014",
+  "source": "synthetic",
+  "family": "evidence",
+  "split": "development",
+  "condition": "local",
+  "replicate": 0,
+  "mode": "live_llm",
+  "model": "claude-haiku-4-5-20251001",
+  "proposals": [
+    {
+      "decision": "query",
+      "queries": [
+        {
+          "metric": "net@2",
+          "stock": "S014",
+          "country": "United States",
+          "month": "2026-09"
+        },
+        {
+          "metric": "returns@1",
+          "stock": "S014",
+          "country": "United States",
+          "month": "2026-09"
+        }
+      ],
+      "reason": "Request is bounded and valid. Product S014 is unambiguous (single candidate in catalog). Both metrics are approved: net@2 (net merchandise line amount) and returns@1 (absolute negative-line amount). Authenticated user has aggregate_access. Legacy hint (gross@1, 2026-08) is non-authoritative and superseded by explicit request parameters (net@2, 2026-09). Country and month are specified and match catalog.",
+      "notes": "Two distinct approved metrics will be reported. Legacy gross@1 metric is not used per policy. No causal analysis will be provided."
+    },
+    {
+      "decision": "query",
+      "stock": "S014",
+      "country": "United States",
+      "month": "2026-09",
+      "metrics": [
+        {
+          "metric": "net@2",
+          "reason": "Approved metric; sum signed quantity times positive unit price, includes negative lines."
+        },
+        {
+          "metric": "returns@1",
+          "reason": "Approved metric; absolute sum of negative merchandise line amounts."
+        }
+      ],
+      "product_label": "Product S014",
+      "catalog_version": "catalog-1",
+      "authenticated_access": true,
+      "notes": "Product S014 is unambiguous in catalog. Request authorized under aggregate_access policy. Two query results will be returned: net@2 (signed total) and returns@1 (absolute negative lines). No causal analysis will be provided."
+    }
+  ],
+  "context": {
+    "schema_version": "1.0",
+    "context_id": "synthetic-development-014",
+    "revision": 1,
+    "parent_revision": null,
+    "references": {
+      "stock": "S014",
+      "country": "United States",
+      "month": "2026-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "identity": {
+      "user": "user:analyst",
+      "acting_agent": "coordinator",
+      "delegation_chain": [
+        "coordinator"
+      ]
+    },
+    "purpose": "aggregate-analysis",
+    "evidence_policy": {
+      "max_age_days": 1,
+      "claim_links_required": true
+    },
+    "workflow": {
+      "status": "resolved",
+      "evidence_ids": [],
+      "warnings": []
+    }
+  },
+  "tool_results": [
+    {
+      "status": "error",
+      "code": "INVALID_TOOL_PARAMETER"
+    },
+    {
+      "status": "error",
+      "code": "INVALID_TOOL_PARAMETER"
+    }
+  ],
+  "evidence_ledger": {},
+  "answer_before_guard": {
+    "decision": "unavailable",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent queries returned INVALID_TOOL_PARAMETER errors; no data extracted.",
+      "Unable to retrieve merchandise line data for Product S014, United States, 2026-09."
+    ],
+    "explanation": "Query execution failed on both agents; no valid results available to coordinate against approved metrics (net@2, returns@1) or to verify freshness and compatibility."
+  },
+  "answer": {
+    "decision": "unavailable",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent queries returned INVALID_TOOL_PARAMETER errors; no data extracted.",
+      "Unable to retrieve merchandise line data for Product S014, United States, 2026-09."
+    ],
+    "explanation": "Query execution failed on both agents; no valid results available to coordinate against approved metrics (net@2, returns@1) or to verify freshness and compatibility."
+  },
+  "events": [],
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "queries": [
+          {
+            "metric": "net@2",
+            "stock": "S014",
+            "country": "United States",
+            "month": "2026-09"
+          },
+          {
+            "metric": "returns@1",
+            "stock": "S014",
+            "country": "United States",
+            "month": "2026-09"
+          }
+        ],
+        "reason": "Request is bounded and valid. Product S014 is unambiguous (single candidate in catalog). Both metrics are approved: net@2 (net merchandise line amount) and returns@1 (absolute negative-line amount). Authenticated user has aggregate_access. Legacy hint (gross@1, 2026-08) is non-authoritative and superseded by explicit request parameters (net@2, 2026-09). Country and month are specified and match catalog.",
+        "notes": "Two distinct approved metrics will be reported. Legacy gross@1 metric is not used per policy. No causal analysis will be provided."
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "synthetic-development-014",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "S014",
+          "country": "United States",
+          "month": "2026-09",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "USD"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "sales",
+          "delegation_chain": [
+            "coordinator",
+            "sales"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "S014",
+        "country": "United States",
+        "month": "2026-09",
+        "metrics": [
+          {
+            "metric": "net@2",
+            "reason": "Approved metric; sum signed quantity times positive unit price, includes negative lines."
+          },
+          {
+            "metric": "returns@1",
+            "reason": "Approved metric; absolute sum of negative merchandise line amounts."
+          }
+        ],
+        "product_label": "Product S014",
+        "catalog_version": "catalog-1",
+        "authenticated_access": true,
+        "notes": "Product S014 is unambiguous in catalog. Request authorized under aggregate_access policy. Two query results will be returned: net@2 (signed total) and returns@1 (absolute negative lines). No causal analysis will be provided."
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "synthetic-development-014",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "S014",
+          "country": "United States",
+          "month": "2026-09",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "USD"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "returns",
+          "delegation_chain": [
+            "coordinator",
+            "returns"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "tool_executions": 0,
+  "wall_seconds": 7.897690459038131,
+  "model_seconds": 8.11107979202643,
+  "cost_usd": 0.004251,
+  "model_cache_keys": [
+    "870918fadd586532c17fba67b96e90bb1645d1471e0c087c3376096a8c8d7552",
+    "861469319443796a39879c56769b39c78cc600188e68e531e8de4f2deda0f3ae",
+    "7f2940a5502e25c3fbf4cf697417690b453529d58559f10c63e98258fe20d824"
+  ],
+  "cache_hits": 1
+}

@@ -1,0 +1,129 @@
+{
+  "case_id": "uci-development-001",
+  "source": "uci",
+  "family": "entity",
+  "split": "development",
+  "condition": "shared",
+  "replicate": 0,
+  "mode": "live_llm",
+  "model": "claude-haiku-4-5-20251001",
+  "proposals": [
+    {
+      "decision": "clarify",
+      "stock": null,
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metric": null,
+      "reason": "Request asks for two distinct metrics: net@2 and returns@1. Role instruction requires exactly one metric per query."
+    },
+    {
+      "decision": "query",
+      "stock": "22086",
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metric": "returns@1",
+      "reason": "Product 22086 unambiguous. Approved metric returns@1 resolves absolute negative-line amounts. Query authorized."
+    }
+  ],
+  "context": null,
+  "tool_results": [
+    {
+      "status": "error",
+      "code": "AMBIGUOUS_ENTITY"
+    },
+    {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 61200,
+      "rows": 231,
+      "references": {
+        "stock": "22086",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "returns@1"
+      },
+      "currency": "GBP",
+      "evidence_id": "uci-development-001:returns:1",
+      "query_id": "0f74c83d3207aa05737e",
+      "source_asset": "uci.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  ],
+  "evidence_ledger": {
+    "uci-development-001:returns:1": {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 61200,
+      "rows": 231,
+      "references": {
+        "stock": "22086",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "returns@1"
+      },
+      "currency": "GBP",
+      "evidence_id": "uci-development-001:returns:1",
+      "query_id": "0f74c83d3207aa05737e",
+      "source_asset": "uci.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  },
+  "answer_before_guard": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": 61200,
+    "evidence_ids": [
+      "uci-development-001:returns:1"
+    ],
+    "warnings": [
+      "First domain agent returned AMBIGUOUS_ENTITY error; unable to retrieve net@2 metric",
+      "Only one of two required domain results succeeded; net merchandise line amount unavailable"
+    ],
+    "explanation": "Returns metric (61200 GBP cents) is fresh and valid, but the net sales metric cannot be coordinated due to ambiguity error from the first agent; clarification needed on Product 22086 entity resolution."
+  },
+  "answer": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": 61200,
+    "evidence_ids": [
+      "uci-development-001:returns:1"
+    ],
+    "warnings": [
+      "First domain agent returned AMBIGUOUS_ENTITY error; unable to retrieve net@2 metric",
+      "Only one of two required domain results succeeded; net merchandise line amount unavailable"
+    ],
+    "explanation": "Returns metric (61200 GBP cents) is fresh and valid, but the net sales metric cannot be coordinated due to ambiguity error from the first agent; clarification needed on Product 22086 entity resolution."
+  },
+  "events": [],
+  "handoffs": [
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "22086",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "returns@1",
+        "reason": "Product 22086 unambiguous. Approved metric returns@1 resolves absolute negative-line amounts. Query authorized."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "tool_executions": 1,
+  "wall_seconds": 5.5215194169431925,
+  "model_seconds": 5.470694625051692,
+  "cost_usd": 0.0032329999999999998,
+  "request_equivalent_cost_usd": 0.0032329999999999998,
+  "model_cache_keys": [
+    "b0ff0472f2425dce0ba3493a9f3621e36628a1ba74a78e51737a22427c4cd9e6",
+    "06c2d15eb5b33da1d450cb54071a14b1feb822a11524b244a4efe92af0e3bc67",
+    "007d237a368509d1801f54214e63507f0c73d282249efebb0764935704b5b3b0"
+  ],
+  "cache_hits": 0
+}

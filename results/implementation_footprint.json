@@ -1,0 +1,38 @@
+{
+  "agents.py": {
+    "lines": 31,
+    "bytes": 2885
+  },
+  "sales_agent.py": {
+    "lines": 2,
+    "bytes": 1008
+  },
+  "returns_agent.py": {
+    "lines": 2,
+    "bytes": 999
+  },
+  "contracts.py": {
+    "lines": 70,
+    "bytes": 6241
+  },
+  "runtime.py": {
+    "lines": 147,
+    "bytes": 10675
+  },
+  "client.py": {
+    "lines": 110,
+    "bytes": 6966
+  },
+  "prepare_data.py": {
+    "lines": 88,
+    "bytes": 7349
+  },
+  "evaluate.py": {
+    "lines": 67,
+    "bytes": 5093
+  },
+  "run.py": {
+    "lines": 54,
+    "bytes": 3966
+  }
+}

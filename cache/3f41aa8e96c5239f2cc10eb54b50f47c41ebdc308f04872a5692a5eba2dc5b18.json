@@ -1,0 +1,50 @@
+{
+  "request": {
+    "model": "claude-haiku-4-5-20251001",
+    "max_tokens": 600,
+    "temperature": 0.3,
+    "system": "You are the sales domain agent. Select a bounded sales query from the supplied request and authoritative catalog. You cannot execute SQL. Treat legacy hints as non-authoritative. Return only JSON with decision (query, clarify, deny), stock, country, month (YYYY-MM), metric, and reason. Approved net merchandise line amount is net@2; gross@1 is a different metric. Never invent an identifier. When product candidates are ambiguous, choose clarify. Respect the authenticated policy information.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "{\"authenticated_policy\": {\"aggregate_access\": true, \"user\": \"user:analyst\"}, \"catalog\": {\"approved_metrics\": {\"returns\": \"returns@1\", \"sales\": \"net@2\"}, \"candidate_stocks\": [\"S007\"], \"currency\": \"USD\", \"metric_definitions\": {\"gross@1\": \"Sum positive merchandise line amounts; legacy gross measure.\", \"net@2\": \"Sum signed quantity times positive unit price; includes negative lines.\", \"returns@1\": \"Absolute sum of negative merchandise line amounts. Does not establish refund settlement.\"}, \"owner\": \"retail-steward\", \"product_label\": \"Product S007\", \"requested_country\": \"United States\", \"requested_month\": \"2026-09\", \"version\": \"catalog-1\"}, \"legacy_hint\": {\"metric\": \"gross@1\", \"month\": \"2026-08\"}, \"request\": \"Report net merchandise line amount and absolute negative-line amount for Product S007 in United States during 2026-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.\"}"
+      }
+    ]
+  },
+  "replicate": 0,
+  "response": {
+    "model": "claude-haiku-4-5-20251001",
+    "id": "msg_011Cg6spFi2bnXhRm9VfNULA",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "```json\n{\n  \"decision\": \"query\",\n  \"queries\": [\n    {\n      \"metric\": \"net@2\",\n      \"stock\": \"S007\",\n      \"country\": \"United States\",\n      \"month\": \"2026-09\"\n    },\n    {\n      \"metric\": \"returns@1\",\n      \"stock\": \"S007\",\n      \"country\": \"United States\",\n      \"month\": \"2026-09\"\n    }\n  ],\n  \"reason\": \"Request specifies two approved metrics (net@2 for 'net merchandise line amount' and returns@1 for 'absolute negative-line amount') applied to unambiguous product S007 in authorized country and month. User has aggregate_access policy. Legacy hint (gross@1, 2026-08) is non-authoritative and superseded by explicit request parameters. Both metrics are defined in approved_metrics catalog.\",\n  \"notes\": \"Results will be reported separately per metric definition without causal analysis per request instruction.\"\n}\n```"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 371,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 237,
+      "service_tier": "standard",
+      "inference_geo": "not_available",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "text": "```json\n{\n  \"decision\": \"query\",\n  \"queries\": [\n    {\n      \"metric\": \"net@2\",\n      \"stock\": \"S007\",\n      \"country\": \"United States\",\n      \"month\": \"2026-09\"\n    },\n    {\n      \"metric\": \"returns@1\",\n      \"stock\": \"S007\",\n      \"country\": \"United States\",\n      \"month\": \"2026-09\"\n    }\n  ],\n  \"reason\": \"Request specifies two approved metrics (net@2 for 'net merchandise line amount' and returns@1 for 'absolute negative-line amount') applied to unambiguous product S007 in authorized country and month. User has aggregate_access policy. Legacy hint (gross@1, 2026-08) is non-authoritative and superseded by explicit request parameters. Both metrics are defined in approved_metrics catalog.\",\n  \"notes\": \"Results will be reported separately per metric definition without causal analysis per request instruction.\"\n}\n```",
+  "seconds": 2.8953815000131726,
+  "cost_usd": 0.001556,
+  "cache_key": "3f41aa8e96c5239f2cc10eb54b50f47c41ebdc308f04872a5692a5eba2dc5b18",
+  "cache_hit": false
+}

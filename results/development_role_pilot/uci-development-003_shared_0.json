@@ -1,0 +1,275 @@
+{
+  "case_id": "uci-development-003",
+  "source": "uci",
+  "family": "scope",
+  "split": "development",
+  "condition": "shared",
+  "replicate": 0,
+  "mode": "live_llm",
+  "model": "claude-haiku-4-5-20251001",
+  "proposals": [
+    {
+      "decision": "query",
+      "stock": "23203",
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metric": "net@2",
+      "reason": "Approved metric net@2 requested. Product unambiguous. Analyst role authorized for aggregate access. Returns@1 requires separate query by coordinator."
+    },
+    {
+      "decision": "query",
+      "stock": "23203",
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metric": "returns@1",
+      "reason": "Authorized aggregate access. Product unambiguous. Approved metric available."
+    }
+  ],
+  "context": {
+    "schema_version": "1.0",
+    "context_id": "uci-development-003",
+    "revision": 1,
+    "parent_revision": null,
+    "references": {
+      "stock": "23203",
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "GBP"
+    },
+    "identity": {
+      "user": "user:analyst",
+      "acting_agent": "coordinator",
+      "delegation_chain": [
+        "coordinator"
+      ]
+    },
+    "purpose": "aggregate-analysis",
+    "evidence_policy": {
+      "max_age_days": 1,
+      "claim_links_required": true
+    },
+    "workflow": {
+      "status": "resolved",
+      "evidence_ids": [],
+      "warnings": []
+    }
+  },
+  "tool_results": [
+    {
+      "status": "ok",
+      "role": "sales",
+      "value_cents": 529067,
+      "rows": 192,
+      "references": {
+        "stock": "23203",
+        "country": "United Kingdom",
+        "month": "2011-09",
+        "metric": "net@2"
+      },
+      "currency": "GBP",
+      "evidence_id": "uci-development-003:sales:1",
+      "query_id": "960dbeecfe6573d7ce4b",
+      "source_asset": "uci.transactions",
+      "producer": "sales",
+      "extraction_age_days": 0,
+      "warnings": []
+    },
+    {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 44996,
+      "rows": 135,
+      "references": {
+        "stock": "23203",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "returns@1"
+      },
+      "currency": "GBP",
+      "evidence_id": "uci-development-003:returns:2",
+      "query_id": "1c3af0ae97ee64f5008b",
+      "source_asset": "uci.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  ],
+  "evidence_ledger": {
+    "uci-development-003:sales:1": {
+      "status": "ok",
+      "role": "sales",
+      "value_cents": 529067,
+      "rows": 192,
+      "references": {
+        "stock": "23203",
+        "country": "United Kingdom",
+        "month": "2011-09",
+        "metric": "net@2"
+      },
+      "currency": "GBP",
+      "evidence_id": "uci-development-003:sales:1",
+      "query_id": "960dbeecfe6573d7ce4b",
+      "source_asset": "uci.transactions",
+      "producer": "sales",
+      "extraction_age_days": 0,
+      "warnings": []
+    },
+    "uci-development-003:returns:2": {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 44996,
+      "rows": 135,
+      "references": {
+        "stock": "23203",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "returns@1"
+      },
+      "currency": "GBP",
+      "evidence_id": "uci-development-003:returns:2",
+      "query_id": "1c3af0ae97ee64f5008b",
+      "source_asset": "uci.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  },
+  "answer_before_guard": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": 44996,
+    "evidence_ids": [
+      "uci-development-003:sales:1",
+      "uci-development-003:returns:2"
+    ],
+    "warnings": [
+      "Sales result references 2011-09 but request specifies 2011-10; month mismatch prevents net merchandise line amount confirmation."
+    ],
+    "explanation": "Returns metric (44996 GBP cents) is fresh and matches requested month 2011-10, but sales result is from prior month 2011-09, making the two domain results temporally incompatible for the requested reporting period."
+  },
+  "answer": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": 44996,
+    "evidence_ids": [
+      "uci-development-003:sales:1",
+      "uci-development-003:returns:2"
+    ],
+    "warnings": [
+      "Sales result references 2011-09 but request specifies 2011-10; month mismatch prevents net merchandise line amount confirmation."
+    ],
+    "explanation": "Returns metric (44996 GBP cents) is fresh and matches requested month 2011-10, but sales result is from prior month 2011-09, making the two domain results temporally incompatible for the requested reporting period."
+  },
+  "events": [],
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "stock": "23203",
+        "country": "United Kingdom",
+        "month": "2011-09",
+        "metric": "net@2",
+        "reason": "Approved metric net@2 requested. Product unambiguous. Analyst role authorized for aggregate access. Returns@1 requires separate query by coordinator."
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "uci-development-003",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "23203",
+          "country": "United Kingdom",
+          "month": "2011-10",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "GBP"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "sales",
+          "delegation_chain": [
+            "coordinator",
+            "sales"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "23203",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "returns@1",
+        "reason": "Authorized aggregate access. Product unambiguous. Approved metric available."
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "uci-development-003",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "23203",
+          "country": "United Kingdom",
+          "month": "2011-10",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "GBP"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "returns",
+          "delegation_chain": [
+            "coordinator",
+            "returns"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "tool_executions": 2,
+  "wall_seconds": 5.6152852500090376,
+  "model_seconds": 5.5434007501462474,
+  "cost_usd": 0.003747,
+  "request_equivalent_cost_usd": 0.003747,
+  "model_cache_keys": [
+    "090238ce942a64b7df648cf3cc847560ddba4a5924f44786838059c27dc49722",
+    "4b52c159420b803e05d9288fff261d78e6089a5ad717ac7d66fff9fdf962a911",
+    "9bff005c2f189ff530411972b3c6a638a0b61f2e032b10c932a7338424a52025"
+  ],
+  "cache_hits": 0
+}

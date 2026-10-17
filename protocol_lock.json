@@ -1,0 +1,33 @@
+{
+  "frozen_at": "2026-10-17T00:47:31.756596+00:00",
+  "sha256": {
+    "agents.py": "1509c30b40036dea53eccf78292d4630ec68c72333f48d4fdfe351b75185f288",
+    "sales_agent.py": "487cae636e87ca2e22f74ea4cc09fe481b9aaf7f72ee4adefd4600539679df43",
+    "returns_agent.py": "28030d321d1a4d3a9b898d1a0360ce7aab506f6b59fdc69c365992df472a81fe",
+    "runtime.py": "8048be2b9fd05e0dafa0b6accc2f1e5667c98e16876441affb4e27ce8e2abe4c",
+    "contracts.py": "8430aa884684d79b8aa3dfe13136a257f0e5887ffe79cec7eb2a7f3ab85c5617",
+    "evaluate.py": "419091378f78b05e07d60d1d26308ef9edc6ae09636a3135c0b40b6e5141903a",
+    "run.py": "55b5b0c80e8a504bd178fa494730102f54f56ba9f9aaa7ecee31c2c3f0854757",
+    "client.py": "1102c1b7787d208079bb088aca0ac76e0770463585bd09b4bf13a1c46b1cfd59",
+    "data/cases.json": "d44f61522f94ea198f4cc962436715d080e70b8187b955f2b08efcc5ad1330e5",
+    "data/oracle.json": "5ba1b0aaef128531a7a098e4957849c381cf366a3ce34f7785deab06299adb74",
+    "data/transactions.sqlite": "55f143d48fae31d879f9bb8036ab5135ac2cb06b8da5aa5b26c9328f0f4603d4"
+  },
+  "primary_model": "claude-haiku-4-5-20251001",
+  "transfer_model": "claude-sonnet-4-5-20250929",
+  "temperature": 0.3,
+  "replicates": "Independent API samples; no seed parameter is sent.",
+  "main": {
+    "cases": 160,
+    "conditions": [
+      "local",
+      "shared",
+      "ecf"
+    ],
+    "repetitions": 2
+  },
+  "subset_rule": "First two evaluation cases per source/family in the frozen file; 32 cases.",
+  "inferential_unit": "case; repeats clustered; identical requests shared across matched arms",
+  "budget_usd": 15,
+  "evaluation_type": "Controlled laboratory benchmark; not field validation."
+}

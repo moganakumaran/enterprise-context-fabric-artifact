@@ -1,0 +1,10 @@
+{
+  "primary": {
+    "available": true,
+    "id": "claude-haiku-4-5-20251001"
+  },
+  "transfer": {
+    "available": true,
+    "id": "claude-sonnet-4-5-20250929"
+  }
+}

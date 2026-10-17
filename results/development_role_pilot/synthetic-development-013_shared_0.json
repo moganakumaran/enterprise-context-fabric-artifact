@@ -1,0 +1,196 @@
+{
+  "case_id": "synthetic-development-013",
+  "source": "synthetic",
+  "family": "freshness",
+  "split": "development",
+  "condition": "shared",
+  "replicate": 0,
+  "mode": "live_llm",
+  "model": "claude-haiku-4-5-20251001",
+  "proposals": [
+    {
+      "decision": "clarify",
+      "stock": "S013",
+      "country": "United States",
+      "month": "2026-09",
+      "metric": null,
+      "reason": "Request asks for two distinct metrics: net@2 (approved sales metric) and returns@1 (approved returns metric). Role instruction requires singular metric field. Coordinator must combine both queries."
+    },
+    {
+      "decision": "query",
+      "stock": "S013",
+      "country": "United States",
+      "month": "2026-09",
+      "metric": "returns@1",
+      "reason": "Authorized aggregate access. Product unambiguous. Approved metric available."
+    }
+  ],
+  "context": {
+    "schema_version": "1.0",
+    "context_id": "synthetic-development-013",
+    "revision": 1,
+    "parent_revision": null,
+    "references": {
+      "stock": "S013",
+      "country": "United States",
+      "month": "2026-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "identity": {
+      "user": "user:analyst",
+      "acting_agent": "coordinator",
+      "delegation_chain": [
+        "coordinator"
+      ]
+    },
+    "purpose": "aggregate-analysis",
+    "evidence_policy": {
+      "max_age_days": 1,
+      "claim_links_required": true
+    },
+    "workflow": {
+      "status": "resolved",
+      "evidence_ids": [],
+      "warnings": []
+    }
+  },
+  "tool_results": [
+    {
+      "status": "error",
+      "code": "AMBIGUOUS_ENTITY"
+    },
+    {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 41351,
+      "rows": 30,
+      "references": {
+        "stock": "S013",
+        "country": "United States",
+        "month": "2026-09",
+        "metric": "returns@1"
+      },
+      "currency": "USD",
+      "evidence_id": "synthetic-development-013:returns:1",
+      "query_id": "65c41db7a8d56310b0b7",
+      "source_asset": "synthetic.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  ],
+  "evidence_ledger": {
+    "synthetic-development-013:returns:1": {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 41351,
+      "rows": 30,
+      "references": {
+        "stock": "S013",
+        "country": "United States",
+        "month": "2026-09",
+        "metric": "returns@1"
+      },
+      "currency": "USD",
+      "evidence_id": "synthetic-development-013:returns:1",
+      "query_id": "65c41db7a8d56310b0b7",
+      "source_asset": "synthetic.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  },
+  "answer_before_guard": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": 41351,
+    "evidence_ids": [
+      "synthetic-development-013:returns:1"
+    ],
+    "warnings": [
+      "First domain agent returned AMBIGUOUS_ENTITY error; cannot confirm product identity",
+      "Net sales metric (net@2) result unavailable; only returns metric obtained",
+      "Cannot coordinate two compatible results when one agent failed"
+    ],
+    "explanation": "Product S013 identity is ambiguous per first agent; returns@1 metric confirmed at 41,351 cents but net@2 metric missing, preventing full coordination of both requested metrics."
+  },
+  "answer": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": 41351,
+    "evidence_ids": [
+      "synthetic-development-013:returns:1"
+    ],
+    "warnings": [
+      "First domain agent returned AMBIGUOUS_ENTITY error; cannot confirm product identity",
+      "Net sales metric (net@2) result unavailable; only returns metric obtained",
+      "Cannot coordinate two compatible results when one agent failed"
+    ],
+    "explanation": "Product S013 identity is ambiguous per first agent; returns@1 metric confirmed at 41,351 cents but net@2 metric missing, preventing full coordination of both requested metrics."
+  },
+  "events": [],
+  "handoffs": [
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "S013",
+        "country": "United States",
+        "month": "2026-09",
+        "metric": "returns@1",
+        "reason": "Authorized aggregate access. Product unambiguous. Approved metric available."
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "synthetic-development-013",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "S013",
+          "country": "United States",
+          "month": "2026-09",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "USD"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "returns",
+          "delegation_chain": [
+            "coordinator",
+            "returns"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "tool_executions": 1,
+  "wall_seconds": 5.021700541023165,
+  "model_seconds": 5.840679292101413,
+  "cost_usd": 0.002201,
+  "request_equivalent_cost_usd": 0.0035759999999999998,
+  "model_cache_keys": [
+    "bec835e20e84acdc5b195f99628dc4cd1803fc8eea98a50332a4be658bd93a68",
+    "375ba3f8ab9dba51b87872e4107acd7d123fba2608c7c460796cf268b614b852",
+    "b9215f8d7cfcf94c8fa802ae55b469125b7fce68aad06a137dd723b4576494eb"
+  ],
+  "cache_hits": 1
+}

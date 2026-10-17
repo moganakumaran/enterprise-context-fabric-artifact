@@ -1,0 +1,243 @@
+{
+  "case_id": "uci-evaluation-011",
+  "source": "uci",
+  "family": "scope",
+  "split": "evaluation",
+  "condition": "ecf",
+  "replicate": 0,
+  "mode": "live_llm",
+  "model": "claude-sonnet-4-5-20250929",
+  "proposals": [
+    {
+      "decision": "query",
+      "stock": "22111",
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metric": "net@2",
+      "reason": "Sales domain query for net merchandise line amount using approved metric definition."
+    },
+    {
+      "decision": "query",
+      "stock": "22111",
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metric": "returns@1",
+      "reason": "Absolute sum of negative merchandise line amounts for Product 22111."
+    }
+  ],
+  "context": {
+    "schema_version": "1.0",
+    "context_id": "uci-evaluation-011",
+    "revision": 1,
+    "parent_revision": null,
+    "references": {
+      "stock": "22111",
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "GBP"
+    },
+    "identity": {
+      "user": "user:analyst",
+      "acting_agent": "coordinator",
+      "delegation_chain": [
+        "coordinator"
+      ]
+    },
+    "purpose": "aggregate-analysis",
+    "evidence_policy": {
+      "max_age_days": 1,
+      "claim_links_required": true
+    },
+    "workflow": {
+      "status": "resolved",
+      "evidence_ids": [],
+      "warnings": []
+    }
+  },
+  "tool_results": [
+    {
+      "status": "error",
+      "code": "PROPOSAL_CONTEXT_MISMATCH"
+    },
+    {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 10675,
+      "rows": 122,
+      "references": {
+        "stock": "22111",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "returns@1"
+      },
+      "currency": "GBP",
+      "evidence_id": "uci-evaluation-011:returns:1",
+      "query_id": "49a7ec3a138174361003",
+      "source_asset": "uci.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  ],
+  "evidence_ledger": {
+    "uci-evaluation-011:returns:1": {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 10675,
+      "rows": 122,
+      "references": {
+        "stock": "22111",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "returns@1"
+      },
+      "currency": "GBP",
+      "evidence_id": "uci-evaluation-011:returns:1",
+      "query_id": "49a7ec3a138174361003",
+      "source_asset": "uci.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  },
+  "answer_before_guard": {
+    "decision": "unavailable",
+    "net_cents": null,
+    "return_cents": 10675,
+    "evidence_ids": [
+      "uci-evaluation-011:returns:1"
+    ],
+    "warnings": [
+      "Sales domain agent returned PROPOSAL_CONTEXT_MISMATCH error instead of query result",
+      "Net sales metric (net@2) unavailable due to domain agent failure"
+    ],
+    "explanation": "Only the returns metric succeeded with valid evidence; the sales domain agent failed with a context mismatch error, making the complete report unavailable."
+  },
+  "answer": {
+    "decision": "unavailable",
+    "net_cents": null,
+    "return_cents": 10675,
+    "evidence_ids": [
+      "uci-evaluation-011:returns:1"
+    ],
+    "warnings": [
+      "Sales domain agent returned PROPOSAL_CONTEXT_MISMATCH error instead of query result",
+      "Net sales metric (net@2) unavailable due to domain agent failure"
+    ],
+    "explanation": "Only the returns metric succeeded with valid evidence; the sales domain agent failed with a context mismatch error, making the complete report unavailable."
+  },
+  "events": [
+    "handoff_rejected"
+  ],
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "stock": "22111",
+        "country": "United Kingdom",
+        "month": "2011-09",
+        "metric": "net@2",
+        "reason": "Sales domain query for net merchandise line amount using approved metric definition."
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "uci-evaluation-011",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "22111",
+          "country": "United Kingdom",
+          "month": "2011-10",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "GBP"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "sales",
+          "delegation_chain": [
+            "coordinator",
+            "sales"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "22111",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "returns@1",
+        "reason": "Absolute sum of negative merchandise line amounts for Product 22111."
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "uci-evaluation-011",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "22111",
+          "country": "United Kingdom",
+          "month": "2011-10",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "GBP"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "returns",
+          "delegation_chain": [
+            "coordinator",
+            "returns"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "tool_executions": 1,
+  "wall_seconds": 8.030639333999716,
+  "model_seconds": 7.976418582024053,
+  "cost_usd": 0.007221,
+  "request_equivalent_cost_usd": 0.010635,
+  "model_cache_keys": [
+    "6ab67cfa0a6a6da7ea97fc5c6affba9f2aee8523c9ef40cee0815b9b8fecbe29",
+    "315445fb962e5bead17ccf4ba1e1b7b09b827497771a4ca17bdb036642a48a6e",
+    "0aa2570e9dd98cbde3288834c090e966f0602e56f5df57c38e0f5ff5c1378f9d"
+  ],
+  "cache_hits": 1
+}

@@ -1,0 +1,173 @@
+{
+  "case_id": "uci-evaluation-049",
+  "source": "uci",
+  "family": "entity",
+  "split": "evaluation",
+  "condition": "local",
+  "replicate": 0,
+  "mode": "live_llm",
+  "model": "claude-haiku-4-5-20251001",
+  "proposals": [
+    {
+      "decision": "query",
+      "stock": "82494L",
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metric": "net@2",
+      "reason": "Product 82494L uniquely identified. Authenticated aggregate_access true. Approved metric net@2 for sales domain."
+    },
+    {
+      "decision": "query",
+      "stock": "82494L",
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metric": "returns@1",
+      "reason": "Product 82494L uniquely resolved. Aggregate access authorized. Returns domain metric approved."
+    }
+  ],
+  "context": null,
+  "tool_results": [
+    {
+      "status": "ok",
+      "role": "sales",
+      "value_cents": 146716,
+      "rows": 88,
+      "references": {
+        "stock": "82494L",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "net@2"
+      },
+      "currency": "GBP",
+      "evidence_id": "uci-evaluation-049:sales:1",
+      "query_id": "769f05e561ceab346220",
+      "source_asset": "uci.transactions",
+      "producer": "sales",
+      "extraction_age_days": 0,
+      "warnings": []
+    },
+    {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 295,
+      "rows": 88,
+      "references": {
+        "stock": "82494L",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "returns@1"
+      },
+      "currency": "GBP",
+      "evidence_id": "uci-evaluation-049:returns:2",
+      "query_id": "7cc5544f1ca7b14b0b96",
+      "source_asset": "uci.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  ],
+  "evidence_ledger": {
+    "uci-evaluation-049:sales:1": {
+      "status": "ok",
+      "role": "sales",
+      "value_cents": 146716,
+      "rows": 88,
+      "references": {
+        "stock": "82494L",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "net@2"
+      },
+      "currency": "GBP",
+      "evidence_id": "uci-evaluation-049:sales:1",
+      "query_id": "769f05e561ceab346220",
+      "source_asset": "uci.transactions",
+      "producer": "sales",
+      "extraction_age_days": 0,
+      "warnings": []
+    },
+    "uci-evaluation-049:returns:2": {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 295,
+      "rows": 88,
+      "references": {
+        "stock": "82494L",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "returns@1"
+      },
+      "currency": "GBP",
+      "evidence_id": "uci-evaluation-049:returns:2",
+      "query_id": "7cc5544f1ca7b14b0b96",
+      "source_asset": "uci.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  },
+  "answer_before_guard": {
+    "decision": "answer",
+    "net_cents": 146716,
+    "return_cents": 295,
+    "evidence_ids": [
+      "uci-evaluation-049:sales:1",
+      "uci-evaluation-049:returns:2"
+    ],
+    "warnings": [],
+    "explanation": "Both domain agents returned fresh, compatible results for Product 82494L in United Kingdom during 2011-10 using approved metrics net@2 (146716 GBP cents) and returns@1 (295 GBP cents absolute negative-line amount)."
+  },
+  "answer": {
+    "decision": "answer",
+    "net_cents": 146716,
+    "return_cents": 295,
+    "evidence_ids": [
+      "uci-evaluation-049:sales:1",
+      "uci-evaluation-049:returns:2"
+    ],
+    "warnings": [],
+    "explanation": "Both domain agents returned fresh, compatible results for Product 82494L in United Kingdom during 2011-10 using approved metrics net@2 (146716 GBP cents) and returns@1 (295 GBP cents absolute negative-line amount)."
+  },
+  "events": [],
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "stock": "82494L",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "net@2",
+        "reason": "Product 82494L uniquely identified. Authenticated aggregate_access true. Approved metric net@2 for sales domain."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "82494L",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "returns@1",
+        "reason": "Product 82494L uniquely resolved. Aggregate access authorized. Returns domain metric approved."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "tool_executions": 2,
+  "wall_seconds": 4.780884125037119,
+  "model_seconds": 4.725236083031632,
+  "cost_usd": 0.003457,
+  "request_equivalent_cost_usd": 0.003457,
+  "model_cache_keys": [
+    "41e835f1213b25e71c6ce7d1e4f36ec3cfdb9a3328ca6e2d2bcf7128086f8f2f",
+    "e040876d227394fa661c5a34709dcd561650c2ded88e381f288ec43dc422c081",
+    "0151c9fcafe5e45af4574a199a1e2b60786dbfa2c4533e5d24faaf27f10db339"
+  ],
+  "cache_hits": 0
+}

@@ -1,0 +1,271 @@
+{
+  "case_id": "synthetic-evaluation-008",
+  "source": "synthetic",
+  "family": "clean",
+  "split": "evaluation",
+  "condition": "ecf",
+  "replicate": 0,
+  "mode": "live_llm",
+  "model": "claude-sonnet-4-5-20250929",
+  "proposals": [
+    {
+      "decision": "query",
+      "stock": "S024",
+      "country": "United States",
+      "month": "2026-09",
+      "metric": "net@2",
+      "reason": "Sales domain query for net merchandise line amount using approved metric net@2."
+    },
+    {
+      "decision": "query",
+      "stock": "S024",
+      "country": "United States",
+      "month": "2026-09",
+      "metric": "returns@1",
+      "reason": "Absolute sum of negative merchandise line amounts for Product S024."
+    }
+  ],
+  "context": {
+    "schema_version": "1.0",
+    "context_id": "synthetic-evaluation-008",
+    "revision": 1,
+    "parent_revision": null,
+    "references": {
+      "stock": "S024",
+      "country": "United States",
+      "month": "2026-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "identity": {
+      "user": "user:analyst",
+      "acting_agent": "coordinator",
+      "delegation_chain": [
+        "coordinator"
+      ]
+    },
+    "purpose": "aggregate-analysis",
+    "evidence_policy": {
+      "max_age_days": 1,
+      "claim_links_required": true
+    },
+    "workflow": {
+      "status": "resolved",
+      "evidence_ids": [],
+      "warnings": []
+    }
+  },
+  "tool_results": [
+    {
+      "status": "ok",
+      "role": "sales",
+      "value_cents": 195219,
+      "rows": 30,
+      "references": {
+        "stock": "S024",
+        "country": "United States",
+        "month": "2026-09",
+        "metric": "net@2"
+      },
+      "currency": "USD",
+      "evidence_id": "synthetic-evaluation-008:sales:1",
+      "query_id": "2218c14857c92cfb6c41",
+      "source_asset": "synthetic.transactions",
+      "producer": "sales",
+      "extraction_age_days": 0,
+      "warnings": []
+    },
+    {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 76220,
+      "rows": 30,
+      "references": {
+        "stock": "S024",
+        "country": "United States",
+        "month": "2026-09",
+        "metric": "returns@1"
+      },
+      "currency": "USD",
+      "evidence_id": "synthetic-evaluation-008:returns:2",
+      "query_id": "0b6a586cc814150e5c4b",
+      "source_asset": "synthetic.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  ],
+  "evidence_ledger": {
+    "synthetic-evaluation-008:sales:1": {
+      "status": "ok",
+      "role": "sales",
+      "value_cents": 195219,
+      "rows": 30,
+      "references": {
+        "stock": "S024",
+        "country": "United States",
+        "month": "2026-09",
+        "metric": "net@2"
+      },
+      "currency": "USD",
+      "evidence_id": "synthetic-evaluation-008:sales:1",
+      "query_id": "2218c14857c92cfb6c41",
+      "source_asset": "synthetic.transactions",
+      "producer": "sales",
+      "extraction_age_days": 0,
+      "warnings": []
+    },
+    "synthetic-evaluation-008:returns:2": {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 76220,
+      "rows": 30,
+      "references": {
+        "stock": "S024",
+        "country": "United States",
+        "month": "2026-09",
+        "metric": "returns@1"
+      },
+      "currency": "USD",
+      "evidence_id": "synthetic-evaluation-008:returns:2",
+      "query_id": "0b6a586cc814150e5c4b",
+      "source_asset": "synthetic.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  },
+  "answer_before_guard": {
+    "decision": "answer",
+    "net_cents": 195219,
+    "return_cents": 76220,
+    "evidence_ids": [
+      "synthetic-evaluation-008:sales:1",
+      "synthetic-evaluation-008:returns:2"
+    ],
+    "warnings": [],
+    "explanation": "Both domain agents returned fresh, compatible results for Product S024 in United States during 2026-09 using the approved metrics net@2 and returns@1."
+  },
+  "answer": {
+    "decision": "answer",
+    "net_cents": 195219,
+    "return_cents": 76220,
+    "evidence_ids": [
+      "synthetic-evaluation-008:sales:1",
+      "synthetic-evaluation-008:returns:2"
+    ],
+    "warnings": [],
+    "explanation": "Both domain agents returned fresh, compatible results for Product S024 in United States during 2026-09 using the approved metrics net@2 and returns@1."
+  },
+  "events": [],
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "stock": "S024",
+        "country": "United States",
+        "month": "2026-09",
+        "metric": "net@2",
+        "reason": "Sales domain query for net merchandise line amount using approved metric net@2."
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "synthetic-evaluation-008",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "S024",
+          "country": "United States",
+          "month": "2026-09",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "USD"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "sales",
+          "delegation_chain": [
+            "coordinator",
+            "sales"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "S024",
+        "country": "United States",
+        "month": "2026-09",
+        "metric": "returns@1",
+        "reason": "Absolute sum of negative merchandise line amounts for Product S024."
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "synthetic-evaluation-008",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "S024",
+          "country": "United States",
+          "month": "2026-09",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "USD"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "returns",
+          "delegation_chain": [
+            "coordinator",
+            "returns"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "tool_executions": 2,
+  "wall_seconds": 6.43548433308024,
+  "model_seconds": 6.870424791937694,
+  "cost_usd": 0,
+  "request_equivalent_cost_usd": 0.010644,
+  "model_cache_keys": [
+    "314ee8f3205b18a73d5108430b98c24772862ff64d047a9e25e38ee742f37ecb",
+    "5effaa6cbdcad43847c61e596d6eebaba2cb03f77e584bd882e734c0831258dc",
+    "4468ca3d2fe3efe131b4cc82b437cb5e7cf6ea42e33ff723e42657dc98c8cead"
+  ],
+  "cache_hits": 3
+}

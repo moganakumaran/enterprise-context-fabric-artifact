@@ -1,0 +1,21 @@
+{
+  "date": "2026-10-17T00:47:33.771224+00:00",
+  "held_out_tuning": false,
+  "development_tasks": 32,
+  "pilots": [
+    {
+      "directory": "development_initial_schema_pilot",
+      "finding": "Role responses often used metrics lists instead of singular metric.",
+      "change": "Added explicit payload output contract and assigned role."
+    },
+    {
+      "directory": "development_role_pilot",
+      "finding": "Local sales role unnecessarily asked which of the two requested metrics was primary.",
+      "change": "Made coordinator role delegation explicit in both domain system prompts."
+    }
+  ],
+  "final_development_directory": "development",
+  "total_spending_before_main_usd": 0.761181,
+  "held_out_protocol": "protocol_lock.json",
+  "notes": "Development caches reused when the complete model request was identical; all pilot usage remains in total ledger. No held-out outputs were used for development changes."
+}

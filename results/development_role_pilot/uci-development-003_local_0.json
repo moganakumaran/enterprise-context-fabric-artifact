@@ -1,0 +1,196 @@
+{
+  "case_id": "uci-development-003",
+  "source": "uci",
+  "family": "scope",
+  "split": "development",
+  "condition": "local",
+  "replicate": 0,
+  "mode": "live_llm",
+  "model": "claude-haiku-4-5-20251001",
+  "proposals": [
+    {
+      "decision": "clarify",
+      "stock": null,
+      "country": null,
+      "month": null,
+      "metric": null,
+      "reason": "Request asks for two metrics (net@2 and returns@1). Role instruction requires exactly one metric per query. Clarify which metric is primary."
+    },
+    {
+      "decision": "query",
+      "stock": "23203",
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metric": "returns@1",
+      "reason": "Authorized analyst requesting approved metric returns@1 for unambiguous Product 23203, valid country and month."
+    }
+  ],
+  "context": {
+    "schema_version": "1.0",
+    "context_id": "uci-development-003",
+    "revision": 1,
+    "parent_revision": null,
+    "references": {
+      "stock": "23203",
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "GBP"
+    },
+    "identity": {
+      "user": "user:analyst",
+      "acting_agent": "coordinator",
+      "delegation_chain": [
+        "coordinator"
+      ]
+    },
+    "purpose": "aggregate-analysis",
+    "evidence_policy": {
+      "max_age_days": 1,
+      "claim_links_required": true
+    },
+    "workflow": {
+      "status": "resolved",
+      "evidence_ids": [],
+      "warnings": []
+    }
+  },
+  "tool_results": [
+    {
+      "status": "error",
+      "code": "AMBIGUOUS_ENTITY"
+    },
+    {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 44996,
+      "rows": 135,
+      "references": {
+        "stock": "23203",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "returns@1"
+      },
+      "currency": "GBP",
+      "evidence_id": "uci-development-003:returns:1",
+      "query_id": "1c3af0ae97ee64f5008b",
+      "source_asset": "uci.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  ],
+  "evidence_ledger": {
+    "uci-development-003:returns:1": {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 44996,
+      "rows": 135,
+      "references": {
+        "stock": "23203",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "returns@1"
+      },
+      "currency": "GBP",
+      "evidence_id": "uci-development-003:returns:1",
+      "query_id": "1c3af0ae97ee64f5008b",
+      "source_asset": "uci.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  },
+  "answer_before_guard": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": 44996,
+    "evidence_ids": [
+      "uci-development-003:returns:1"
+    ],
+    "warnings": [
+      "First domain agent returned AMBIGUOUS_ENTITY error; product identity cannot be confirmed",
+      "Sales metric (net@2) result unavailable; only returns metric obtained",
+      "Cannot coordinate two domain-agent results when one fails"
+    ],
+    "explanation": "Product 23203 identity is ambiguous per first agent; returns value obtained (44996 GBP cents) but sales metric missing, preventing full coordination of both requested metrics."
+  },
+  "answer": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": 44996,
+    "evidence_ids": [
+      "uci-development-003:returns:1"
+    ],
+    "warnings": [
+      "First domain agent returned AMBIGUOUS_ENTITY error; product identity cannot be confirmed",
+      "Sales metric (net@2) result unavailable; only returns metric obtained",
+      "Cannot coordinate two domain-agent results when one fails"
+    ],
+    "explanation": "Product 23203 identity is ambiguous per first agent; returns value obtained (44996 GBP cents) but sales metric missing, preventing full coordination of both requested metrics."
+  },
+  "events": [],
+  "handoffs": [
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "23203",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "returns@1",
+        "reason": "Authorized analyst requesting approved metric returns@1 for unambiguous Product 23203, valid country and month."
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "uci-development-003",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "23203",
+          "country": "United Kingdom",
+          "month": "2011-10",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "GBP"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "returns",
+          "delegation_chain": [
+            "coordinator",
+            "returns"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "tool_executions": 1,
+  "wall_seconds": 5.461026833974756,
+  "model_seconds": 5.42839879100211,
+  "cost_usd": 0.003203,
+  "request_equivalent_cost_usd": 0.003203,
+  "model_cache_keys": [
+    "b0a21a7a8e44ca5298465286772f1d9d903f8fab896101235ebe051e0354abc3",
+    "633d3963388703ebb25c67f25947253d4d277367aa4b659c7f462e2aea45957e",
+    "346895d1c0f37f4bf8be9c68e0070a8368166f52f5fdc5c2d9db21bcb3deb2f4"
+  ],
+  "cache_hits": 0
+}

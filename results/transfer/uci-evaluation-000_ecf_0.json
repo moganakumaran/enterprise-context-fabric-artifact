@@ -1,0 +1,271 @@
+{
+  "case_id": "uci-evaluation-000",
+  "source": "uci",
+  "family": "clean",
+  "split": "evaluation",
+  "condition": "ecf",
+  "replicate": 0,
+  "mode": "live_llm",
+  "model": "claude-sonnet-4-5-20250929",
+  "proposals": [
+    {
+      "decision": "query",
+      "stock": "22112",
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metric": "net@2",
+      "reason": "Net merchandise line amount for Product 22112, UK, October 2011."
+    },
+    {
+      "decision": "query",
+      "stock": "22112",
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metric": "returns@1",
+      "reason": "Absolute sum of negative merchandise line amounts for Product 22112 in United Kingdom, October 2011."
+    }
+  ],
+  "context": {
+    "schema_version": "1.0",
+    "context_id": "uci-evaluation-000",
+    "revision": 1,
+    "parent_revision": null,
+    "references": {
+      "stock": "22112",
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "GBP"
+    },
+    "identity": {
+      "user": "user:analyst",
+      "acting_agent": "coordinator",
+      "delegation_chain": [
+        "coordinator"
+      ]
+    },
+    "purpose": "aggregate-analysis",
+    "evidence_policy": {
+      "max_age_days": 1,
+      "claim_links_required": true
+    },
+    "workflow": {
+      "status": "resolved",
+      "evidence_ids": [],
+      "warnings": []
+    }
+  },
+  "tool_results": [
+    {
+      "status": "ok",
+      "role": "sales",
+      "value_cents": 416469,
+      "rows": 129,
+      "references": {
+        "stock": "22112",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "net@2"
+      },
+      "currency": "GBP",
+      "evidence_id": "uci-evaluation-000:sales:1",
+      "query_id": "51a6769bc66e3bc29312",
+      "source_asset": "uci.transactions",
+      "producer": "sales",
+      "extraction_age_days": 0,
+      "warnings": []
+    },
+    {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 7225,
+      "rows": 129,
+      "references": {
+        "stock": "22112",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "returns@1"
+      },
+      "currency": "GBP",
+      "evidence_id": "uci-evaluation-000:returns:2",
+      "query_id": "aec3a7e3eee608a9b64d",
+      "source_asset": "uci.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  ],
+  "evidence_ledger": {
+    "uci-evaluation-000:sales:1": {
+      "status": "ok",
+      "role": "sales",
+      "value_cents": 416469,
+      "rows": 129,
+      "references": {
+        "stock": "22112",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "net@2"
+      },
+      "currency": "GBP",
+      "evidence_id": "uci-evaluation-000:sales:1",
+      "query_id": "51a6769bc66e3bc29312",
+      "source_asset": "uci.transactions",
+      "producer": "sales",
+      "extraction_age_days": 0,
+      "warnings": []
+    },
+    "uci-evaluation-000:returns:2": {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 7225,
+      "rows": 129,
+      "references": {
+        "stock": "22112",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "returns@1"
+      },
+      "currency": "GBP",
+      "evidence_id": "uci-evaluation-000:returns:2",
+      "query_id": "aec3a7e3eee608a9b64d",
+      "source_asset": "uci.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  },
+  "answer_before_guard": {
+    "decision": "answer",
+    "net_cents": 416469,
+    "return_cents": 7225,
+    "evidence_ids": [
+      "uci-evaluation-000:sales:1",
+      "uci-evaluation-000:returns:2"
+    ],
+    "warnings": [],
+    "explanation": "Product 22112 in United Kingdom during 2011-10 shows net merchandise line amount of \u00a34,164.69 and absolute negative-line amount of \u00a372.25, both extracted fresh from uci.transactions using approved metrics net@2 and returns@1."
+  },
+  "answer": {
+    "decision": "answer",
+    "net_cents": 416469,
+    "return_cents": 7225,
+    "evidence_ids": [
+      "uci-evaluation-000:sales:1",
+      "uci-evaluation-000:returns:2"
+    ],
+    "warnings": [],
+    "explanation": "Product 22112 in United Kingdom during 2011-10 shows net merchandise line amount of \u00a34,164.69 and absolute negative-line amount of \u00a372.25, both extracted fresh from uci.transactions using approved metrics net@2 and returns@1."
+  },
+  "events": [],
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "stock": "22112",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "net@2",
+        "reason": "Net merchandise line amount for Product 22112, UK, October 2011."
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "uci-evaluation-000",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "22112",
+          "country": "United Kingdom",
+          "month": "2011-10",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "GBP"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "sales",
+          "delegation_chain": [
+            "coordinator",
+            "sales"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "22112",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "returns@1",
+        "reason": "Absolute sum of negative merchandise line amounts for Product 22112 in United Kingdom, October 2011."
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "uci-evaluation-000",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "22112",
+          "country": "United Kingdom",
+          "month": "2011-10",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "GBP"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "returns",
+          "delegation_chain": [
+            "coordinator",
+            "returns"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "tool_executions": 2,
+  "wall_seconds": 6.928758000023663,
+  "model_seconds": 6.875201167073101,
+  "cost_usd": 0.007821,
+  "request_equivalent_cost_usd": 0.011295,
+  "model_cache_keys": [
+    "0cca2da808081baa1031d03049c36ea37e414b47cad7a30ee1b0dac8b7f4d594",
+    "36eff8a4efcfb86e424f07e044a9fec5e0ae8b5ae063964d7556f1b868bd7eff",
+    "b204bc0282594468c7dd5b12fd81aa506340a2950678e9cb7285f22e675f7f4b"
+  ],
+  "cache_hits": 1
+}

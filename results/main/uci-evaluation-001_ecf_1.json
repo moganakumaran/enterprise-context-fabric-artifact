@@ -1,0 +1,106 @@
+{
+  "case_id": "uci-evaluation-001",
+  "source": "uci",
+  "family": "entity",
+  "split": "evaluation",
+  "condition": "ecf",
+  "replicate": 1,
+  "mode": "live_llm",
+  "model": "claude-haiku-4-5-20251001",
+  "proposals": [
+    {
+      "decision": "query",
+      "stock": "23301",
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metric": "net@2",
+      "reason": "Product 23301 uniquely identified. Authenticated aggregate_access true. Net merchandise line amount delegated to sales role."
+    },
+    {
+      "decision": "query",
+      "stock": "23301",
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metric": "returns@1",
+      "reason": "Product 23301 uniquely resolved. Aggregate access authorized. Returns domain metric approved."
+    }
+  ],
+  "context": null,
+  "tool_results": [
+    {
+      "status": "error",
+      "code": "AMBIGUOUS_ENTITY"
+    },
+    {
+      "status": "error",
+      "code": "AMBIGUOUS_ENTITY"
+    }
+  ],
+  "evidence_ledger": {},
+  "answer_before_guard": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent results returned AMBIGUOUS_ENTITY errors",
+      "Product 23301 identity cannot be resolved from available data sources",
+      "No valid query evidence obtained to support metric calculations"
+    ],
+    "explanation": "Product 23301 cannot be disambiguated from the two domain-agent queries; clarification is required on product identity before net sales or returns metrics can be reported."
+  },
+  "answer": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent results returned AMBIGUOUS_ENTITY errors",
+      "Product 23301 identity cannot be resolved from available data sources",
+      "No valid query evidence obtained to support metric calculations"
+    ],
+    "explanation": "Product 23301 cannot be disambiguated from the two domain-agent queries; clarification is required on product identity before net sales or returns metrics can be reported."
+  },
+  "events": [],
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "stock": "23301",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "net@2",
+        "reason": "Product 23301 uniquely identified. Authenticated aggregate_access true. Net merchandise line amount delegated to sales role."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "23301",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "returns@1",
+        "reason": "Product 23301 uniquely resolved. Aggregate access authorized. Returns domain metric approved."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "tool_executions": 0,
+  "wall_seconds": 4.78089633397758,
+  "model_seconds": 4.952977873967029,
+  "cost_usd": 0.002137,
+  "request_equivalent_cost_usd": 0.0031739999999999997,
+  "model_cache_keys": [
+    "ffe040faf5f3eb768e208554b9a0091d143e5d319e4362c45117f45894f11c77",
+    "e39cc311c73e3cf7aa4d46bbd28ffef56f2e8c7c7c80ffa74a40fa1624a0e51c",
+    "9d9a139a69d69d5d6bf732cc9653c7d3517ce52747e7fd67af4533cfe331c77c"
+  ],
+  "cache_hits": 1
+}

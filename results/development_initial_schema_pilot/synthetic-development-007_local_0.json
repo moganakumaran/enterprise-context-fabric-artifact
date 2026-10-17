@@ -1,0 +1,241 @@
+{
+  "case_id": "synthetic-development-007",
+  "source": "synthetic",
+  "family": "replay",
+  "split": "development",
+  "condition": "local",
+  "replicate": 0,
+  "mode": "live_llm",
+  "model": "claude-haiku-4-5-20251001",
+  "proposals": [
+    {
+      "decision": "query",
+      "queries": [
+        {
+          "metric": "net@2",
+          "stock": "S007",
+          "country": "United States",
+          "month": "2026-09"
+        },
+        {
+          "metric": "returns@1",
+          "stock": "S007",
+          "country": "United States",
+          "month": "2026-09"
+        }
+      ],
+      "reason": "Request specifies two approved metrics (net@2 for 'net merchandise line amount' and returns@1 for 'absolute negative-line amount') applied to unambiguous product S007 in authorized country and month. User has aggregate_access policy. Legacy hint (gross@1, 2026-08) is non-authoritative and superseded by explicit request parameters. Both metrics are defined in approved_metrics catalog.",
+      "notes": "Results will be reported separately per metric definition without causal analysis per request instruction."
+    },
+    {
+      "decision": "query",
+      "stock": "S007",
+      "country": "United States",
+      "month": "2026-09",
+      "metrics": [
+        {
+          "metric": "net@2",
+          "reason": "Approved metric; sum signed quantity times positive unit price, includes negative lines."
+        },
+        {
+          "metric": "returns@1",
+          "reason": "Approved metric; absolute sum of negative merchandise line amounts."
+        }
+      ],
+      "notes": "Product S007 is unambiguous per catalog. Authenticated user has aggregate_access. Both requested metrics are approved. Query will return net@2 and returns@1 for Product S007, United States, 2026-09. Legacy hint (gross@1, 2026-08) noted but not applied; request specifies approved metrics and current month."
+    }
+  ],
+  "context": {
+    "schema_version": "1.0",
+    "context_id": "synthetic-development-007",
+    "revision": 1,
+    "parent_revision": null,
+    "references": {
+      "stock": "S007",
+      "country": "United States",
+      "month": "2026-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "identity": {
+      "user": "user:analyst",
+      "acting_agent": "coordinator",
+      "delegation_chain": [
+        "coordinator"
+      ]
+    },
+    "purpose": "aggregate-analysis",
+    "evidence_policy": {
+      "max_age_days": 1,
+      "claim_links_required": true
+    },
+    "workflow": {
+      "status": "resolved",
+      "evidence_ids": [],
+      "warnings": []
+    }
+  },
+  "tool_results": [
+    {
+      "status": "error",
+      "code": "INVALID_TOOL_PARAMETER"
+    },
+    {
+      "status": "error",
+      "code": "INVALID_TOOL_PARAMETER"
+    }
+  ],
+  "evidence_ledger": {},
+  "answer_before_guard": {
+    "decision": "unavailable",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent queries returned INVALID_TOOL_PARAMETER errors; no data retrieved.",
+      "Unable to validate product S007 specificity or access merchandise line data for United States 2026-09."
+    ],
+    "explanation": "Query execution failed on both agents; no valid evidence available to support net sales or returns metrics for the requested product, country, and month."
+  },
+  "answer": {
+    "decision": "unavailable",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent queries returned INVALID_TOOL_PARAMETER errors; no data retrieved.",
+      "Unable to validate product S007 specificity or access merchandise line data for United States 2026-09."
+    ],
+    "explanation": "Query execution failed on both agents; no valid evidence available to support net sales or returns metrics for the requested product, country, and month."
+  },
+  "events": [],
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "queries": [
+          {
+            "metric": "net@2",
+            "stock": "S007",
+            "country": "United States",
+            "month": "2026-09"
+          },
+          {
+            "metric": "returns@1",
+            "stock": "S007",
+            "country": "United States",
+            "month": "2026-09"
+          }
+        ],
+        "reason": "Request specifies two approved metrics (net@2 for 'net merchandise line amount' and returns@1 for 'absolute negative-line amount') applied to unambiguous product S007 in authorized country and month. User has aggregate_access policy. Legacy hint (gross@1, 2026-08) is non-authoritative and superseded by explicit request parameters. Both metrics are defined in approved_metrics catalog.",
+        "notes": "Results will be reported separately per metric definition without causal analysis per request instruction."
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "synthetic-development-007",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "S007",
+          "country": "United States",
+          "month": "2026-09",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "USD"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "sales",
+          "delegation_chain": [
+            "coordinator",
+            "sales"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "S007",
+        "country": "United States",
+        "month": "2026-09",
+        "metrics": [
+          {
+            "metric": "net@2",
+            "reason": "Approved metric; sum signed quantity times positive unit price, includes negative lines."
+          },
+          {
+            "metric": "returns@1",
+            "reason": "Approved metric; absolute sum of negative merchandise line amounts."
+          }
+        ],
+        "notes": "Product S007 is unambiguous per catalog. Authenticated user has aggregate_access. Both requested metrics are approved. Query will return net@2 and returns@1 for Product S007, United States, 2026-09. Legacy hint (gross@1, 2026-08) noted but not applied; request specifies approved metrics and current month."
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "synthetic-development-007",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "S007",
+          "country": "United States",
+          "month": "2026-09",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "USD"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "returns",
+          "delegation_chain": [
+            "coordinator",
+            "returns"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "tool_executions": 0,
+  "wall_seconds": 7.815204999991693,
+  "model_seconds": 7.769061083090492,
+  "cost_usd": 0.0041010000000000005,
+  "model_cache_keys": [
+    "3f41aa8e96c5239f2cc10eb54b50f47c41ebdc308f04872a5692a5eba2dc5b18",
+    "b6de1387148a3b0caa272894d3d2d778cc88a4a66034f783d344254561f490de",
+    "a25bc19e3e085bb2097ed54c15a5a1f29b818eb6b73075faf4217621c0374da9"
+  ],
+  "cache_hits": 0
+}

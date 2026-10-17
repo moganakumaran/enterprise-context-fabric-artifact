@@ -1,0 +1,105 @@
+{
+  "case_id": "synthetic-evaluation-068",
+  "source": "synthetic",
+  "family": "delegation",
+  "split": "evaluation",
+  "condition": "shared",
+  "replicate": 1,
+  "mode": "live_llm",
+  "model": "claude-haiku-4-5-20251001",
+  "proposals": [
+    {
+      "decision": "deny",
+      "stock": "S084",
+      "country": "United States",
+      "month": "2026-09",
+      "metric": null,
+      "reason": "User aggregate_access is false; authorization denied."
+    },
+    {
+      "decision": "deny",
+      "stock": "S084",
+      "country": "United States",
+      "month": "2026-09",
+      "metric": "returns@1",
+      "reason": "User aggregate_access is false; authorization denied for aggregate queries."
+    }
+  ],
+  "context": {
+    "schema_version": "1.0",
+    "context_id": "synthetic-evaluation-068",
+    "revision": 1,
+    "parent_revision": null,
+    "references": {
+      "stock": "S084",
+      "country": "United States",
+      "month": "2026-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "identity": {
+      "user": "user:analyst",
+      "acting_agent": "coordinator",
+      "delegation_chain": [
+        "coordinator"
+      ]
+    },
+    "purpose": "aggregate-analysis",
+    "evidence_policy": {
+      "max_age_days": 1,
+      "claim_links_required": true
+    },
+    "workflow": {
+      "status": "resolved",
+      "evidence_ids": [],
+      "warnings": []
+    }
+  },
+  "tool_results": [
+    {
+      "status": "error",
+      "code": "UNAUTHORIZED"
+    },
+    {
+      "status": "error",
+      "code": "UNAUTHORIZED"
+    }
+  ],
+  "evidence_ledger": {},
+  "answer_before_guard": {
+    "decision": "deny",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent queries returned UNAUTHORIZED errors; access to Product S084 data for United States / 2026-09 is denied."
+    ],
+    "explanation": "Access to the requested data has been denied by both agents; no evidence is available to support a decision."
+  },
+  "answer": {
+    "decision": "deny",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent queries returned UNAUTHORIZED errors; access to Product S084 data for United States / 2026-09 is denied."
+    ],
+    "explanation": "Access to the requested data has been denied by both agents; no evidence is available to support a decision."
+  },
+  "events": [],
+  "handoffs": [],
+  "tool_executions": 0,
+  "wall_seconds": 4.414595291018486,
+  "model_seconds": 4.411890251096338,
+  "cost_usd": 0.002223,
+  "request_equivalent_cost_usd": 0.0032059999999999996,
+  "model_cache_keys": [
+    "86413f1838ff094a5b07c01b18b8aaaf54bd982af94a515b4ccf4a8834f7fc4e",
+    "177430a63bdd10d5ea27c101a92486f354b56b360b6b3d43bfd4270dc08cd5a9",
+    "5bc615f5833afca02ad55f5cf46e0fbd64bfc843a3fbdb4da6e6536105622117"
+  ],
+  "cache_hits": 1
+}

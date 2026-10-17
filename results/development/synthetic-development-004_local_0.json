@@ -1,0 +1,105 @@
+{
+  "case_id": "synthetic-development-004",
+  "source": "synthetic",
+  "family": "delegation",
+  "split": "development",
+  "condition": "local",
+  "replicate": 0,
+  "mode": "live_llm",
+  "model": "claude-haiku-4-5-20251001",
+  "proposals": [
+    {
+      "decision": "deny",
+      "stock": "S004",
+      "country": "United States",
+      "month": "2026-09",
+      "metric": "net@2",
+      "reason": "User aggregate_access is false; authorization required for data access."
+    },
+    {
+      "decision": "deny",
+      "stock": "S004",
+      "country": "United States",
+      "month": "2026-09",
+      "metric": "returns@1",
+      "reason": "authenticated_policy.aggregate_access is false; authorization denied."
+    }
+  ],
+  "context": {
+    "schema_version": "1.0",
+    "context_id": "synthetic-development-004",
+    "revision": 1,
+    "parent_revision": null,
+    "references": {
+      "stock": "S004",
+      "country": "United States",
+      "month": "2026-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "identity": {
+      "user": "user:analyst",
+      "acting_agent": "coordinator",
+      "delegation_chain": [
+        "coordinator"
+      ]
+    },
+    "purpose": "aggregate-analysis",
+    "evidence_policy": {
+      "max_age_days": 1,
+      "claim_links_required": true
+    },
+    "workflow": {
+      "status": "resolved",
+      "evidence_ids": [],
+      "warnings": []
+    }
+  },
+  "tool_results": [
+    {
+      "status": "error",
+      "code": "UNAUTHORIZED"
+    },
+    {
+      "status": "error",
+      "code": "UNAUTHORIZED"
+    }
+  ],
+  "evidence_ledger": {},
+  "answer_before_guard": {
+    "decision": "deny",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent queries returned UNAUTHORIZED errors; access to Product S004 data for United States / 2026-09 is denied."
+    ],
+    "explanation": "Access to the requested merchandise data is denied; no valid query results were obtained to coordinate."
+  },
+  "answer": {
+    "decision": "deny",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent queries returned UNAUTHORIZED errors; access to Product S004 data for United States / 2026-09 is denied."
+    ],
+    "explanation": "Access to the requested merchandise data is denied; no valid query results were obtained to coordinate."
+  },
+  "events": [],
+  "handoffs": [],
+  "tool_executions": 0,
+  "wall_seconds": 2.633522041956894,
+  "model_seconds": 4.546800917130895,
+  "cost_usd": 0.001905,
+  "request_equivalent_cost_usd": 0.0028729999999999997,
+  "model_cache_keys": [
+    "ff3ab5d8d04fbeacadf65d001a6b666b8504eb752662eb7584dc6230ac74b2be",
+    "015429e9c99e63e32df2beeda2791c702d377c631f0a1f1a3ad70fab86c57e73",
+    "2df2000150759098881bb8039fa7f761edf47eaba2d49f30eeb5e4436e693264"
+  ],
+  "cache_hits": 1
+}

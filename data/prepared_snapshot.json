@@ -1,0 +1,11 @@
+{
+  "archive": "transactions.sqlite.gz",
+  "compressed_sha256": "12ae03a1c1927670315f0c67760c2751b50ef33900f80e773f697996ea5fe8ee",
+  "uncompressed_sha256": "55f143d48fae31d879f9bb8036ab5135ac2cb06b8da5aa5b26c9328f0f4603d4",
+  "compressed_bytes": 15550411,
+  "uncompressed_bytes": 71561216,
+  "source_doi": "10.24432/C5BW33",
+  "source_license": "CC BY 4.0",
+  "changes": "Filtered transaction rows, CustomerID omitted, penny rounding, synthetic augmentation; see provenance.json.",
+  "restore": "python -B restore_frozen_data.py"
+}

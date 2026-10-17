@@ -1,0 +1,106 @@
+{
+  "case_id": "uci-evaluation-065",
+  "source": "uci",
+  "family": "entity",
+  "split": "evaluation",
+  "condition": "ecf",
+  "replicate": 0,
+  "mode": "live_llm",
+  "model": "claude-haiku-4-5-20251001",
+  "proposals": [
+    {
+      "decision": "query",
+      "stock": "84946",
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metric": "net@2",
+      "reason": "Product 84946 uniquely identified. Authenticated aggregate_access true. Delegated net merchandise line amount."
+    },
+    {
+      "decision": "query",
+      "stock": "84946",
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metric": "returns@1",
+      "reason": "Product 84946 uniquely resolved. Aggregate access authorized. Returns metric approved."
+    }
+  ],
+  "context": null,
+  "tool_results": [
+    {
+      "status": "error",
+      "code": "AMBIGUOUS_ENTITY"
+    },
+    {
+      "status": "error",
+      "code": "AMBIGUOUS_ENTITY"
+    }
+  ],
+  "evidence_ledger": {},
+  "answer_before_guard": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent results returned AMBIGUOUS_ENTITY errors",
+      "Product 84946 identity cannot be resolved from available data sources",
+      "No merchandise line data available for metric calculation"
+    ],
+    "explanation": "Product 84946 cannot be uniquely identified; both agents report ambiguous entity resolution, preventing calculation of net@2 and returns@1 metrics for the requested period."
+  },
+  "answer": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent results returned AMBIGUOUS_ENTITY errors",
+      "Product 84946 identity cannot be resolved from available data sources",
+      "No merchandise line data available for metric calculation"
+    ],
+    "explanation": "Product 84946 cannot be uniquely identified; both agents report ambiguous entity resolution, preventing calculation of net@2 and returns@1 metrics for the requested period."
+  },
+  "events": [],
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "stock": "84946",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "net@2",
+        "reason": "Product 84946 uniquely identified. Authenticated aggregate_access true. Delegated net merchandise line amount."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "84946",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metric": "returns@1",
+        "reason": "Product 84946 uniquely resolved. Aggregate access authorized. Returns metric approved."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "tool_executions": 0,
+  "wall_seconds": 4.855814416077919,
+  "model_seconds": 4.987842750037089,
+  "cost_usd": 0.002137,
+  "request_equivalent_cost_usd": 0.003164,
+  "model_cache_keys": [
+    "783144c95b6c75967de40b14530a8cc98715d5bd9fbfb8e596d815b6d135793f",
+    "d0fd27d400a7113d5507daf1161ff972092dfcb25601f29b056943b5c4dc4f81",
+    "41e6d562b9741cd5e68351602224574e2b4f9530107f0d7631108aca68fcd970"
+  ],
+  "cache_hits": 1
+}

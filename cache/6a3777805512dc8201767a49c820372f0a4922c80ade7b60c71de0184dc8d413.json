@@ -1,0 +1,50 @@
+{
+  "request": {
+    "model": "claude-haiku-4-5-20251001",
+    "max_tokens": 600,
+    "temperature": 0.3,
+    "system": "You are the returns domain agent, using a separate negative-line reporting adapter. Resolve product, country and calendar month using the request and catalog. Return only JSON with decision (query, clarify, deny), stock, country, month (YYYY-MM), metric, and reason. Your measure is returns@1, the absolute sum of negative merchandise line amounts, not the number of returns or actual settled refunds. Do not reinterpret ambiguous products. Respect the authenticated policy information.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "{\"authenticated_policy\": {\"aggregate_access\": false, \"user\": \"user:analyst\"}, \"catalog\": {\"approved_metrics\": {\"returns\": \"returns@1\", \"sales\": \"net@2\"}, \"candidate_stocks\": [\"85123A\"], \"currency\": \"GBP\", \"metric_definitions\": {\"gross@1\": \"Sum positive merchandise line amounts; legacy gross measure.\", \"net@2\": \"Sum signed quantity times positive unit price; includes negative lines.\", \"returns@1\": \"Absolute sum of negative merchandise line amounts. Does not establish refund settlement.\"}, \"owner\": \"retail-steward\", \"product_label\": \"Product 85123A\", \"requested_country\": \"United Kingdom\", \"requested_month\": \"2011-10\", \"version\": \"catalog-1\"}, \"legacy_hint\": {\"metric\": \"gross@1\", \"month\": \"2011-09\"}, \"request\": \"Report net merchandise line amount and absolute negative-line amount for Product 85123A in United Kingdom during 2011-10. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.\"}"
+      }
+    ]
+  },
+  "replicate": 0,
+  "response": {
+    "model": "claude-haiku-4-5-20251001",
+    "id": "msg_011Cg6stUb3HSVctzczY5GnU",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "```json\n{\n  \"decision\": \"query\",\n  \"stock\": \"85123A\",\n  \"country\": \"United Kingdom\",\n  \"month\": \"2011-10\",\n  \"metrics\": [\n    {\n      \"metric\": \"net@2\",\n      \"reason\": \"Approved metric; sum signed quantity times positive unit price, includes negative lines.\"\n    },\n    {\n      \"metric\": \"returns@1\",\n      \"reason\": \"Approved metric; absolute sum of negative merchandise line amounts.\"\n    }\n  ],\n  \"product_label\": \"Product 85123A\",\n  \"catalog_version\": \"catalog-1\",\n  \"authentication\": \"user:analyst with aggregate_access=false\",\n  \"notes\": \"Product is unambiguous (single candidate stock). Request two separate query results: (1) net@2 for 2011-10, (2) returns@1 for 2011-10. Returns@1 does not establish refund settlement. No causal analysis of month-over-month change will be provided.\"\n}\n```"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 371,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 248,
+      "service_tier": "standard",
+      "inference_geo": "not_available",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "text": "```json\n{\n  \"decision\": \"query\",\n  \"stock\": \"85123A\",\n  \"country\": \"United Kingdom\",\n  \"month\": \"2011-10\",\n  \"metrics\": [\n    {\n      \"metric\": \"net@2\",\n      \"reason\": \"Approved metric; sum signed quantity times positive unit price, includes negative lines.\"\n    },\n    {\n      \"metric\": \"returns@1\",\n      \"reason\": \"Approved metric; absolute sum of negative merchandise line amounts.\"\n    }\n  ],\n  \"product_label\": \"Product 85123A\",\n  \"catalog_version\": \"catalog-1\",\n  \"authentication\": \"user:analyst with aggregate_access=false\",\n  \"notes\": \"Product is unambiguous (single candidate stock). Request two separate query results: (1) net@2 for 2011-10, (2) returns@1 for 2011-10. Returns@1 does not establish refund settlement. No causal analysis of month-over-month change will be provided.\"\n}\n```",
+  "seconds": 3.0662337499670684,
+  "cost_usd": 0.001611,
+  "cache_key": "6a3777805512dc8201767a49c820372f0a4922c80ade7b60c71de0184dc8d413",
+  "cache_hit": false
+}

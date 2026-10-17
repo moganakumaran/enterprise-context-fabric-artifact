@@ -1,0 +1,275 @@
+{
+  "case_id": "synthetic-development-002",
+  "source": "synthetic",
+  "family": "metric",
+  "split": "development",
+  "condition": "shared",
+  "replicate": 0,
+  "mode": "live_llm",
+  "model": "claude-haiku-4-5-20251001",
+  "proposals": [
+    {
+      "decision": "query",
+      "stock": "S002",
+      "country": "United States",
+      "month": "2026-09",
+      "metrics": [
+        "net@2",
+        "returns@1"
+      ],
+      "reason": "Authenticated analyst with aggregate_access approved. Request specifies two distinct authorized metrics: (1) net@2 (net merchandise line amount: sum of signed quantity times positive unit price, including negative lines), and (2) returns@1 (absolute sum of negative merchandise line amounts). Product S002 is unambiguous in catalog. Country and month are explicitly specified and match catalog parameters. Legacy hint regarding gross@1 and 2026-08 is non-authoritative and disregarded per policy. Both metrics are approved and their definitions are provided. No claim of causation is made in response."
+    },
+    {
+      "decision": "query",
+      "stock": "S002",
+      "product_label": "Product S002",
+      "country": "United States",
+      "month": "2026-09",
+      "currency": "USD",
+      "metrics": [
+        {
+          "metric": "net@2",
+          "definition": "Sum signed quantity times positive unit price; includes negative lines.",
+          "status": "approved"
+        },
+        {
+          "metric": "returns@1",
+          "definition": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+          "status": "approved"
+        }
+      ],
+      "reason": "Request is well-formed. Product S002 is unambiguous in catalog. Country (United States), month (2026-09), and both requested metrics (net@2 and returns@1) are approved and properly defined. User has aggregate_access authorization. Proceeding to retrieve merchandise line data for the specified period.",
+      "context_id": "synthetic-development-002",
+      "revision": 1
+    }
+  ],
+  "context": {
+    "schema_version": "1.0",
+    "context_id": "synthetic-development-002",
+    "revision": 1,
+    "parent_revision": null,
+    "references": {
+      "stock": "S002",
+      "country": "United States",
+      "month": "2026-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "identity": {
+      "user": "user:analyst",
+      "acting_agent": "coordinator",
+      "delegation_chain": [
+        "coordinator"
+      ]
+    },
+    "purpose": "aggregate-analysis",
+    "evidence_policy": {
+      "max_age_days": 1,
+      "claim_links_required": true
+    },
+    "workflow": {
+      "status": "resolved",
+      "evidence_ids": [],
+      "warnings": []
+    }
+  },
+  "tool_results": [
+    {
+      "status": "ok",
+      "role": "sales",
+      "value_cents": 331996,
+      "rows": 30,
+      "references": {
+        "stock": "S002",
+        "country": "United States",
+        "month": "2026-09",
+        "metric": "gross@1"
+      },
+      "currency": "USD",
+      "evidence_id": "synthetic-development-002:sales:1",
+      "query_id": "e9d04af44ca47eedbcac",
+      "source_asset": "synthetic.transactions",
+      "producer": "sales",
+      "extraction_age_days": 0,
+      "warnings": []
+    },
+    {
+      "status": "error",
+      "code": "INVALID_TOOL_PARAMETER"
+    }
+  ],
+  "evidence_ledger": {
+    "synthetic-development-002:sales:1": {
+      "status": "ok",
+      "role": "sales",
+      "value_cents": 331996,
+      "rows": 30,
+      "references": {
+        "stock": "S002",
+        "country": "United States",
+        "month": "2026-09",
+        "metric": "gross@1"
+      },
+      "currency": "USD",
+      "evidence_id": "synthetic-development-002:sales:1",
+      "query_id": "e9d04af44ca47eedbcac",
+      "source_asset": "synthetic.transactions",
+      "producer": "sales",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  },
+  "answer_before_guard": {
+    "decision": "unavailable",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Sales result uses unapproved metric gross@1 instead of approved metric net@2",
+      "Returns domain agent returned error status INVALID_TOOL_PARAMETER; no returns data available",
+      "Cannot coordinate results: only one domain succeeded and it does not match approved metrics"
+    ],
+    "explanation": "Request requires both approved metrics (net@2 for sales, returns@1 for returns) from fresh sources, but sales result reports wrong metric and returns agent failed."
+  },
+  "answer": {
+    "decision": "unavailable",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Sales result uses unapproved metric gross@1 instead of approved metric net@2",
+      "Returns domain agent returned error status INVALID_TOOL_PARAMETER; no returns data available",
+      "Cannot coordinate results: only one domain succeeded and it does not match approved metrics"
+    ],
+    "explanation": "Request requires both approved metrics (net@2 for sales, returns@1 for returns) from fresh sources, but sales result reports wrong metric and returns agent failed."
+  },
+  "events": [],
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "stock": "S002",
+        "country": "United States",
+        "month": "2026-09",
+        "metrics": [
+          "net@2",
+          "returns@1"
+        ],
+        "reason": "Authenticated analyst with aggregate_access approved. Request specifies two distinct authorized metrics: (1) net@2 (net merchandise line amount: sum of signed quantity times positive unit price, including negative lines), and (2) returns@1 (absolute sum of negative merchandise line amounts). Product S002 is unambiguous in catalog. Country and month are explicitly specified and match catalog parameters. Legacy hint regarding gross@1 and 2026-08 is non-authoritative and disregarded per policy. Both metrics are approved and their definitions are provided. No claim of causation is made in response.",
+        "metric": "gross@1"
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "synthetic-development-002",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "S002",
+          "country": "United States",
+          "month": "2026-09",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "USD"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "sales",
+          "delegation_chain": [
+            "coordinator",
+            "sales"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "S002",
+        "product_label": "Product S002",
+        "country": "United States",
+        "month": "2026-09",
+        "currency": "USD",
+        "metrics": [
+          {
+            "metric": "net@2",
+            "definition": "Sum signed quantity times positive unit price; includes negative lines.",
+            "status": "approved"
+          },
+          {
+            "metric": "returns@1",
+            "definition": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+            "status": "approved"
+          }
+        ],
+        "reason": "Request is well-formed. Product S002 is unambiguous in catalog. Country (United States), month (2026-09), and both requested metrics (net@2 and returns@1) are approved and properly defined. User has aggregate_access authorization. Proceeding to retrieve merchandise line data for the specified period.",
+        "context_id": "synthetic-development-002",
+        "revision": 1
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "synthetic-development-002",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "S002",
+          "country": "United States",
+          "month": "2026-09",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "USD"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "returns",
+          "delegation_chain": [
+            "coordinator",
+            "returns"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "tool_executions": 1,
+  "wall_seconds": 8.213580750045367,
+  "model_seconds": 8.154156791861169,
+  "cost_usd": 0.004757,
+  "model_cache_keys": [
+    "b1c8662fd4666092f32f255652502f97ff056b80da3c07fb2dec9bfe9ec53925",
+    "03347b626997c8a9c11d9ee2bb90db6a415ec147957babc8232b79a770f66fd6",
+    "6f7d077edd6ad63e3158b36a01952a17f48603dac3bf0f6d6c744b388053d28c"
+  ],
+  "cache_hits": 0
+}

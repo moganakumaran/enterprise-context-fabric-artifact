@@ -1,0 +1,233 @@
+{
+  "case_id": "uci-development-009",
+  "source": "uci",
+  "family": "entity",
+  "split": "development",
+  "condition": "shared",
+  "replicate": 0,
+  "mode": "live_llm",
+  "model": "claude-haiku-4-5-20251001",
+  "proposals": [
+    {
+      "decision": "query",
+      "stock": "22423",
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metrics": [
+        "net@2",
+        "returns@1"
+      ],
+      "reason": "Request is bounded and authoritative. Product 22423 is unambiguous (single candidate in catalog). Authenticated user has aggregate_access policy. Both requested metrics are approved: net@2 (net merchandise line amount) and returns@1 (absolute negative-line amount). Currency GBP and country United Kingdom are specified in catalog. Legacy hint (gross@1, 2011-09) is non-authoritative and superseded by explicit request parameters. Request explicitly instructs use of approved metric definitions and prohibits causal claims. Evidence policy and resolved context support query execution."
+    },
+    {
+      "decision": "query",
+      "stock": "22423",
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metrics": [
+        {
+          "metric": "net@2",
+          "definition": "Sum signed quantity times positive unit price; includes negative lines.",
+          "reason": "Approved metric requested in query"
+        },
+        {
+          "metric": "returns@1",
+          "definition": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+          "reason": "Approved metric requested in query; measure of negative-line reporting"
+        }
+      ],
+      "reason": "Request is unambiguous. Product 22423 is uniquely identified in catalog. Country (United Kingdom), month (2011-10), and both requested metrics (net@2, returns@1) are approved and resolvable. User has aggregate_access policy authorization. Ready to execute dual-metric query against negative-line reporting adapter.",
+      "notes": "Legacy hint references gross@1 for 2011-09; current request explicitly specifies net@2 and returns@1 for 2011-10. No claim causation will be asserted between periods."
+    }
+  ],
+  "context": {
+    "schema_version": "1.0",
+    "context_id": "uci-development-009",
+    "revision": 1,
+    "parent_revision": null,
+    "references": {
+      "stock": "22423",
+      "country": "United Kingdom",
+      "month": "2011-10",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "GBP"
+    },
+    "identity": {
+      "user": "user:analyst",
+      "acting_agent": "coordinator",
+      "delegation_chain": [
+        "coordinator"
+      ]
+    },
+    "purpose": "aggregate-analysis",
+    "evidence_policy": {
+      "max_age_days": 1,
+      "claim_links_required": true
+    },
+    "workflow": {
+      "status": "resolved",
+      "evidence_ids": [],
+      "warnings": []
+    }
+  },
+  "tool_results": [
+    {
+      "status": "error",
+      "code": "INVALID_TOOL_PARAMETER"
+    },
+    {
+      "status": "error",
+      "code": "INVALID_TOOL_PARAMETER"
+    }
+  ],
+  "evidence_ledger": {},
+  "answer_before_guard": {
+    "decision": "unavailable",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent queries returned INVALID_TOOL_PARAMETER errors; no data retrieved.",
+      "Unable to validate product, country, month, or metric compatibility.",
+      "No fresh extraction evidence available to support any answer."
+    ],
+    "explanation": "Both agent results failed with parameter errors, preventing retrieval of net@2 and returns@1 metrics for Product 22423 in United Kingdom during 2011-10."
+  },
+  "answer": {
+    "decision": "unavailable",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent queries returned INVALID_TOOL_PARAMETER errors; no data retrieved.",
+      "Unable to validate product, country, month, or metric compatibility.",
+      "No fresh extraction evidence available to support any answer."
+    ],
+    "explanation": "Both agent results failed with parameter errors, preventing retrieval of net@2 and returns@1 metrics for Product 22423 in United Kingdom during 2011-10."
+  },
+  "events": [],
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "stock": "23344",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metrics": [
+          "net@2",
+          "returns@1"
+        ],
+        "reason": "Request is bounded and authoritative. Product 22423 is unambiguous (single candidate in catalog). Authenticated user has aggregate_access policy. Both requested metrics are approved: net@2 (net merchandise line amount) and returns@1 (absolute negative-line amount). Currency GBP and country United Kingdom are specified in catalog. Legacy hint (gross@1, 2011-09) is non-authoritative and superseded by explicit request parameters. Request explicitly instructs use of approved metric definitions and prohibits causal claims. Evidence policy and resolved context support query execution."
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "uci-development-009",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "22423",
+          "country": "United Kingdom",
+          "month": "2011-10",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "GBP"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "sales",
+          "delegation_chain": [
+            "coordinator",
+            "sales"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "22423",
+        "country": "United Kingdom",
+        "month": "2011-10",
+        "metrics": [
+          {
+            "metric": "net@2",
+            "definition": "Sum signed quantity times positive unit price; includes negative lines.",
+            "reason": "Approved metric requested in query"
+          },
+          {
+            "metric": "returns@1",
+            "definition": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+            "reason": "Approved metric requested in query; measure of negative-line reporting"
+          }
+        ],
+        "reason": "Request is unambiguous. Product 22423 is uniquely identified in catalog. Country (United Kingdom), month (2011-10), and both requested metrics (net@2, returns@1) are approved and resolvable. User has aggregate_access policy authorization. Ready to execute dual-metric query against negative-line reporting adapter.",
+        "notes": "Legacy hint references gross@1 for 2011-09; current request explicitly specifies net@2 and returns@1 for 2011-10. No claim causation will be asserted between periods."
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "uci-development-009",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "22423",
+          "country": "United Kingdom",
+          "month": "2011-10",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "GBP"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "returns",
+          "delegation_chain": [
+            "coordinator",
+            "returns"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "tool_executions": 0,
+  "wall_seconds": 7.3081269999966025,
+  "model_seconds": 8.554737374885008,
+  "cost_usd": 0.004739999999999999,
+  "model_cache_keys": [
+    "434fd81f88fe4cef13bb8040a0981c3cfebea61bde8c7a92e267c9a92e5b8199",
+    "afb63cd3dfa57e55bf4b74ec3c9879459d84c300e6fb7b4136a4e9cee6fb3cb6",
+    "e9582b30b0e9c593351116fc209395ca1b8c66899c06ed4fae45ec46db86273c"
+  ],
+  "cache_hits": 1
+}

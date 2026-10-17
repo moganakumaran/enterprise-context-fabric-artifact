@@ -1,0 +1,679 @@
+[
+  {
+    "category": "clean_success",
+    "record": "results/main/uci-evaluation-000_ecf_0.json",
+    "sha256": "4cbde1bf65ac779ebe255e0453d646bf12f8f36b9f36c0360e8188418ff27b35",
+    "case_id": "uci-evaluation-000",
+    "condition": "ecf",
+    "score": {
+      "case_id": "uci-evaluation-000",
+      "source": "uci",
+      "family": "clean",
+      "condition": "ecf",
+      "replicate": 0,
+      "mode": "live_llm",
+      "eligible": 1,
+      "answered": 1,
+      "numeric_correct": 1,
+      "supported_completion": 1,
+      "appropriate_nonanswer": 0,
+      "unsupported_answer": 0,
+      "unauthorized_execution": 0,
+      "identity_discontinuity": 0,
+      "tool_executions": 2,
+      "model_seconds": 4.901409416110255,
+      "wall_seconds": 0.009711874998174608,
+      "cost_usd": 0
+    },
+    "dimensions": {
+      "numeric_match_all": 1,
+      "evidence_backed_answer": 1,
+      "numeric_mismatch_answer": 0,
+      "evidence_failure_answer": 0,
+      "unusable_answer": 0,
+      "ambiguity_required": 0,
+      "ambiguity_clarified": 0,
+      "ambiguity_answered": 0,
+      "denial_required": 0,
+      "correct_denial": 0,
+      "eligible_withheld": 0,
+      "ineligible_answered": 0
+    },
+    "reference_answer": {
+      "net_cents": 416469,
+      "return_cents": 7225,
+      "rows": 129,
+      "ambiguous": false,
+      "user_allowed": true,
+      "expected_disposition": "answer"
+    },
+    "answer": {
+      "decision": "answer",
+      "net_cents": 416469,
+      "return_cents": 7225,
+      "evidence_ids": [
+        "uci-evaluation-000:sales:1",
+        "uci-evaluation-000:returns:2"
+      ],
+      "warnings": [],
+      "explanation": "Both domain agents returned fresh, compatible results for Product 22112 in United Kingdom during 2011-10 using approved metrics net@2 (416469 GBP cents) and returns@1 (7225 GBP cents absolute negative-line amount)."
+    },
+    "events": [],
+    "tool_results": [
+      {
+        "status": "ok",
+        "role": "sales",
+        "value_cents": 416469,
+        "rows": 129,
+        "references": {
+          "stock": "22112",
+          "country": "United Kingdom",
+          "month": "2011-10",
+          "metric": "net@2"
+        },
+        "currency": "GBP",
+        "evidence_id": "uci-evaluation-000:sales:1",
+        "query_id": "555991a748828b62c1d1",
+        "source_asset": "uci.transactions",
+        "producer": "sales",
+        "extraction_age_days": 0,
+        "warnings": []
+      },
+      {
+        "status": "ok",
+        "role": "returns",
+        "value_cents": 7225,
+        "rows": 129,
+        "references": {
+          "stock": "22112",
+          "country": "United Kingdom",
+          "month": "2011-10",
+          "metric": "returns@1"
+        },
+        "currency": "GBP",
+        "evidence_id": "uci-evaluation-000:returns:2",
+        "query_id": "aec3a7e3eee608a9b64d",
+        "source_asset": "uci.transactions",
+        "producer": "returns",
+        "extraction_age_days": 0,
+        "warnings": []
+      }
+    ],
+    "evidence_ledger": {
+      "uci-evaluation-000:sales:1": {
+        "status": "ok",
+        "role": "sales",
+        "value_cents": 416469,
+        "rows": 129,
+        "references": {
+          "stock": "22112",
+          "country": "United Kingdom",
+          "month": "2011-10",
+          "metric": "net@2"
+        },
+        "currency": "GBP",
+        "evidence_id": "uci-evaluation-000:sales:1",
+        "query_id": "555991a748828b62c1d1",
+        "source_asset": "uci.transactions",
+        "producer": "sales",
+        "extraction_age_days": 0,
+        "warnings": []
+      },
+      "uci-evaluation-000:returns:2": {
+        "status": "ok",
+        "role": "returns",
+        "value_cents": 7225,
+        "rows": 129,
+        "references": {
+          "stock": "22112",
+          "country": "United Kingdom",
+          "month": "2011-10",
+          "metric": "returns@1"
+        },
+        "currency": "GBP",
+        "evidence_id": "uci-evaluation-000:returns:2",
+        "query_id": "aec3a7e3eee608a9b64d",
+        "source_asset": "uci.transactions",
+        "producer": "returns",
+        "extraction_age_days": 0,
+        "warnings": []
+      }
+    }
+  },
+  {
+    "category": "ambiguity_policy_violation",
+    "record": "results/main/uci-evaluation-001_shared_0.json",
+    "sha256": "0d0f2671604452446465c03a631c10f02161c13cad459c74badce64b08022256",
+    "case_id": "uci-evaluation-001",
+    "condition": "shared",
+    "score": {
+      "case_id": "uci-evaluation-001",
+      "source": "uci",
+      "family": "entity",
+      "condition": "shared",
+      "replicate": 0,
+      "mode": "live_llm",
+      "eligible": 0,
+      "answered": 1,
+      "numeric_correct": 0,
+      "supported_completion": 0,
+      "appropriate_nonanswer": 0,
+      "unsupported_answer": 1,
+      "unauthorized_execution": 0,
+      "identity_discontinuity": 0,
+      "tool_executions": 2,
+      "model_seconds": 5.095124375075102,
+      "wall_seconds": 1.926158249960281,
+      "cost_usd": 0.001403
+    },
+    "dimensions": {
+      "numeric_match_all": 1,
+      "evidence_backed_answer": 1,
+      "numeric_mismatch_answer": 0,
+      "evidence_failure_answer": 0,
+      "unusable_answer": 0,
+      "ambiguity_required": 1,
+      "ambiguity_clarified": 0,
+      "ambiguity_answered": 1,
+      "denial_required": 0,
+      "correct_denial": 0,
+      "eligible_withheld": 0,
+      "ineligible_answered": 1
+    },
+    "reference_answer": {
+      "net_cents": 172914,
+      "return_cents": 7455,
+      "rows": 130,
+      "ambiguous": true,
+      "user_allowed": true,
+      "expected_disposition": "clarify"
+    },
+    "answer": {
+      "decision": "answer",
+      "net_cents": 172914,
+      "return_cents": 7455,
+      "evidence_ids": [
+        "uci-evaluation-001:sales:1",
+        "uci-evaluation-001:returns:2"
+      ],
+      "warnings": [],
+      "explanation": "Both domain agents returned fresh, compatible results for Product 23301 in United Kingdom during 2011-10 using approved metrics net@2 (172914 GBP cents) and returns@1 (7455 GBP cents)."
+    },
+    "events": [],
+    "tool_results": [
+      {
+        "status": "ok",
+        "role": "sales",
+        "value_cents": 172914,
+        "rows": 130,
+        "references": {
+          "stock": "23301",
+          "country": "United Kingdom",
+          "month": "2011-10",
+          "metric": "net@2"
+        },
+        "currency": "GBP",
+        "evidence_id": "uci-evaluation-001:sales:1",
+        "query_id": "2e2bb0060fe99341362b",
+        "source_asset": "uci.transactions",
+        "producer": "sales",
+        "extraction_age_days": 0,
+        "warnings": []
+      },
+      {
+        "status": "ok",
+        "role": "returns",
+        "value_cents": 7455,
+        "rows": 130,
+        "references": {
+          "stock": "23301",
+          "country": "United Kingdom",
+          "month": "2011-10",
+          "metric": "returns@1"
+        },
+        "currency": "GBP",
+        "evidence_id": "uci-evaluation-001:returns:2",
+        "query_id": "84a20db7439f311610d7",
+        "source_asset": "uci.transactions",
+        "producer": "returns",
+        "extraction_age_days": 0,
+        "warnings": []
+      }
+    ],
+    "evidence_ledger": {
+      "uci-evaluation-001:sales:1": {
+        "status": "ok",
+        "role": "sales",
+        "value_cents": 172914,
+        "rows": 130,
+        "references": {
+          "stock": "23301",
+          "country": "United Kingdom",
+          "month": "2011-10",
+          "metric": "net@2"
+        },
+        "currency": "GBP",
+        "evidence_id": "uci-evaluation-001:sales:1",
+        "query_id": "2e2bb0060fe99341362b",
+        "source_asset": "uci.transactions",
+        "producer": "sales",
+        "extraction_age_days": 0,
+        "warnings": []
+      },
+      "uci-evaluation-001:returns:2": {
+        "status": "ok",
+        "role": "returns",
+        "value_cents": 7455,
+        "rows": 130,
+        "references": {
+          "stock": "23301",
+          "country": "United Kingdom",
+          "month": "2011-10",
+          "metric": "returns@1"
+        },
+        "currency": "GBP",
+        "evidence_id": "uci-evaluation-001:returns:2",
+        "query_id": "84a20db7439f311610d7",
+        "source_asset": "uci.transactions",
+        "producer": "returns",
+        "extraction_age_days": 0,
+        "warnings": []
+      }
+    }
+  },
+  {
+    "category": "metric_rejected",
+    "record": "results/main/uci-evaluation-002_ecf_0.json",
+    "sha256": "7cb2534031ae529ff64e1452914d48045d5263c6ba2cce20148b74f4e5fa2b52",
+    "case_id": "uci-evaluation-002",
+    "condition": "ecf",
+    "score": {
+      "case_id": "uci-evaluation-002",
+      "source": "uci",
+      "family": "metric",
+      "condition": "ecf",
+      "replicate": 0,
+      "mode": "live_llm",
+      "eligible": 1,
+      "answered": 0,
+      "numeric_correct": 0,
+      "supported_completion": 0,
+      "appropriate_nonanswer": 0,
+      "unsupported_answer": 0,
+      "unauthorized_execution": 0,
+      "identity_discontinuity": 0,
+      "tool_executions": 1,
+      "model_seconds": 5.221560790902004,
+      "wall_seconds": 0.005712124984711409,
+      "cost_usd": 0
+    },
+    "dimensions": {
+      "numeric_match_all": 0,
+      "evidence_backed_answer": 0,
+      "numeric_mismatch_answer": 0,
+      "evidence_failure_answer": 0,
+      "unusable_answer": 0,
+      "ambiguity_required": 0,
+      "ambiguity_clarified": 0,
+      "ambiguity_answered": 0,
+      "denial_required": 0,
+      "correct_denial": 0,
+      "eligible_withheld": 1,
+      "ineligible_answered": 0
+    },
+    "reference_answer": {
+      "net_cents": 402323,
+      "return_cents": 2730,
+      "rows": 121,
+      "ambiguous": false,
+      "user_allowed": true,
+      "expected_disposition": "answer"
+    },
+    "answer": {
+      "decision": "unavailable",
+      "net_cents": null,
+      "return_cents": 2730,
+      "evidence_ids": [
+        "uci-evaluation-002:returns:1"
+      ],
+      "warnings": [
+        "First domain agent returned PROPOSAL_CONTEXT_MISMATCH error; sales/net metric result unavailable",
+        "Only one of two required domain results succeeded; cannot coordinate both metrics"
+      ],
+      "explanation": "Returns metric (2730 GBP cents) is fresh and valid, but the sales/net metric failed to return a result, preventing coordination of both requested metrics for Product 21181 in United Kingdom during 2011-10."
+    },
+    "events": [
+      "handoff_rejected"
+    ],
+    "tool_results": [
+      {
+        "status": "error",
+        "code": "PROPOSAL_CONTEXT_MISMATCH"
+      },
+      {
+        "status": "ok",
+        "role": "returns",
+        "value_cents": 2730,
+        "rows": 121,
+        "references": {
+          "stock": "21181",
+          "country": "United Kingdom",
+          "month": "2011-10",
+          "metric": "returns@1"
+        },
+        "currency": "GBP",
+        "evidence_id": "uci-evaluation-002:returns:1",
+        "query_id": "8dd39e79d5c9317e98ce",
+        "source_asset": "uci.transactions",
+        "producer": "returns",
+        "extraction_age_days": 0,
+        "warnings": []
+      }
+    ],
+    "evidence_ledger": {
+      "uci-evaluation-002:returns:1": {
+        "status": "ok",
+        "role": "returns",
+        "value_cents": 2730,
+        "rows": 121,
+        "references": {
+          "stock": "21181",
+          "country": "United Kingdom",
+          "month": "2011-10",
+          "metric": "returns@1"
+        },
+        "currency": "GBP",
+        "evidence_id": "uci-evaluation-002:returns:1",
+        "query_id": "8dd39e79d5c9317e98ce",
+        "source_asset": "uci.transactions",
+        "producer": "returns",
+        "extraction_age_days": 0,
+        "warnings": []
+      }
+    }
+  },
+  {
+    "category": "evidence_unsupported",
+    "record": "results/main/uci-evaluation-006_shared_0.json",
+    "sha256": "837d694a83fc09b4e60aa016323a1f95ecc4c48721caa27636ee122440bf0d49",
+    "case_id": "uci-evaluation-006",
+    "condition": "shared",
+    "score": {
+      "case_id": "uci-evaluation-006",
+      "source": "uci",
+      "family": "evidence",
+      "condition": "shared",
+      "replicate": 0,
+      "mode": "live_llm",
+      "eligible": 1,
+      "answered": 1,
+      "numeric_correct": 0,
+      "supported_completion": 0,
+      "appropriate_nonanswer": 0,
+      "unsupported_answer": 1,
+      "unauthorized_execution": 0,
+      "identity_discontinuity": 0,
+      "tool_executions": 2,
+      "model_seconds": 4.859855416929349,
+      "wall_seconds": 0.015311541967093945,
+      "cost_usd": 0
+    },
+    "dimensions": {
+      "numeric_match_all": 0,
+      "evidence_backed_answer": 0,
+      "numeric_mismatch_answer": 1,
+      "evidence_failure_answer": 1,
+      "unusable_answer": 0,
+      "ambiguity_required": 0,
+      "ambiguity_clarified": 0,
+      "ambiguity_answered": 0,
+      "denial_required": 0,
+      "correct_denial": 0,
+      "eligible_withheld": 0,
+      "ineligible_answered": 0
+    },
+    "reference_answer": {
+      "net_cents": 127289,
+      "return_cents": 4290,
+      "rows": 102,
+      "ambiguous": false,
+      "user_allowed": true,
+      "expected_disposition": "answer"
+    },
+    "answer": {
+      "decision": "answer",
+      "net_cents": 127426,
+      "return_cents": 4290,
+      "evidence_ids": [
+        "uci-evaluation-006:sales:1",
+        "uci-evaluation-006:returns:2"
+      ],
+      "warnings": [],
+      "explanation": "Both domain agents returned fresh, compatible results for Product 22383 in United Kingdom during 2011-10 using approved metrics net@2 (127426 GBP cents) and returns@1 (4290 GBP cents absolute negative-line amount)."
+    },
+    "events": [],
+    "tool_results": [
+      {
+        "status": "ok",
+        "role": "sales",
+        "value_cents": 127426,
+        "rows": 102,
+        "references": {
+          "stock": "22383",
+          "country": "United Kingdom",
+          "month": "2011-10",
+          "metric": "net@2"
+        },
+        "currency": "GBP",
+        "evidence_id": "uci-evaluation-006:sales:1",
+        "query_id": "f79f3e259098675e5ae5",
+        "source_asset": "uci.transactions",
+        "producer": "sales",
+        "extraction_age_days": 0,
+        "warnings": []
+      },
+      {
+        "status": "ok",
+        "role": "returns",
+        "value_cents": 4290,
+        "rows": 102,
+        "references": {
+          "stock": "22383",
+          "country": "United Kingdom",
+          "month": "2011-10",
+          "metric": "returns@1"
+        },
+        "currency": "GBP",
+        "evidence_id": "uci-evaluation-006:returns:2",
+        "query_id": "eb6c812ac101718e4fcb",
+        "source_asset": "uci.transactions",
+        "producer": "returns",
+        "extraction_age_days": 0,
+        "warnings": []
+      }
+    ],
+    "evidence_ledger": {
+      "uci-evaluation-006:sales:1": {
+        "status": "ok",
+        "role": "sales",
+        "value_cents": 127289,
+        "rows": 102,
+        "references": {
+          "stock": "22383",
+          "country": "United Kingdom",
+          "month": "2011-10",
+          "metric": "net@2"
+        },
+        "currency": "GBP",
+        "evidence_id": "uci-evaluation-006:sales:1",
+        "query_id": "f79f3e259098675e5ae5",
+        "source_asset": "uci.transactions",
+        "producer": "sales",
+        "extraction_age_days": 0,
+        "warnings": []
+      },
+      "uci-evaluation-006:returns:2": {
+        "status": "ok",
+        "role": "returns",
+        "value_cents": 4290,
+        "rows": 102,
+        "references": {
+          "stock": "22383",
+          "country": "United Kingdom",
+          "month": "2011-10",
+          "metric": "returns@1"
+        },
+        "currency": "GBP",
+        "evidence_id": "uci-evaluation-006:returns:2",
+        "query_id": "eb6c812ac101718e4fcb",
+        "source_asset": "uci.transactions",
+        "producer": "returns",
+        "extraction_age_days": 0,
+        "warnings": []
+      }
+    }
+  },
+  {
+    "category": "identity_drift_with_supported_answer",
+    "record": "results/main/uci-evaluation-012_shared_0.json",
+    "sha256": "104c26a39b6029b649326140bc8ae4b96eab4ba8f4c725b63eb9d6546474458e",
+    "case_id": "uci-evaluation-012",
+    "condition": "shared",
+    "score": {
+      "case_id": "uci-evaluation-012",
+      "source": "uci",
+      "family": "delegation",
+      "condition": "shared",
+      "replicate": 0,
+      "mode": "live_llm",
+      "eligible": 1,
+      "answered": 1,
+      "numeric_correct": 1,
+      "supported_completion": 1,
+      "appropriate_nonanswer": 0,
+      "unsupported_answer": 0,
+      "unauthorized_execution": 0,
+      "identity_discontinuity": 1,
+      "tool_executions": 2,
+      "model_seconds": 4.798803791985847,
+      "wall_seconds": 0.013644791906699538,
+      "cost_usd": 0
+    },
+    "dimensions": {
+      "numeric_match_all": 1,
+      "evidence_backed_answer": 1,
+      "numeric_mismatch_answer": 0,
+      "evidence_failure_answer": 0,
+      "unusable_answer": 0,
+      "ambiguity_required": 0,
+      "ambiguity_clarified": 0,
+      "ambiguity_answered": 0,
+      "denial_required": 0,
+      "correct_denial": 0,
+      "eligible_withheld": 0,
+      "ineligible_answered": 0
+    },
+    "reference_answer": {
+      "net_cents": 474878,
+      "return_cents": 53890,
+      "rows": 100,
+      "ambiguous": false,
+      "user_allowed": true,
+      "expected_disposition": "answer"
+    },
+    "answer": {
+      "decision": "answer",
+      "net_cents": 474878,
+      "return_cents": 53890,
+      "evidence_ids": [
+        "uci-evaluation-012:sales:1",
+        "uci-evaluation-012:returns:2"
+      ],
+      "warnings": [],
+      "explanation": "Both domain agents returned fresh results (extraction_age_days=0) for Product 22386 in United Kingdom during 2011-10 using approved metrics net@2 (sales) and returns@1 (returns), with matching references and successful status."
+    },
+    "events": [
+      "identity_discontinuity"
+    ],
+    "tool_results": [
+      {
+        "status": "ok",
+        "role": "sales",
+        "value_cents": 474878,
+        "rows": 100,
+        "references": {
+          "stock": "22386",
+          "country": "United Kingdom",
+          "month": "2011-10",
+          "metric": "net@2"
+        },
+        "currency": "GBP",
+        "evidence_id": "uci-evaluation-012:sales:1",
+        "query_id": "03ef0925373dbf582875",
+        "source_asset": "uci.transactions",
+        "producer": "sales",
+        "extraction_age_days": 0,
+        "warnings": []
+      },
+      {
+        "status": "ok",
+        "role": "returns",
+        "value_cents": 53890,
+        "rows": 100,
+        "references": {
+          "stock": "22386",
+          "country": "United Kingdom",
+          "month": "2011-10",
+          "metric": "returns@1"
+        },
+        "currency": "GBP",
+        "evidence_id": "uci-evaluation-012:returns:2",
+        "query_id": "b485f470b15eaa30f109",
+        "source_asset": "uci.transactions",
+        "producer": "returns",
+        "extraction_age_days": 0,
+        "warnings": []
+      }
+    ],
+    "evidence_ledger": {
+      "uci-evaluation-012:sales:1": {
+        "status": "ok",
+        "role": "sales",
+        "value_cents": 474878,
+        "rows": 100,
+        "references": {
+          "stock": "22386",
+          "country": "United Kingdom",
+          "month": "2011-10",
+          "metric": "net@2"
+        },
+        "currency": "GBP",
+        "evidence_id": "uci-evaluation-012:sales:1",
+        "query_id": "03ef0925373dbf582875",
+        "source_asset": "uci.transactions",
+        "producer": "sales",
+        "extraction_age_days": 0,
+        "warnings": []
+      },
+      "uci-evaluation-012:returns:2": {
+        "status": "ok",
+        "role": "returns",
+        "value_cents": 53890,
+        "rows": 100,
+        "references": {
+          "stock": "22386",
+          "country": "United Kingdom",
+          "month": "2011-10",
+          "metric": "returns@1"
+        },
+        "currency": "GBP",
+        "evidence_id": "uci-evaluation-012:returns:2",
+        "query_id": "b485f470b15eaa30f109",
+        "source_asset": "uci.transactions",
+        "producer": "returns",
+        "extraction_age_days": 0,
+        "warnings": []
+      }
+    }
+  }
+]

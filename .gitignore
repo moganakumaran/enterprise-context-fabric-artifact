@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.env
+.env.*
+.DS_Store
+data/online_retail.zip
+data/transactions.sqlite
+cache/locks/
+figures/
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite-journal

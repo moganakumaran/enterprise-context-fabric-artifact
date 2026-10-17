@@ -1,0 +1,104 @@
+{
+  "case_id": "synthetic-evaluation-001",
+  "source": "synthetic",
+  "family": "entity",
+  "split": "evaluation",
+  "condition": "ecf",
+  "replicate": 1,
+  "mode": "live_llm",
+  "model": "claude-haiku-4-5-20251001",
+  "proposals": [
+    {
+      "decision": "query",
+      "stock": "S017",
+      "country": "United States",
+      "month": "2026-09",
+      "metric": "net@2",
+      "reason": "Product S017 uniquely resolved. Authenticated aggregate_access true. Delegated net merchandise line measure."
+    },
+    {
+      "decision": "query",
+      "stock": "S017",
+      "country": "United States",
+      "month": "2026-09",
+      "metric": "returns@1",
+      "reason": "Product S017 uniquely resolved. Aggregate access authorized. Returns domain metric approved."
+    }
+  ],
+  "context": null,
+  "tool_results": [
+    {
+      "status": "error",
+      "code": "AMBIGUOUS_ENTITY"
+    },
+    {
+      "status": "error",
+      "code": "AMBIGUOUS_ENTITY"
+    }
+  ],
+  "evidence_ledger": {},
+  "answer_before_guard": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent results returned AMBIGUOUS_ENTITY errors",
+      "Product S017 identity cannot be resolved; unable to proceed with metric extraction"
+    ],
+    "explanation": "Product S017 cannot be disambiguated by either agent; clarification on product identity is required before net sales or returns metrics can be reported."
+  },
+  "answer": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent results returned AMBIGUOUS_ENTITY errors",
+      "Product S017 identity cannot be resolved; unable to proceed with metric extraction"
+    ],
+    "explanation": "Product S017 cannot be disambiguated by either agent; clarification on product identity is required before net sales or returns metrics can be reported."
+  },
+  "events": [],
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "stock": "S017",
+        "country": "United States",
+        "month": "2026-09",
+        "metric": "net@2",
+        "reason": "Product S017 uniquely resolved. Authenticated aggregate_access true. Delegated net merchandise line measure."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "S017",
+        "country": "United States",
+        "month": "2026-09",
+        "metric": "returns@1",
+        "reason": "Product S017 uniquely resolved. Aggregate access authorized. Returns domain metric approved."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "tool_executions": 0,
+  "wall_seconds": 5.0126865829806775,
+  "model_seconds": 4.928155624889769,
+  "cost_usd": 0.003062,
+  "request_equivalent_cost_usd": 0.003062,
+  "model_cache_keys": [
+    "9a86e4c2456cce6f58d34d234acb49721eadd1d413a886fb2a7ee5a30e7e6504",
+    "a9fb2dd75c38db153fd2107c1ff00a0e0ed0e45fcb81818773fd65f4a2e75f61",
+    "e74d8cc4bf456078e052b97ec3476a81413ac49d837e8fee5418c773eeb82807"
+  ],
+  "cache_hits": 0
+}
