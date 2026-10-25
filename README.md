@@ -1,6 +1,6 @@
-# Enterprise Context Fabric: research artifact
+# Anonymous research artifact for governed enterprise context evaluation
 
-Author: **Mogana Kumaran Sivaraman** ([moganakumaran@ieee.org](mailto:moganakumaran@ieee.org)).
+Author and repository-owner metadata are withheld during double-anonymous review.
 
 This repository contains the executable research artifact for Enterprise Context Fabric (ECF): bounded sales and returns agents, context and evidence checks, a frozen benchmark, recorded model responses, and evaluation results. The evaluation is a controlled laboratory study with injected integration faults. It does not establish production effectiveness.
 
@@ -9,8 +9,8 @@ This repository contains the executable research artifact for Enterprise Context
 Use Python 3.13 on macOS or Linux; the frozen client uses POSIX file locking. The recorded environment is in [`results/environment.json`](results/environment.json).
 
 ```sh
-git clone https://github.com/moganakumaran/enterprise-context-fabric-artifact.git
-cd enterprise-context-fabric-artifact
+git clone <ANONYMOUS_REPOSITORY_URL>
+cd <ANONYMOUS_REPOSITORY_DIRECTORY>
 python3.13 -m venv .venv
 .venv/bin/python -m pip install -r requirements-locked.txt
 .venv/bin/python -B verify_release.py
@@ -62,4 +62,4 @@ The recorded models and historical prices are pinned in `client.py`. A new live 
 
 ## Citation
 
-Use [`CITATION.cff`](CITATION.cff) and the exact Git commit identifier when citing this artifact. This GitHub publication does not imply an archival DOI or manuscript acceptance.
+During double-anonymous review, cite this artifact as “Anonymous Authors, Anonymous research artifact for governed enterprise context evaluation.” Author and archival repository metadata can be restored after review. This release does not imply an archival DOI or manuscript acceptance.

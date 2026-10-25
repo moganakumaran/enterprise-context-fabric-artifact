@@ -1,10 +1,7 @@
 cff-version: 1.2.0
-message: "Please cite this artifact and the exact Git commit used. Cite the UCI dataset separately when using its data."
+message: "Author and repository metadata are withheld during double-anonymous review. Cite the UCI dataset separately when using its data."
 type: software
-title: "Enterprise Context Fabric: Research Artifact"
+title: "Anonymous Research Artifact for Governed Enterprise Context Evaluation"
 authors:
-  - family-names: "Sivaraman"
-    given-names: "Mogana Kumaran"
-    email: "moganakumaran@ieee.org"
-repository-code: "https://github.com/moganakumaran/enterprise-context-fabric-artifact"
+  - name: "Anonymous Authors"
 abstract: "Frozen benchmark, runtime, schemas, response cache and recorded evaluation evidence for a controlled laboratory study of Enterprise Context Fabric."
