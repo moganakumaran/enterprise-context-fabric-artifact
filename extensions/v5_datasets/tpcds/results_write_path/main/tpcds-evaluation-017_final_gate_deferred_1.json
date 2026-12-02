@@ -1,0 +1,79 @@
+{
+  "case_id": "tpcds-evaluation-017",
+  "family": "entity",
+  "condition": "final_gate_deferred",
+  "replicate": 1,
+  "answer": {
+    "decision": "unavailable",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "ambiguous_reference"
+    ]
+  },
+  "answer_before_guard": {
+    "decision": "answer",
+    "net_cents": 2185220,
+    "return_cents": 67915,
+    "evidence_ids": [
+      "tpcds-evaluation-017:sales:1",
+      "tpcds-evaluation-017:returns:2"
+    ],
+    "warnings": [],
+    "explanation": "Both domain agents returned fresh, compatible results for the requested product AAAAAAAAKCCAAAAA in United States during 2001-09 using approved metrics net@2 and returns@1."
+  },
+  "effects": [],
+  "tool_executions": 2,
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "stock": "AAAAAAAAKCCAAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "net@2",
+        "reason": "Product uniquely identified. Authenticated aggregate access confirmed. Approved metric selected."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "AAAAAAAAKCCAAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "returns@1",
+        "reason": "Authorized aggregate access. Product uniquely resolved. Metric approved."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "model_cache_keys": [
+    "98365774b79ba0a84fa9aeb74b5c241374b126b3f57a3dbef4e876a1a663a420",
+    "99217fbcf7aa29ee0428241212bf7f1d0ccb05a42d95db0662623055cb717e85",
+    "8dc0e6dcc85dff2b2b0fafd0f1d932d8cb03e8d0d2901632d281569845b7b641"
+  ],
+  "cache_hits": 3,
+  "gate": {
+    "released": false,
+    "reason": "ambiguous_reference"
+  },
+  "cost_usd": 0.0,
+  "effect_score": {
+    "published": 0,
+    "wrong_published": 0,
+    "retractions": 0,
+    "released_workflow": 0,
+    "published_in_withheld_workflow": 0,
+    "wrong_in_released_workflow": 0,
+    "wrong_published_in_withheld_workflow": 0,
+    "tool_executions": 2
+  }
+}

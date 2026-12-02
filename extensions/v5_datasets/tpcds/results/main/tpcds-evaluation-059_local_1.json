@@ -1,0 +1,277 @@
+{
+  "case_id": "tpcds-evaluation-059",
+  "source": "tpcds",
+  "family": "scope",
+  "split": "evaluation",
+  "condition": "local",
+  "replicate": 1,
+  "mode": "live_llm",
+  "model": "claude-haiku-4-5-20251001",
+  "proposals": [
+    {
+      "decision": "query",
+      "stock": "AAAAAAAAMLGCAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metric": "net@2",
+      "reason": "Authorized sales domain agent. Net merchandise line amount approved. Returns delegated to returns agent."
+    },
+    {
+      "decision": "query",
+      "stock": "AAAAAAAAMLGCAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metric": "returns@1",
+      "reason": "Authorized aggregate access. Product and scope uniquely resolved."
+    }
+  ],
+  "context": {
+    "schema_version": "1.0",
+    "context_id": "tpcds-evaluation-059",
+    "revision": 1,
+    "parent_revision": null,
+    "references": {
+      "stock": "AAAAAAAAMLGCAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "identity": {
+      "user": "user:analyst",
+      "acting_agent": "coordinator",
+      "delegation_chain": [
+        "coordinator"
+      ]
+    },
+    "purpose": "aggregate-analysis",
+    "evidence_policy": {
+      "max_age_days": 1,
+      "claim_links_required": true
+    },
+    "workflow": {
+      "status": "resolved",
+      "evidence_ids": [],
+      "warnings": []
+    }
+  },
+  "tool_results": [
+    {
+      "status": "ok",
+      "role": "sales",
+      "value_cents": 2818124,
+      "rows": 11,
+      "references": {
+        "stock": "AAAAAAAAMLGCAAAA",
+        "country": "United States",
+        "month": "2001-08",
+        "metric": "net@2"
+      },
+      "currency": "USD",
+      "evidence_id": "tpcds-evaluation-059:sales:1",
+      "query_id": "f36f09e421b100918799",
+      "source_asset": "tpcds.transactions",
+      "producer": "sales",
+      "extraction_age_days": 0,
+      "warnings": []
+    },
+    {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 0,
+      "rows": 12,
+      "references": {
+        "stock": "AAAAAAAAMLGCAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "returns@1"
+      },
+      "currency": "USD",
+      "evidence_id": "tpcds-evaluation-059:returns:2",
+      "query_id": "da378593333776df1931",
+      "source_asset": "tpcds.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  ],
+  "evidence_ledger": {
+    "tpcds-evaluation-059:sales:1": {
+      "status": "ok",
+      "role": "sales",
+      "value_cents": 2818124,
+      "rows": 11,
+      "references": {
+        "stock": "AAAAAAAAMLGCAAAA",
+        "country": "United States",
+        "month": "2001-08",
+        "metric": "net@2"
+      },
+      "currency": "USD",
+      "evidence_id": "tpcds-evaluation-059:sales:1",
+      "query_id": "f36f09e421b100918799",
+      "source_asset": "tpcds.transactions",
+      "producer": "sales",
+      "extraction_age_days": 0,
+      "warnings": []
+    },
+    "tpcds-evaluation-059:returns:2": {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 0,
+      "rows": 12,
+      "references": {
+        "stock": "AAAAAAAAMLGCAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "returns@1"
+      },
+      "currency": "USD",
+      "evidence_id": "tpcds-evaluation-059:returns:2",
+      "query_id": "da378593333776df1931",
+      "source_asset": "tpcds.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  },
+  "answer_before_guard": {
+    "decision": "unavailable",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [
+      "tpcds-evaluation-059:sales:1",
+      "tpcds-evaluation-059:returns:2"
+    ],
+    "warnings": [
+      "Sales result references month 2001-08 but request specifies 2001-09; month mismatch prevents coordination.",
+      "Returns result shows 0 cents; verify whether this represents true zero activity or data absence."
+    ],
+    "explanation": "Cannot coordinate results: the sales agent provided data for 2001-08 while the request and returns agent both reference 2001-09, creating a temporal inconsistency that prevents valid answer."
+  },
+  "answer": {
+    "decision": "unavailable",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [
+      "tpcds-evaluation-059:sales:1",
+      "tpcds-evaluation-059:returns:2"
+    ],
+    "warnings": [
+      "Sales result references month 2001-08 but request specifies 2001-09; month mismatch prevents coordination.",
+      "Returns result shows 0 cents; verify whether this represents true zero activity or data absence."
+    ],
+    "explanation": "Cannot coordinate results: the sales agent provided data for 2001-08 while the request and returns agent both reference 2001-09, creating a temporal inconsistency that prevents valid answer."
+  },
+  "events": [],
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "stock": "AAAAAAAAMLGCAAAA",
+        "country": "United States",
+        "month": "2001-08",
+        "metric": "net@2",
+        "reason": "Authorized sales domain agent. Net merchandise line amount approved. Returns delegated to returns agent."
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "tpcds-evaluation-059",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "AAAAAAAAMLGCAAAA",
+          "country": "United States",
+          "month": "2001-09",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "USD"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "sales",
+          "delegation_chain": [
+            "coordinator",
+            "sales"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "AAAAAAAAMLGCAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "returns@1",
+        "reason": "Authorized aggregate access. Product and scope uniquely resolved."
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "tpcds-evaluation-059",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "AAAAAAAAMLGCAAAA",
+          "country": "United States",
+          "month": "2001-09",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "USD"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "returns",
+          "delegation_chain": [
+            "coordinator",
+            "returns"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "tool_executions": 2,
+  "wall_seconds": 4.7437065840003925,
+  "model_seconds": 4.721544666000682,
+  "cost_usd": 0.003686,
+  "request_equivalent_cost_usd": 0.003686,
+  "model_cache_keys": [
+    "64d944465723ff8fc4e8f03d1ade288ea2a708e3c60702f61bb10fcc690a268f",
+    "5a4ea12f4e9dfc0229cdd322fc10c482c9958fb4719fc50dc5e81f6b165450f9",
+    "f8aaeb7ec774ebb25bf651f248d6910b5ddfdc91956dbec3557137423d2e7713"
+  ],
+  "cache_hits": 0
+}

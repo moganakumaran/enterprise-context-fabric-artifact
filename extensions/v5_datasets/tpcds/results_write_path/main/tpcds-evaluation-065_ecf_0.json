@@ -1,0 +1,78 @@
+{
+  "case_id": "tpcds-evaluation-065",
+  "family": "entity",
+  "condition": "ecf",
+  "replicate": 0,
+  "answer": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent results returned AMBIGUOUS_ENTITY errors",
+      "Product identity cannot be established despite catalog listing"
+    ],
+    "explanation": "Product AAAAAAAAOOOBAAAA cannot be disambiguated by either agent; clarification required on product identity before metrics can be reported."
+  },
+  "answer_before_guard": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent results returned AMBIGUOUS_ENTITY errors",
+      "Product identity cannot be established despite catalog listing"
+    ],
+    "explanation": "Product AAAAAAAAOOOBAAAA cannot be disambiguated by either agent; clarification required on product identity before metrics can be reported."
+  },
+  "effects": [],
+  "tool_executions": 0,
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "stock": "AAAAAAAAOOOBAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "net@2",
+        "reason": "Product uniquely identified. Approved metric net@2 for sales domain. Returns handled separately."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "AAAAAAAAOOOBAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "returns@1",
+        "reason": "Product uniquely resolved. Aggregate access authorized. Returns domain metric requested."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "model_cache_keys": [
+    "8f5496ec7e454176e466d8183ba7066bae716ed7a10fec93a569e44ace577c08",
+    "58f05e0af496940248f73af184bb8c315b0a19e7e1ab5f47f5032b89bfaaeab6",
+    "ee146a22676087334d31d0c5e144ebad974f7a4ff39728ce48a227a613d6ca92"
+  ],
+  "cache_hits": 3,
+  "gate": null,
+  "cost_usd": 0.0,
+  "effect_score": {
+    "published": 0,
+    "wrong_published": 0,
+    "retractions": 0,
+    "released_workflow": 0,
+    "published_in_withheld_workflow": 0,
+    "wrong_in_released_workflow": 0,
+    "wrong_published_in_withheld_workflow": 0,
+    "tool_executions": 0
+  }
+}

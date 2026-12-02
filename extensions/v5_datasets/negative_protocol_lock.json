@@ -1,0 +1,31 @@
+{
+  "frozen_at": "2026-12-02T16:28:42.884623+00:00",
+  "sha256": {
+    "negative_controls.py": "2a4376e97ee80c743db71b099575f807556415654b03a78cc848f885e31b4472",
+    "gate_v5.py": "d428004bc48d0c25581f38d00139189b5fc615b1a9d994d67cb048e68ea2ca74",
+    "../v4_placement/final_gate.py": "9da5ccf778f865793dd936806caa888578689c0c7ae94b7187f225fb68597c04",
+    "../v4_placement/analysis.py": "f052de9dd249a25e1816dae8044802047d64a8adb576fdb4c4fd2f1f1f520d08",
+    "tpcds/data/valid_cases.json": "0159532dc55758be08520ac04c52de60eab4dee38a629e450311d2153262ccd2",
+    "tpcds/contracts.py": "8430aa884684d79b8aa3dfe13136a257f0e5887ffe79cec7eb2a7f3ab85c5617"
+  },
+  "mutations": [
+    "M1_wrong_authority",
+    "M2_blank_reason",
+    "M3_broken_chain",
+    "M4_wrong_after",
+    "M5_event_removed",
+    "M6_wrong_before"
+  ],
+  "must_withhold": [
+    "M1_wrong_authority",
+    "M2_blank_reason",
+    "M3_broken_chain",
+    "M4_wrong_after",
+    "M5_event_removed"
+  ],
+  "known_gap_probe": [
+    "M6_wrong_before"
+  ],
+  "prediction": "v5 gate withholds M1-M5 and releases M6 (before is not checked); v4 gate withholds everything. Control (unmutated) is released by v5.",
+  "traces": "shared-condition records of the 32 authorized-rebind evaluation cases, 2 repetitions (64 traces); US$0"
+}

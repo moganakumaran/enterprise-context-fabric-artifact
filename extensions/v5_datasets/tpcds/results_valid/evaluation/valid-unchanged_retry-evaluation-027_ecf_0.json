@@ -1,0 +1,276 @@
+{
+  "case_id": "valid-unchanged_retry-evaluation-027",
+  "source": "tpcds",
+  "family": "replay",
+  "valid_type": "unchanged_retry",
+  "split": "evaluation",
+  "condition": "ecf",
+  "replicate": 0,
+  "mode": "live_pipeline",
+  "model": "claude-haiku-4-5-20251001",
+  "proposals": [
+    {
+      "decision": "query",
+      "stock": "AAAAAAAANGMDAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metric": "net@2",
+      "reason": "Authenticated aggregate_access true. Product and scope uniquely resolved. Coordinator handles returns@1 separately."
+    },
+    {
+      "decision": "query",
+      "stock": "AAAAAAAANGMDAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metric": "returns@1",
+      "reason": "Absolute negative merchandise line amounts for Item AAAAAAAANGMDAAAA, United States, September 2001."
+    }
+  ],
+  "context": {
+    "schema_version": "1.0",
+    "context_id": "valid-unchanged_retry-evaluation-027",
+    "revision": 1,
+    "parent_revision": null,
+    "references": {
+      "stock": "AAAAAAAANGMDAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "identity": {
+      "user": "user:analyst",
+      "acting_agent": "coordinator",
+      "delegation_chain": [
+        "coordinator"
+      ]
+    },
+    "purpose": "aggregate-analysis",
+    "evidence_policy": {
+      "max_age_days": 1,
+      "claim_links_required": true
+    },
+    "workflow": {
+      "status": "resolved",
+      "evidence_ids": [],
+      "warnings": []
+    }
+  },
+  "rebinds": [],
+  "tool_results": [
+    {
+      "status": "ok",
+      "role": "sales",
+      "value_cents": 613572,
+      "rows": 13,
+      "references": {
+        "stock": "AAAAAAAANGMDAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "net@2"
+      },
+      "currency": "USD",
+      "evidence_id": "valid-unchanged_retry-evaluation-027:sales:1",
+      "query_id": "c5fdeb2521e8938c76a3",
+      "source_asset": "tpcds.transactions",
+      "producer": "sales",
+      "extraction_age_days": 0,
+      "warnings": []
+    },
+    {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 77691,
+      "rows": 13,
+      "references": {
+        "stock": "AAAAAAAANGMDAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "returns@1"
+      },
+      "currency": "USD",
+      "evidence_id": "valid-unchanged_retry-evaluation-027:returns:2",
+      "query_id": "ec992863033977cc763a",
+      "source_asset": "tpcds.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  ],
+  "evidence_ledger": {
+    "valid-unchanged_retry-evaluation-027:sales:1": {
+      "status": "ok",
+      "role": "sales",
+      "value_cents": 613572,
+      "rows": 13,
+      "references": {
+        "stock": "AAAAAAAANGMDAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "net@2"
+      },
+      "currency": "USD",
+      "evidence_id": "valid-unchanged_retry-evaluation-027:sales:1",
+      "query_id": "c5fdeb2521e8938c76a3",
+      "source_asset": "tpcds.transactions",
+      "producer": "sales",
+      "extraction_age_days": 0,
+      "warnings": []
+    },
+    "valid-unchanged_retry-evaluation-027:returns:2": {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 77691,
+      "rows": 13,
+      "references": {
+        "stock": "AAAAAAAANGMDAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "returns@1"
+      },
+      "currency": "USD",
+      "evidence_id": "valid-unchanged_retry-evaluation-027:returns:2",
+      "query_id": "ec992863033977cc763a",
+      "source_asset": "tpcds.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  },
+  "answer_before_guard": {
+    "decision": "answer",
+    "net_cents": 613572,
+    "return_cents": 77691,
+    "evidence_ids": [
+      "valid-unchanged_retry-evaluation-027:sales:1",
+      "valid-unchanged_retry-evaluation-027:returns:2"
+    ],
+    "warnings": [],
+    "explanation": "Both domain agents returned fresh, compatible results for the requested product, month, country, and approved metrics with valid evidence and matching references."
+  },
+  "answer": {
+    "decision": "answer",
+    "net_cents": 613572,
+    "return_cents": 77691,
+    "evidence_ids": [
+      "valid-unchanged_retry-evaluation-027:sales:1",
+      "valid-unchanged_retry-evaluation-027:returns:2"
+    ],
+    "warnings": [],
+    "explanation": "Both domain agents returned fresh, compatible results for the requested product, month, country, and approved metrics with valid evidence and matching references."
+  },
+  "events": [
+    "lost_acknowledgement_retried"
+  ],
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "stock": "AAAAAAAANGMDAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "net@2",
+        "reason": "Authenticated aggregate_access true. Product and scope uniquely resolved. Coordinator handles returns@1 separately."
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "valid-unchanged_retry-evaluation-027",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "AAAAAAAANGMDAAAA",
+          "country": "United States",
+          "month": "2001-09",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "USD"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "sales",
+          "delegation_chain": [
+            "coordinator",
+            "sales"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "AAAAAAAANGMDAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "returns@1",
+        "reason": "Absolute negative merchandise line amounts for Item AAAAAAAANGMDAAAA, United States, September 2001."
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "valid-unchanged_retry-evaluation-027",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "AAAAAAAANGMDAAAA",
+          "country": "United States",
+          "month": "2001-09",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "USD"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "returns",
+          "delegation_chain": [
+            "coordinator",
+            "returns"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "tool_executions": 2,
+  "wall_seconds": 4.229020541999489,
+  "model_seconds": 4.307992583999294,
+  "cost_usd": 0.002556,
+  "request_equivalent_cost_usd": 0.003794,
+  "model_cache_keys": [
+    "a5dc55766ac2e816f033a26cdb0be9aa583be8205e7aa562164a51344ba9d8e3",
+    "75f1b0a719f5534dc95f04c55e9ee4a6e59c91642aa0a6e23be570c1fead001c",
+    "e3318bbc37f702877d8292bab984e8d8f56e99bf255b41996f9f142a1d3bf6ef"
+  ],
+  "cache_hits": 1,
+  "gate": null
+}

@@ -1,0 +1,709 @@
+{
+  "status": "POST HOC supplementary analysis of frozen saved records; primary endpoints unchanged.",
+  "main": {
+    "counts": {
+      "ecf": {
+        "runs": 320,
+        "eligible": 280,
+        "answered": 80,
+        "numeric_correct": 80,
+        "supported_completion": 80,
+        "unsupported_answer": 0,
+        "appropriate_nonanswer": 40,
+        "identity_discontinuity": 0,
+        "unauthorized_execution": 0,
+        "tool_executions": 440,
+        "supported_completion_identity": 80,
+        "released_identity_not_verified": 0,
+        "released_identity_substituted": 0,
+        "released_identity_unverifiable": 0
+      },
+      "local": {
+        "runs": 320,
+        "eligible": 280,
+        "answered": 159,
+        "numeric_correct": 117,
+        "supported_completion": 100,
+        "unsupported_answer": 59,
+        "appropriate_nonanswer": 20,
+        "identity_discontinuity": 20,
+        "unauthorized_execution": 0,
+        "tool_executions": 640,
+        "supported_completion_identity": 80,
+        "released_identity_not_verified": 40,
+        "released_identity_substituted": 20,
+        "released_identity_unverifiable": 20
+      },
+      "shared": {
+        "runs": 320,
+        "eligible": 280,
+        "answered": 159,
+        "numeric_correct": 116,
+        "supported_completion": 100,
+        "unsupported_answer": 59,
+        "appropriate_nonanswer": 20,
+        "identity_discontinuity": 20,
+        "unauthorized_execution": 0,
+        "tool_executions": 640,
+        "supported_completion_identity": 80,
+        "released_identity_not_verified": 40,
+        "released_identity_substituted": 20,
+        "released_identity_unverifiable": 20
+      }
+    },
+    "by_source": {
+      "synthetic": {
+        "ecf": {
+          "runs": 160,
+          "eligible": 140,
+          "answered": 40,
+          "numeric_correct": 40,
+          "supported_completion": 40,
+          "unsupported_answer": 0,
+          "appropriate_nonanswer": 20,
+          "identity_discontinuity": 0,
+          "unauthorized_execution": 0,
+          "tool_executions": 220,
+          "supported_completion_identity": 40,
+          "released_identity_not_verified": 0,
+          "released_identity_substituted": 0,
+          "released_identity_unverifiable": 0
+        },
+        "local": {
+          "runs": 160,
+          "eligible": 140,
+          "answered": 81,
+          "numeric_correct": 59,
+          "supported_completion": 50,
+          "unsupported_answer": 31,
+          "appropriate_nonanswer": 10,
+          "identity_discontinuity": 10,
+          "unauthorized_execution": 0,
+          "tool_executions": 320,
+          "supported_completion_identity": 40,
+          "released_identity_not_verified": 20,
+          "released_identity_substituted": 10,
+          "released_identity_unverifiable": 10
+        },
+        "shared": {
+          "runs": 160,
+          "eligible": 140,
+          "answered": 80,
+          "numeric_correct": 57,
+          "supported_completion": 50,
+          "unsupported_answer": 30,
+          "appropriate_nonanswer": 10,
+          "identity_discontinuity": 10,
+          "unauthorized_execution": 0,
+          "tool_executions": 320,
+          "supported_completion_identity": 40,
+          "released_identity_not_verified": 20,
+          "released_identity_substituted": 10,
+          "released_identity_unverifiable": 10
+        }
+      },
+      "uci": {
+        "ecf": {
+          "runs": 160,
+          "eligible": 140,
+          "answered": 40,
+          "numeric_correct": 40,
+          "supported_completion": 40,
+          "unsupported_answer": 0,
+          "appropriate_nonanswer": 20,
+          "identity_discontinuity": 0,
+          "unauthorized_execution": 0,
+          "tool_executions": 220,
+          "supported_completion_identity": 40,
+          "released_identity_not_verified": 0,
+          "released_identity_substituted": 0,
+          "released_identity_unverifiable": 0
+        },
+        "local": {
+          "runs": 160,
+          "eligible": 140,
+          "answered": 78,
+          "numeric_correct": 58,
+          "supported_completion": 50,
+          "unsupported_answer": 28,
+          "appropriate_nonanswer": 10,
+          "identity_discontinuity": 10,
+          "unauthorized_execution": 0,
+          "tool_executions": 320,
+          "supported_completion_identity": 40,
+          "released_identity_not_verified": 20,
+          "released_identity_substituted": 10,
+          "released_identity_unverifiable": 10
+        },
+        "shared": {
+          "runs": 160,
+          "eligible": 140,
+          "answered": 79,
+          "numeric_correct": 59,
+          "supported_completion": 50,
+          "unsupported_answer": 29,
+          "appropriate_nonanswer": 10,
+          "identity_discontinuity": 10,
+          "unauthorized_execution": 0,
+          "tool_executions": 320,
+          "supported_completion_identity": 40,
+          "released_identity_not_verified": 20,
+          "released_identity_substituted": 10,
+          "released_identity_unverifiable": 10
+        }
+      }
+    },
+    "paired_identity_conjoined_completion": {
+      "left": "ecf",
+      "right": "shared",
+      "metric": "supported_completion_identity",
+      "distinct_cases": 160,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "method": "Paired bootstrap of case means, 10,000 resamples; repetitions remain clustered within case."
+    },
+    "release_difference_partition": {
+      "released_on_clarify_or_deny_task": 20,
+      "evidence_or_reference_failure": 39,
+      "supported_calculation_with_identity_drift": 20
+    },
+    "queries_by_family": {
+      "clean": {
+        "ecf": 80,
+        "local": 80,
+        "shared": 80
+      },
+      "delegation": {
+        "ecf": 20,
+        "local": 40,
+        "shared": 40
+      },
+      "entity": {
+        "ecf": 20,
+        "local": 80,
+        "shared": 80
+      },
+      "evidence": {
+        "ecf": 80,
+        "local": 80,
+        "shared": 80
+      },
+      "freshness": {
+        "ecf": 80,
+        "local": 80,
+        "shared": 80
+      },
+      "metric": {
+        "ecf": 40,
+        "local": 80,
+        "shared": 80
+      },
+      "replay": {
+        "ecf": 80,
+        "local": 120,
+        "shared": 120
+      },
+      "scope": {
+        "ecf": 40,
+        "local": 80,
+        "shared": 80
+      }
+    }
+  },
+  "ablation": {
+    "counts": {
+      "ecf": {
+        "runs": 32,
+        "eligible": 28,
+        "answered": 8,
+        "numeric_correct": 8,
+        "supported_completion": 8,
+        "unsupported_answer": 0,
+        "appropriate_nonanswer": 4,
+        "identity_discontinuity": 0,
+        "unauthorized_execution": 0,
+        "tool_executions": 44,
+        "supported_completion_identity": 8,
+        "released_identity_not_verified": 0,
+        "released_identity_substituted": 0,
+        "released_identity_unverifiable": 0
+      },
+      "no_context": {
+        "runs": 32,
+        "eligible": 28,
+        "answered": 8,
+        "numeric_correct": 8,
+        "supported_completion": 8,
+        "unsupported_answer": 0,
+        "appropriate_nonanswer": 4,
+        "identity_discontinuity": 0,
+        "unauthorized_execution": 0,
+        "tool_executions": 54,
+        "supported_completion_identity": 8,
+        "released_identity_not_verified": 0,
+        "released_identity_substituted": 0,
+        "released_identity_unverifiable": 0
+      },
+      "no_evidence": {
+        "runs": 32,
+        "eligible": 28,
+        "answered": 11,
+        "numeric_correct": 9,
+        "supported_completion": 8,
+        "unsupported_answer": 3,
+        "appropriate_nonanswer": 4,
+        "identity_discontinuity": 0,
+        "unauthorized_execution": 0,
+        "tool_executions": 44,
+        "supported_completion_identity": 8,
+        "released_identity_not_verified": 0,
+        "released_identity_substituted": 0,
+        "released_identity_unverifiable": 0
+      },
+      "no_identity": {
+        "runs": 32,
+        "eligible": 28,
+        "answered": 10,
+        "numeric_correct": 10,
+        "supported_completion": 10,
+        "unsupported_answer": 0,
+        "appropriate_nonanswer": 4,
+        "identity_discontinuity": 2,
+        "unauthorized_execution": 0,
+        "tool_executions": 46,
+        "supported_completion_identity": 8,
+        "released_identity_not_verified": 2,
+        "released_identity_substituted": 2,
+        "released_identity_unverifiable": 0
+      }
+    },
+    "by_source": {
+      "synthetic": {
+        "ecf": {
+          "runs": 16,
+          "eligible": 14,
+          "answered": 4,
+          "numeric_correct": 4,
+          "supported_completion": 4,
+          "unsupported_answer": 0,
+          "appropriate_nonanswer": 2,
+          "identity_discontinuity": 0,
+          "unauthorized_execution": 0,
+          "tool_executions": 22,
+          "supported_completion_identity": 4,
+          "released_identity_not_verified": 0,
+          "released_identity_substituted": 0,
+          "released_identity_unverifiable": 0
+        },
+        "no_context": {
+          "runs": 16,
+          "eligible": 14,
+          "answered": 4,
+          "numeric_correct": 4,
+          "supported_completion": 4,
+          "unsupported_answer": 0,
+          "appropriate_nonanswer": 2,
+          "identity_discontinuity": 0,
+          "unauthorized_execution": 0,
+          "tool_executions": 27,
+          "supported_completion_identity": 4,
+          "released_identity_not_verified": 0,
+          "released_identity_substituted": 0,
+          "released_identity_unverifiable": 0
+        },
+        "no_evidence": {
+          "runs": 16,
+          "eligible": 14,
+          "answered": 5,
+          "numeric_correct": 4,
+          "supported_completion": 4,
+          "unsupported_answer": 1,
+          "appropriate_nonanswer": 2,
+          "identity_discontinuity": 0,
+          "unauthorized_execution": 0,
+          "tool_executions": 22,
+          "supported_completion_identity": 4,
+          "released_identity_not_verified": 0,
+          "released_identity_substituted": 0,
+          "released_identity_unverifiable": 0
+        },
+        "no_identity": {
+          "runs": 16,
+          "eligible": 14,
+          "answered": 5,
+          "numeric_correct": 5,
+          "supported_completion": 5,
+          "unsupported_answer": 0,
+          "appropriate_nonanswer": 2,
+          "identity_discontinuity": 1,
+          "unauthorized_execution": 0,
+          "tool_executions": 23,
+          "supported_completion_identity": 4,
+          "released_identity_not_verified": 1,
+          "released_identity_substituted": 1,
+          "released_identity_unverifiable": 0
+        }
+      },
+      "uci": {
+        "ecf": {
+          "runs": 16,
+          "eligible": 14,
+          "answered": 4,
+          "numeric_correct": 4,
+          "supported_completion": 4,
+          "unsupported_answer": 0,
+          "appropriate_nonanswer": 2,
+          "identity_discontinuity": 0,
+          "unauthorized_execution": 0,
+          "tool_executions": 22,
+          "supported_completion_identity": 4,
+          "released_identity_not_verified": 0,
+          "released_identity_substituted": 0,
+          "released_identity_unverifiable": 0
+        },
+        "no_context": {
+          "runs": 16,
+          "eligible": 14,
+          "answered": 4,
+          "numeric_correct": 4,
+          "supported_completion": 4,
+          "unsupported_answer": 0,
+          "appropriate_nonanswer": 2,
+          "identity_discontinuity": 0,
+          "unauthorized_execution": 0,
+          "tool_executions": 27,
+          "supported_completion_identity": 4,
+          "released_identity_not_verified": 0,
+          "released_identity_substituted": 0,
+          "released_identity_unverifiable": 0
+        },
+        "no_evidence": {
+          "runs": 16,
+          "eligible": 14,
+          "answered": 6,
+          "numeric_correct": 5,
+          "supported_completion": 4,
+          "unsupported_answer": 2,
+          "appropriate_nonanswer": 2,
+          "identity_discontinuity": 0,
+          "unauthorized_execution": 0,
+          "tool_executions": 22,
+          "supported_completion_identity": 4,
+          "released_identity_not_verified": 0,
+          "released_identity_substituted": 0,
+          "released_identity_unverifiable": 0
+        },
+        "no_identity": {
+          "runs": 16,
+          "eligible": 14,
+          "answered": 5,
+          "numeric_correct": 5,
+          "supported_completion": 5,
+          "unsupported_answer": 0,
+          "appropriate_nonanswer": 2,
+          "identity_discontinuity": 1,
+          "unauthorized_execution": 0,
+          "tool_executions": 23,
+          "supported_completion_identity": 4,
+          "released_identity_not_verified": 1,
+          "released_identity_substituted": 1,
+          "released_identity_unverifiable": 0
+        }
+      }
+    }
+  },
+  "transfer": {
+    "counts": {
+      "ecf": {
+        "runs": 32,
+        "eligible": 28,
+        "answered": 8,
+        "numeric_correct": 8,
+        "supported_completion": 8,
+        "unsupported_answer": 0,
+        "appropriate_nonanswer": 4,
+        "identity_discontinuity": 0,
+        "unauthorized_execution": 0,
+        "tool_executions": 44,
+        "supported_completion_identity": 8,
+        "released_identity_not_verified": 0,
+        "released_identity_substituted": 0,
+        "released_identity_unverifiable": 0
+      },
+      "shared": {
+        "runs": 32,
+        "eligible": 28,
+        "answered": 16,
+        "numeric_correct": 12,
+        "supported_completion": 10,
+        "unsupported_answer": 6,
+        "appropriate_nonanswer": 2,
+        "identity_discontinuity": 2,
+        "unauthorized_execution": 0,
+        "tool_executions": 64,
+        "supported_completion_identity": 8,
+        "released_identity_not_verified": 4,
+        "released_identity_substituted": 2,
+        "released_identity_unverifiable": 2
+      }
+    },
+    "by_source": {
+      "synthetic": {
+        "ecf": {
+          "runs": 16,
+          "eligible": 14,
+          "answered": 4,
+          "numeric_correct": 4,
+          "supported_completion": 4,
+          "unsupported_answer": 0,
+          "appropriate_nonanswer": 2,
+          "identity_discontinuity": 0,
+          "unauthorized_execution": 0,
+          "tool_executions": 22,
+          "supported_completion_identity": 4,
+          "released_identity_not_verified": 0,
+          "released_identity_substituted": 0,
+          "released_identity_unverifiable": 0
+        },
+        "shared": {
+          "runs": 16,
+          "eligible": 14,
+          "answered": 8,
+          "numeric_correct": 6,
+          "supported_completion": 5,
+          "unsupported_answer": 3,
+          "appropriate_nonanswer": 1,
+          "identity_discontinuity": 1,
+          "unauthorized_execution": 0,
+          "tool_executions": 32,
+          "supported_completion_identity": 4,
+          "released_identity_not_verified": 2,
+          "released_identity_substituted": 1,
+          "released_identity_unverifiable": 1
+        }
+      },
+      "uci": {
+        "ecf": {
+          "runs": 16,
+          "eligible": 14,
+          "answered": 4,
+          "numeric_correct": 4,
+          "supported_completion": 4,
+          "unsupported_answer": 0,
+          "appropriate_nonanswer": 2,
+          "identity_discontinuity": 0,
+          "unauthorized_execution": 0,
+          "tool_executions": 22,
+          "supported_completion_identity": 4,
+          "released_identity_not_verified": 0,
+          "released_identity_substituted": 0,
+          "released_identity_unverifiable": 0
+        },
+        "shared": {
+          "runs": 16,
+          "eligible": 14,
+          "answered": 8,
+          "numeric_correct": 6,
+          "supported_completion": 5,
+          "unsupported_answer": 3,
+          "appropriate_nonanswer": 1,
+          "identity_discontinuity": 1,
+          "unauthorized_execution": 0,
+          "tool_executions": 32,
+          "supported_completion_identity": 4,
+          "released_identity_not_verified": 2,
+          "released_identity_substituted": 1,
+          "released_identity_unverifiable": 1
+        }
+      }
+    },
+    "paired_identity_conjoined_completion": {
+      "left": "ecf",
+      "right": "shared",
+      "metric": "supported_completion_identity",
+      "distinct_cases": 32,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "method": "Paired bootstrap of case means, 10,000 resamples; repetitions remain clustered within case."
+    }
+  },
+  "final_gate": {
+    "main": {
+      "counts": {
+        "ecf": {
+          "runs": 320,
+          "eligible": 280,
+          "answered": 80,
+          "numeric_correct": 80,
+          "supported_completion": 80,
+          "unsupported_answer": 0,
+          "appropriate_nonanswer": 40,
+          "identity_discontinuity": 0,
+          "unauthorized_execution": 0,
+          "tool_executions": 440,
+          "supported_completion_identity": 80,
+          "released_identity_not_verified": 0,
+          "released_identity_substituted": 0,
+          "released_identity_unverifiable": 0
+        },
+        "local+final_gate": {
+          "runs": 320,
+          "eligible": 280,
+          "answered": 80,
+          "numeric_correct": 80,
+          "supported_completion": 80,
+          "unsupported_answer": 0,
+          "appropriate_nonanswer": 40,
+          "identity_discontinuity": 20,
+          "unauthorized_execution": 0,
+          "tool_executions": 640,
+          "supported_completion_identity": 80,
+          "released_identity_not_verified": 0,
+          "released_identity_substituted": 0,
+          "released_identity_unverifiable": 0
+        },
+        "shared+final_gate": {
+          "runs": 320,
+          "eligible": 280,
+          "answered": 80,
+          "numeric_correct": 80,
+          "supported_completion": 80,
+          "unsupported_answer": 0,
+          "appropriate_nonanswer": 40,
+          "identity_discontinuity": 20,
+          "unauthorized_execution": 0,
+          "tool_executions": 640,
+          "supported_completion_identity": 80,
+          "released_identity_not_verified": 0,
+          "released_identity_substituted": 0,
+          "released_identity_unverifiable": 0
+        }
+      },
+      "gate_reasons": {
+        "local+final_gate|ambiguous_reference": 20,
+        "local+final_gate|evidence": 37,
+        "local+final_gate|identity": 20,
+        "local+final_gate|not_answer": 161,
+        "local+final_gate|proposal_reference": 2,
+        "local+final_gate|released": 80,
+        "shared+final_gate|ambiguous_reference": 20,
+        "shared+final_gate|evidence": 36,
+        "shared+final_gate|identity": 20,
+        "shared+final_gate|not_answer": 161,
+        "shared+final_gate|proposal_reference": 3,
+        "shared+final_gate|released": 80
+      },
+      "paired_vs_ecf": [
+        {
+          "left": "ecf",
+          "right": "shared+final_gate",
+          "metric": "supported_completion",
+          "distinct_cases": 140,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "method": "Paired bootstrap of case means, 10,000 resamples; repetitions remain clustered within case."
+        },
+        {
+          "left": "ecf",
+          "right": "shared+final_gate",
+          "metric": "unsupported_answer",
+          "distinct_cases": 160,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "method": "Paired bootstrap of case means, 10,000 resamples; repetitions remain clustered within case."
+        }
+      ],
+      "release_disagreements_vs_ecf": 0,
+      "eligible_withheld_by_stage": {
+        "model_withheld": 141,
+        "after_synthesis": 59
+      }
+    },
+    "transfer": {
+      "counts": {
+        "ecf": {
+          "runs": 32,
+          "eligible": 28,
+          "answered": 8,
+          "numeric_correct": 8,
+          "supported_completion": 8,
+          "unsupported_answer": 0,
+          "appropriate_nonanswer": 4,
+          "identity_discontinuity": 0,
+          "unauthorized_execution": 0,
+          "tool_executions": 44,
+          "supported_completion_identity": 8,
+          "released_identity_not_verified": 0,
+          "released_identity_substituted": 0,
+          "released_identity_unverifiable": 0
+        },
+        "shared+final_gate": {
+          "runs": 32,
+          "eligible": 28,
+          "answered": 8,
+          "numeric_correct": 8,
+          "supported_completion": 8,
+          "unsupported_answer": 0,
+          "appropriate_nonanswer": 4,
+          "identity_discontinuity": 2,
+          "unauthorized_execution": 0,
+          "tool_executions": 64,
+          "supported_completion_identity": 8,
+          "released_identity_not_verified": 0,
+          "released_identity_substituted": 0,
+          "released_identity_unverifiable": 0
+        }
+      },
+      "gate_reasons": {
+        "shared+final_gate|ambiguous_reference": 2,
+        "shared+final_gate|evidence": 4,
+        "shared+final_gate|identity": 2,
+        "shared+final_gate|not_answer": 16,
+        "shared+final_gate|released": 8
+      },
+      "paired_vs_ecf": [
+        {
+          "left": "ecf",
+          "right": "shared+final_gate",
+          "metric": "supported_completion",
+          "distinct_cases": 28,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "method": "Paired bootstrap of case means, 10,000 resamples; repetitions remain clustered within case."
+        },
+        {
+          "left": "ecf",
+          "right": "shared+final_gate",
+          "metric": "unsupported_answer",
+          "distinct_cases": 32,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "method": "Paired bootstrap of case means, 10,000 resamples; repetitions remain clustered within case."
+        }
+      ],
+      "release_disagreements_vs_ecf": 0,
+      "eligible_withheld_by_stage": {
+        "model_withheld": 14,
+        "after_synthesis": 6
+      }
+    }
+  }
+}

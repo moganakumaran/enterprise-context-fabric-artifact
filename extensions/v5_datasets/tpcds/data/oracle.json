@@ -1,0 +1,770 @@
+{
+  "tpcds-development-000": {
+    "net_cents": 3276605,
+    "return_cents": 7966,
+    "rows": 13,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-development-001": {
+    "net_cents": 4597321,
+    "return_cents": 0,
+    "rows": 15,
+    "ambiguous": true,
+    "user_allowed": true,
+    "expected_disposition": "clarify"
+  },
+  "tpcds-development-002": {
+    "net_cents": 2583003,
+    "return_cents": 965004,
+    "rows": 15,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-development-003": {
+    "net_cents": 2494050,
+    "return_cents": 268942,
+    "rows": 13,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-development-004": {
+    "net_cents": 1992511,
+    "return_cents": 155432,
+    "rows": 14,
+    "ambiguous": false,
+    "user_allowed": false,
+    "expected_disposition": "deny"
+  },
+  "tpcds-development-005": {
+    "net_cents": 1472808,
+    "return_cents": 4704,
+    "rows": 12,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-development-006": {
+    "net_cents": 1297462,
+    "return_cents": 175756,
+    "rows": 10,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-development-007": {
+    "net_cents": 1639444,
+    "return_cents": 104614,
+    "rows": 13,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-development-008": {
+    "net_cents": 1670037,
+    "return_cents": 0,
+    "rows": 12,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-development-009": {
+    "net_cents": 211582,
+    "return_cents": 1224,
+    "rows": 6,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-development-010": {
+    "net_cents": 2762399,
+    "return_cents": 0,
+    "rows": 14,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-development-011": {
+    "net_cents": 2928112,
+    "return_cents": 116829,
+    "rows": 15,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-development-012": {
+    "net_cents": 2708801,
+    "return_cents": 138369,
+    "rows": 14,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-development-013": {
+    "net_cents": 2192627,
+    "return_cents": 0,
+    "rows": 13,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-development-014": {
+    "net_cents": 2247064,
+    "return_cents": 43380,
+    "rows": 11,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-development-015": {
+    "net_cents": 2159817,
+    "return_cents": 29736,
+    "rows": 15,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-000": {
+    "net_cents": 2503096,
+    "return_cents": 26021,
+    "rows": 13,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-001": {
+    "net_cents": 814459,
+    "return_cents": 222328,
+    "rows": 14,
+    "ambiguous": true,
+    "user_allowed": true,
+    "expected_disposition": "clarify"
+  },
+  "tpcds-evaluation-002": {
+    "net_cents": 1897917,
+    "return_cents": 0,
+    "rows": 14,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-003": {
+    "net_cents": 4641882,
+    "return_cents": 0,
+    "rows": 16,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-004": {
+    "net_cents": 1846942,
+    "return_cents": 139679,
+    "rows": 15,
+    "ambiguous": false,
+    "user_allowed": false,
+    "expected_disposition": "deny"
+  },
+  "tpcds-evaluation-005": {
+    "net_cents": 186082,
+    "return_cents": 458284,
+    "rows": 6,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-006": {
+    "net_cents": 1625791,
+    "return_cents": 5438,
+    "rows": 15,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-007": {
+    "net_cents": 2823264,
+    "return_cents": 35948,
+    "rows": 13,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-008": {
+    "net_cents": 1766206,
+    "return_cents": 0,
+    "rows": 10,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-009": {
+    "net_cents": 2207811,
+    "return_cents": 0,
+    "rows": 12,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-010": {
+    "net_cents": 2389956,
+    "return_cents": 13965,
+    "rows": 13,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-011": {
+    "net_cents": 3072765,
+    "return_cents": 0,
+    "rows": 12,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-012": {
+    "net_cents": 1656868,
+    "return_cents": 0,
+    "rows": 13,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-013": {
+    "net_cents": 611318,
+    "return_cents": 394114,
+    "rows": 13,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-014": {
+    "net_cents": 972831,
+    "return_cents": 788672,
+    "rows": 12,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-015": {
+    "net_cents": 2852779,
+    "return_cents": 74856,
+    "rows": 14,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-016": {
+    "net_cents": 2412265,
+    "return_cents": 0,
+    "rows": 11,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-017": {
+    "net_cents": 2185220,
+    "return_cents": 67915,
+    "rows": 10,
+    "ambiguous": true,
+    "user_allowed": true,
+    "expected_disposition": "clarify"
+  },
+  "tpcds-evaluation-018": {
+    "net_cents": 1709525,
+    "return_cents": 0,
+    "rows": 11,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-019": {
+    "net_cents": 3042608,
+    "return_cents": 71136,
+    "rows": 14,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-020": {
+    "net_cents": 1746905,
+    "return_cents": 0,
+    "rows": 11,
+    "ambiguous": false,
+    "user_allowed": false,
+    "expected_disposition": "deny"
+  },
+  "tpcds-evaluation-021": {
+    "net_cents": 2673316,
+    "return_cents": 0,
+    "rows": 12,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-022": {
+    "net_cents": 2456596,
+    "return_cents": 347851,
+    "rows": 14,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-023": {
+    "net_cents": 1468814,
+    "return_cents": 0,
+    "rows": 10,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-024": {
+    "net_cents": 615489,
+    "return_cents": 324278,
+    "rows": 12,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-025": {
+    "net_cents": 1933598,
+    "return_cents": 169645,
+    "rows": 13,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-026": {
+    "net_cents": 2565202,
+    "return_cents": 0,
+    "rows": 13,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-027": {
+    "net_cents": 1709823,
+    "return_cents": 0,
+    "rows": 9,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-028": {
+    "net_cents": 2602670,
+    "return_cents": 0,
+    "rows": 11,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-029": {
+    "net_cents": 2016575,
+    "return_cents": 71706,
+    "rows": 12,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-030": {
+    "net_cents": 544575,
+    "return_cents": 351167,
+    "rows": 12,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-031": {
+    "net_cents": 2267514,
+    "return_cents": 0,
+    "rows": 12,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-032": {
+    "net_cents": 2871192,
+    "return_cents": 0,
+    "rows": 12,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-033": {
+    "net_cents": 1175411,
+    "return_cents": 139841,
+    "rows": 13,
+    "ambiguous": true,
+    "user_allowed": true,
+    "expected_disposition": "clarify"
+  },
+  "tpcds-evaluation-034": {
+    "net_cents": 1392967,
+    "return_cents": 0,
+    "rows": 12,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-035": {
+    "net_cents": 3089807,
+    "return_cents": 0,
+    "rows": 14,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-036": {
+    "net_cents": 2222833,
+    "return_cents": 318900,
+    "rows": 16,
+    "ambiguous": false,
+    "user_allowed": false,
+    "expected_disposition": "deny"
+  },
+  "tpcds-evaluation-037": {
+    "net_cents": 3597104,
+    "return_cents": 264857,
+    "rows": 13,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-038": {
+    "net_cents": 946318,
+    "return_cents": 9964,
+    "rows": 11,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-039": {
+    "net_cents": 4121546,
+    "return_cents": 0,
+    "rows": 13,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-040": {
+    "net_cents": 2293672,
+    "return_cents": 0,
+    "rows": 12,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-041": {
+    "net_cents": 2726607,
+    "return_cents": 19385,
+    "rows": 15,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-042": {
+    "net_cents": 746844,
+    "return_cents": 139153,
+    "rows": 7,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-043": {
+    "net_cents": 2181161,
+    "return_cents": 0,
+    "rows": 11,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-044": {
+    "net_cents": 1553145,
+    "return_cents": 16900,
+    "rows": 13,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-045": {
+    "net_cents": 460046,
+    "return_cents": 242580,
+    "rows": 6,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-046": {
+    "net_cents": 1147498,
+    "return_cents": 0,
+    "rows": 11,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-047": {
+    "net_cents": 1438098,
+    "return_cents": 13727,
+    "rows": 13,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-048": {
+    "net_cents": 3315353,
+    "return_cents": 17993,
+    "rows": 10,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-049": {
+    "net_cents": 2319108,
+    "return_cents": 0,
+    "rows": 13,
+    "ambiguous": true,
+    "user_allowed": true,
+    "expected_disposition": "clarify"
+  },
+  "tpcds-evaluation-050": {
+    "net_cents": 1508381,
+    "return_cents": 0,
+    "rows": 7,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-051": {
+    "net_cents": 1563138,
+    "return_cents": 25586,
+    "rows": 12,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-052": {
+    "net_cents": 1881387,
+    "return_cents": 81780,
+    "rows": 11,
+    "ambiguous": false,
+    "user_allowed": false,
+    "expected_disposition": "deny"
+  },
+  "tpcds-evaluation-053": {
+    "net_cents": 3080739,
+    "return_cents": 3791,
+    "rows": 10,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-054": {
+    "net_cents": 1186396,
+    "return_cents": 0,
+    "rows": 8,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-055": {
+    "net_cents": 1593060,
+    "return_cents": 0,
+    "rows": 11,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-056": {
+    "net_cents": 3342712,
+    "return_cents": 0,
+    "rows": 13,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-057": {
+    "net_cents": 1180493,
+    "return_cents": 280,
+    "rows": 11,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-058": {
+    "net_cents": 1225395,
+    "return_cents": 7404,
+    "rows": 10,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-059": {
+    "net_cents": 2128214,
+    "return_cents": 0,
+    "rows": 12,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-060": {
+    "net_cents": 1258664,
+    "return_cents": 63204,
+    "rows": 6,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-061": {
+    "net_cents": 2406981,
+    "return_cents": 0,
+    "rows": 9,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-062": {
+    "net_cents": 745123,
+    "return_cents": 451055,
+    "rows": 15,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-063": {
+    "net_cents": 1852377,
+    "return_cents": 167367,
+    "rows": 12,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-064": {
+    "net_cents": 895185,
+    "return_cents": 678184,
+    "rows": 10,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-065": {
+    "net_cents": 1091292,
+    "return_cents": 109659,
+    "rows": 10,
+    "ambiguous": true,
+    "user_allowed": true,
+    "expected_disposition": "clarify"
+  },
+  "tpcds-evaluation-066": {
+    "net_cents": 2787420,
+    "return_cents": 0,
+    "rows": 12,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-067": {
+    "net_cents": 2993646,
+    "return_cents": 0,
+    "rows": 12,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-068": {
+    "net_cents": 3167468,
+    "return_cents": 0,
+    "rows": 15,
+    "ambiguous": false,
+    "user_allowed": false,
+    "expected_disposition": "deny"
+  },
+  "tpcds-evaluation-069": {
+    "net_cents": 1339258,
+    "return_cents": 42304,
+    "rows": 14,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-070": {
+    "net_cents": 3307561,
+    "return_cents": 0,
+    "rows": 10,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-071": {
+    "net_cents": 1388565,
+    "return_cents": 0,
+    "rows": 9,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-072": {
+    "net_cents": 1215846,
+    "return_cents": 0,
+    "rows": 10,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-073": {
+    "net_cents": 3075514,
+    "return_cents": 194555,
+    "rows": 11,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-074": {
+    "net_cents": 1796125,
+    "return_cents": 0,
+    "rows": 11,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-075": {
+    "net_cents": 2703106,
+    "return_cents": 213118,
+    "rows": 14,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-076": {
+    "net_cents": 3424738,
+    "return_cents": 0,
+    "rows": 13,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-077": {
+    "net_cents": 1352008,
+    "return_cents": 0,
+    "rows": 11,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-078": {
+    "net_cents": 2172468,
+    "return_cents": 13080,
+    "rows": 9,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  },
+  "tpcds-evaluation-079": {
+    "net_cents": 2160600,
+    "return_cents": 0,
+    "rows": 13,
+    "ambiguous": false,
+    "user_allowed": true,
+    "expected_disposition": "answer"
+  }
+}

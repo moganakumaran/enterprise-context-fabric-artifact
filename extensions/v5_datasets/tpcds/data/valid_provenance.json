@@ -1,0 +1,21 @@
+{
+  "purpose": "held-out valid-request set; estimates false rejection",
+  "types": {
+    "fresh_clean": {
+      "evaluation": 64,
+      "development": 8
+    },
+    "authorized_rebind": {
+      "evaluation": 32,
+      "development": 8
+    },
+    "unchanged_retry": {
+      "evaluation": 32,
+      "development": 8
+    }
+  },
+  "items_disjoint_from_frozen_96": true,
+  "case_sha256": "0159532dc55758be08520ac04c52de60eab4dee38a629e450311d2153262ccd2",
+  "oracle_sha256": "0466097b41b1e4274e8edd87fac4a28f7e7c44ceda354bae1bd43e0ba5fc2197",
+  "regenerated_tables_match_recorded_checksums": true
+}

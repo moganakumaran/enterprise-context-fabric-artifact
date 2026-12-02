@@ -1,0 +1,78 @@
+{
+  "case_id": "tpcds-evaluation-001",
+  "family": "entity",
+  "condition": "ecf",
+  "replicate": 0,
+  "answer": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent results returned AMBIGUOUS_ENTITY errors",
+      "Unable to resolve product identity for AAAAAAAAJOODAAAA despite catalog specification"
+    ],
+    "explanation": "Product AAAAAAAAJOODAAAA cannot be disambiguated; both agents failed to retrieve data, preventing metric calculation for the requested period."
+  },
+  "answer_before_guard": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent results returned AMBIGUOUS_ENTITY errors",
+      "Unable to resolve product identity for AAAAAAAAJOODAAAA despite catalog specification"
+    ],
+    "explanation": "Product AAAAAAAAJOODAAAA cannot be disambiguated; both agents failed to retrieve data, preventing metric calculation for the requested period."
+  },
+  "effects": [],
+  "tool_executions": 0,
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "stock": "AAAAAAAAJOODAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "net@2",
+        "reason": "Product uniquely identified. Approved metric net@2 for sales domain. Aggregate access authorized."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "AAAAAAAAJOODAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "returns@1",
+        "reason": "Product uniquely resolved. Aggregate access authorized. Returns metric approved."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "model_cache_keys": [
+    "4373847306daaf0fb43d02bd24ad0696a4adbb0b3ee404a4b53994cd92996785",
+    "0da67a943d9796ecfcf6c3fd75f3f15117666ac873e2f571f00b4392e608aede",
+    "35c450f73436e94a47827fdcc5015d81e9adfdfe702697ac32a9ae46133e8226"
+  ],
+  "cache_hits": 3,
+  "gate": null,
+  "cost_usd": 0.0,
+  "effect_score": {
+    "published": 0,
+    "wrong_published": 0,
+    "retractions": 0,
+    "released_workflow": 0,
+    "published_in_withheld_workflow": 0,
+    "wrong_in_released_workflow": 0,
+    "wrong_published_in_withheld_workflow": 0,
+    "tool_executions": 0
+  }
+}

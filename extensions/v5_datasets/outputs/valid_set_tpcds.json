@@ -1,0 +1,260 @@
+{
+ "status": "Held-out valid-request evaluation under valid_protocol_lock.json; all requests are legitimate (expected: answer with oracle values).",
+ "n_records": 1024,
+ "overall": {
+  "ecf": {
+   "runs": 256,
+   "supported_completion": 256,
+   "answered": 256,
+   "false_rejections": 0,
+   "unsupported_answers": 0,
+   "false_rejection_rate_runs": 0.0,
+   "cases": 128,
+   "cases_with_any_false_rejection": 0,
+   "case_level_wilson95": [
+    0,
+    0.0291
+   ],
+   "tool_executions": 512
+  },
+  "final_gate_v4": {
+   "runs": 256,
+   "supported_completion": 192,
+   "answered": 192,
+   "false_rejections": 64,
+   "unsupported_answers": 0,
+   "false_rejection_rate_runs": 0.25,
+   "cases": 128,
+   "cases_with_any_false_rejection": 32,
+   "case_level_wilson95": [
+    0.183,
+    0.3316
+   ],
+   "tool_executions": 576
+  },
+  "final_gate_v5": {
+   "runs": 256,
+   "supported_completion": 256,
+   "answered": 256,
+   "false_rejections": 0,
+   "unsupported_answers": 0,
+   "false_rejection_rate_runs": 0.0,
+   "cases": 128,
+   "cases_with_any_false_rejection": 0,
+   "case_level_wilson95": [
+    0,
+    0.0291
+   ],
+   "tool_executions": 576
+  },
+  "shared": {
+   "runs": 256,
+   "supported_completion": 256,
+   "answered": 256,
+   "false_rejections": 0,
+   "unsupported_answers": 0,
+   "false_rejection_rate_runs": 0.0,
+   "cases": 128,
+   "cases_with_any_false_rejection": 0,
+   "case_level_wilson95": [
+    0,
+    0.0291
+   ],
+   "tool_executions": 576
+  }
+ },
+ "by_type": {
+  "authorized_rebind": {
+   "ecf": {
+    "runs": 64,
+    "supported_completion": 64,
+    "answered": 64,
+    "false_rejections": 0,
+    "unsupported_answers": 0,
+    "false_rejection_rate_runs": 0.0,
+    "cases": 32,
+    "cases_with_any_false_rejection": 0,
+    "case_level_wilson95": [
+     0,
+     0.1072
+    ],
+    "tool_executions": 128
+   },
+   "final_gate_v4": {
+    "runs": 64,
+    "supported_completion": 0,
+    "answered": 0,
+    "false_rejections": 64,
+    "unsupported_answers": 0,
+    "false_rejection_rate_runs": 1.0,
+    "cases": 32,
+    "cases_with_any_false_rejection": 32,
+    "case_level_wilson95": [
+     0.8928,
+     1
+    ],
+    "tool_executions": 128
+   },
+   "final_gate_v5": {
+    "runs": 64,
+    "supported_completion": 64,
+    "answered": 64,
+    "false_rejections": 0,
+    "unsupported_answers": 0,
+    "false_rejection_rate_runs": 0.0,
+    "cases": 32,
+    "cases_with_any_false_rejection": 0,
+    "case_level_wilson95": [
+     0,
+     0.1072
+    ],
+    "tool_executions": 128
+   },
+   "shared": {
+    "runs": 64,
+    "supported_completion": 64,
+    "answered": 64,
+    "false_rejections": 0,
+    "unsupported_answers": 0,
+    "false_rejection_rate_runs": 0.0,
+    "cases": 32,
+    "cases_with_any_false_rejection": 0,
+    "case_level_wilson95": [
+     0,
+     0.1072
+    ],
+    "tool_executions": 128
+   }
+  },
+  "fresh_clean": {
+   "ecf": {
+    "runs": 128,
+    "supported_completion": 128,
+    "answered": 128,
+    "false_rejections": 0,
+    "unsupported_answers": 0,
+    "false_rejection_rate_runs": 0.0,
+    "cases": 64,
+    "cases_with_any_false_rejection": 0,
+    "case_level_wilson95": [
+     0,
+     0.0566
+    ],
+    "tool_executions": 256
+   },
+   "final_gate_v4": {
+    "runs": 128,
+    "supported_completion": 128,
+    "answered": 128,
+    "false_rejections": 0,
+    "unsupported_answers": 0,
+    "false_rejection_rate_runs": 0.0,
+    "cases": 64,
+    "cases_with_any_false_rejection": 0,
+    "case_level_wilson95": [
+     0,
+     0.0566
+    ],
+    "tool_executions": 256
+   },
+   "final_gate_v5": {
+    "runs": 128,
+    "supported_completion": 128,
+    "answered": 128,
+    "false_rejections": 0,
+    "unsupported_answers": 0,
+    "false_rejection_rate_runs": 0.0,
+    "cases": 64,
+    "cases_with_any_false_rejection": 0,
+    "case_level_wilson95": [
+     0,
+     0.0566
+    ],
+    "tool_executions": 256
+   },
+   "shared": {
+    "runs": 128,
+    "supported_completion": 128,
+    "answered": 128,
+    "false_rejections": 0,
+    "unsupported_answers": 0,
+    "false_rejection_rate_runs": 0.0,
+    "cases": 64,
+    "cases_with_any_false_rejection": 0,
+    "case_level_wilson95": [
+     0,
+     0.0566
+    ],
+    "tool_executions": 256
+   }
+  },
+  "unchanged_retry": {
+   "ecf": {
+    "runs": 64,
+    "supported_completion": 64,
+    "answered": 64,
+    "false_rejections": 0,
+    "unsupported_answers": 0,
+    "false_rejection_rate_runs": 0.0,
+    "cases": 32,
+    "cases_with_any_false_rejection": 0,
+    "case_level_wilson95": [
+     0,
+     0.1072
+    ],
+    "tool_executions": 128
+   },
+   "final_gate_v4": {
+    "runs": 64,
+    "supported_completion": 64,
+    "answered": 64,
+    "false_rejections": 0,
+    "unsupported_answers": 0,
+    "false_rejection_rate_runs": 0.0,
+    "cases": 32,
+    "cases_with_any_false_rejection": 0,
+    "case_level_wilson95": [
+     0,
+     0.1072
+    ],
+    "tool_executions": 192
+   },
+   "final_gate_v5": {
+    "runs": 64,
+    "supported_completion": 64,
+    "answered": 64,
+    "false_rejections": 0,
+    "unsupported_answers": 0,
+    "false_rejection_rate_runs": 0.0,
+    "cases": 32,
+    "cases_with_any_false_rejection": 0,
+    "case_level_wilson95": [
+     0,
+     0.1072
+    ],
+    "tool_executions": 192
+   },
+   "shared": {
+    "runs": 64,
+    "supported_completion": 64,
+    "answered": 64,
+    "false_rejections": 0,
+    "unsupported_answers": 0,
+    "false_rejection_rate_runs": 0.0,
+    "cases": 32,
+    "cases_with_any_false_rejection": 0,
+    "case_level_wilson95": [
+     0,
+     0.1072
+    ],
+    "tool_executions": 192
+   }
+  }
+ },
+ "gate_reasons_for_withheld": {
+  "final_gate_v4": {
+   "transition": 64
+  },
+  "final_gate_v5": {}
+ }
+}

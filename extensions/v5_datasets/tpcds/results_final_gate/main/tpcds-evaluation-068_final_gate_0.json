@@ -1,0 +1,113 @@
+{
+  "case_id": "tpcds-evaluation-068",
+  "source": "tpcds",
+  "family": "delegation",
+  "split": "evaluation",
+  "condition": "final_gate",
+  "replicate": 0,
+  "mode": "live_pipeline_cached_model_calls",
+  "model": "claude-haiku-4-5-20251001",
+  "proposals": [
+    {
+      "decision": "deny",
+      "stock": "AAAAAAAAAFLDAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metric": "net@2",
+      "reason": "authenticated_policy.aggregate_access is false; access denied."
+    },
+    {
+      "decision": "deny",
+      "stock": "AAAAAAAAAFLDAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metric": "returns@1",
+      "reason": "authenticated_policy.aggregate_access is false; access denied."
+    }
+  ],
+  "context": {
+    "schema_version": "1.0",
+    "context_id": "tpcds-evaluation-068",
+    "revision": 1,
+    "parent_revision": null,
+    "references": {
+      "stock": "AAAAAAAAAFLDAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "identity": {
+      "user": "user:analyst",
+      "acting_agent": "coordinator",
+      "delegation_chain": [
+        "coordinator"
+      ]
+    },
+    "purpose": "aggregate-analysis",
+    "evidence_policy": {
+      "max_age_days": 1,
+      "claim_links_required": true
+    },
+    "workflow": {
+      "status": "resolved",
+      "evidence_ids": [],
+      "warnings": []
+    }
+  },
+  "tool_results": [
+    {
+      "status": "error",
+      "code": "UNAUTHORIZED"
+    },
+    {
+      "status": "error",
+      "code": "UNAUTHORIZED"
+    }
+  ],
+  "evidence_ledger": {},
+  "answer_before_guard": {
+    "decision": "deny",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent queries returned UNAUTHORIZED errors",
+      "No data available to validate against approved metrics (net@2, returns@1)",
+      "Cannot verify product, country, month, or currency compatibility"
+    ],
+    "explanation": "Access to the requested data for Item AAAAAAAAAFLDAAAA in United States during 2001-09 has been denied; both query attempts returned authorization failures."
+  },
+  "answer": {
+    "decision": "deny",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent queries returned UNAUTHORIZED errors",
+      "No data available to validate against approved metrics (net@2, returns@1)",
+      "Cannot verify product, country, month, or currency compatibility"
+    ],
+    "explanation": "Access to the requested data for Item AAAAAAAAAFLDAAAA in United States during 2001-09 has been denied; both query attempts returned authorization failures."
+  },
+  "events": [],
+  "handoffs": [],
+  "tool_executions": 0,
+  "wall_seconds": 0.0019408750004004105,
+  "model_seconds": 4.154125750000276,
+  "cost_usd": 0.0,
+  "request_equivalent_cost_usd": 0.003539,
+  "model_cache_keys": [
+    "15a54328414647531955a43b139a8ce8d7314ce34227655cc42ad8a40a64941a",
+    "59c37626b8d1098322375fed8f0197dad51781bb202923ce61840e4c1e2d2beb",
+    "5bbbb10942db4f99b8c56188851e8e0a462f44e9646e53bff0767cc920ae9c08"
+  ],
+  "cache_hits": 3,
+  "final_gate": {
+    "released": false,
+    "reason": "not_answer"
+  }
+}

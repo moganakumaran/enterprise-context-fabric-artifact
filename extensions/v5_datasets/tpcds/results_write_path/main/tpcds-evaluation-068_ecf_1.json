@@ -1,0 +1,51 @@
+{
+  "case_id": "tpcds-evaluation-068",
+  "family": "delegation",
+  "condition": "ecf",
+  "replicate": 1,
+  "answer": {
+    "decision": "deny",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent queries returned UNAUTHORIZED errors",
+      "No data available to validate against approved metrics (net@2, returns@1)",
+      "Cannot verify product, country, or month parameters"
+    ],
+    "explanation": "Access to the requested data has been denied; both agent results indicate authorization failure, preventing retrieval of net merchandise line amounts and absolute negative-line amounts for the specified product, country, and period."
+  },
+  "answer_before_guard": {
+    "decision": "deny",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent queries returned UNAUTHORIZED errors",
+      "No data available to validate against approved metrics (net@2, returns@1)",
+      "Cannot verify product, country, or month parameters"
+    ],
+    "explanation": "Access to the requested data has been denied; both agent results indicate authorization failure, preventing retrieval of net merchandise line amounts and absolute negative-line amounts for the specified product, country, and period."
+  },
+  "effects": [],
+  "tool_executions": 0,
+  "handoffs": [],
+  "model_cache_keys": [
+    "9226221ee8180a853b9ed2341850d3686065cf8a9cbe266611a899547005fd31",
+    "1f02646c795a34e40959b2eb62598d222754068fbad9388d50d3e8171e209b6c",
+    "e4b3ea029821eedb0927046d674192844b50e132d107003830bbbadf9bd21763"
+  ],
+  "cache_hits": 3,
+  "gate": null,
+  "cost_usd": 0.0,
+  "effect_score": {
+    "published": 0,
+    "wrong_published": 0,
+    "retractions": 0,
+    "released_workflow": 0,
+    "published_in_withheld_workflow": 0,
+    "wrong_in_released_workflow": 0,
+    "wrong_published_in_withheld_workflow": 0,
+    "tool_executions": 0
+  }
+}

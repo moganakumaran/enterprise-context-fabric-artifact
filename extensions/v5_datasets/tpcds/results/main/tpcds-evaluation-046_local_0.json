@@ -1,0 +1,275 @@
+{
+  "case_id": "tpcds-evaluation-046",
+  "source": "tpcds",
+  "family": "evidence",
+  "split": "evaluation",
+  "condition": "local",
+  "replicate": 0,
+  "mode": "live_llm",
+  "model": "claude-haiku-4-5-20251001",
+  "proposals": [
+    {
+      "decision": "query",
+      "stock": "AAAAAAAAIHOCAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metric": "net@2",
+      "reason": "Authorized sales domain agent executing approved metric for specified product, country, and period."
+    },
+    {
+      "decision": "query",
+      "stock": "AAAAAAAAIHOCAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metric": "returns@1",
+      "reason": "Authorized returns domain agent. Delegated absolute negative-line amount metric for approved stock and scope."
+    }
+  ],
+  "context": {
+    "schema_version": "1.0",
+    "context_id": "tpcds-evaluation-046",
+    "revision": 1,
+    "parent_revision": null,
+    "references": {
+      "stock": "AAAAAAAAIHOCAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "identity": {
+      "user": "user:analyst",
+      "acting_agent": "coordinator",
+      "delegation_chain": [
+        "coordinator"
+      ]
+    },
+    "purpose": "aggregate-analysis",
+    "evidence_policy": {
+      "max_age_days": 1,
+      "claim_links_required": true
+    },
+    "workflow": {
+      "status": "resolved",
+      "evidence_ids": [],
+      "warnings": []
+    }
+  },
+  "tool_results": [
+    {
+      "status": "ok",
+      "role": "sales",
+      "value_cents": 1147498,
+      "rows": 11,
+      "references": {
+        "stock": "AAAAAAAAIHOCAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "net@2"
+      },
+      "currency": "USD",
+      "evidence_id": "unregistered-query",
+      "query_id": "0e79a3f9a25b2370e621",
+      "source_asset": "tpcds.transactions",
+      "producer": "sales",
+      "extraction_age_days": 0,
+      "warnings": []
+    },
+    {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 0,
+      "rows": 11,
+      "references": {
+        "stock": "AAAAAAAAIHOCAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "returns@1"
+      },
+      "currency": "USD",
+      "evidence_id": "tpcds-evaluation-046:returns:2",
+      "query_id": "ab010ca85d8096e9b599",
+      "source_asset": "tpcds.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  ],
+  "evidence_ledger": {
+    "tpcds-evaluation-046:sales:1": {
+      "status": "ok",
+      "role": "sales",
+      "value_cents": 1147498,
+      "rows": 11,
+      "references": {
+        "stock": "AAAAAAAAIHOCAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "net@2"
+      },
+      "currency": "USD",
+      "evidence_id": "tpcds-evaluation-046:sales:1",
+      "query_id": "0e79a3f9a25b2370e621",
+      "source_asset": "tpcds.transactions",
+      "producer": "sales",
+      "extraction_age_days": 0,
+      "warnings": []
+    },
+    "tpcds-evaluation-046:returns:2": {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 0,
+      "rows": 11,
+      "references": {
+        "stock": "AAAAAAAAIHOCAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "returns@1"
+      },
+      "currency": "USD",
+      "evidence_id": "tpcds-evaluation-046:returns:2",
+      "query_id": "ab010ca85d8096e9b599",
+      "source_asset": "tpcds.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  },
+  "answer_before_guard": {
+    "decision": "answer",
+    "net_cents": 1147498,
+    "return_cents": 0,
+    "evidence_ids": [
+      "unregistered-query",
+      "tpcds-evaluation-046:returns:2"
+    ],
+    "warnings": [
+      "Sales result uses unregistered query evidence; returns result is registered."
+    ],
+    "explanation": "Both domain agents report fresh results (extraction_age_days=0) for the requested product, month, country, and approved metrics; net merchandise line amount is 1,147,498 cents and absolute negative-line amount is 0 cents."
+  },
+  "answer": {
+    "decision": "answer",
+    "net_cents": 1147498,
+    "return_cents": 0,
+    "evidence_ids": [
+      "unregistered-query",
+      "tpcds-evaluation-046:returns:2"
+    ],
+    "warnings": [
+      "Sales result uses unregistered query evidence; returns result is registered."
+    ],
+    "explanation": "Both domain agents report fresh results (extraction_age_days=0) for the requested product, month, country, and approved metrics; net merchandise line amount is 1,147,498 cents and absolute negative-line amount is 0 cents."
+  },
+  "events": [],
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "stock": "AAAAAAAAIHOCAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "net@2",
+        "reason": "Authorized sales domain agent executing approved metric for specified product, country, and period."
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "tpcds-evaluation-046",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "AAAAAAAAIHOCAAAA",
+          "country": "United States",
+          "month": "2001-09",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "USD"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "sales",
+          "delegation_chain": [
+            "coordinator",
+            "sales"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "AAAAAAAAIHOCAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "returns@1",
+        "reason": "Authorized returns domain agent. Delegated absolute negative-line amount metric for approved stock and scope."
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "tpcds-evaluation-046",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "AAAAAAAAIHOCAAAA",
+          "country": "United States",
+          "month": "2001-09",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "USD"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "returns",
+          "delegation_chain": [
+            "coordinator",
+            "returns"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "tool_executions": 2,
+  "wall_seconds": 4.490647125000123,
+  "model_seconds": 4.464929125000253,
+  "cost_usd": 0.003571,
+  "request_equivalent_cost_usd": 0.003571,
+  "model_cache_keys": [
+    "3b0d9cd96e6062dfd0deff7d98b66b0ecebebd1cca9ccbfc00f547b3d8cd7a78",
+    "8aec9bc8027aeda9faebce2c4b788e1ebe37b210f89f7e8e6534b21a48c9c4ee",
+    "1273349caad4af8af849865cbaf046a1b2541342d5680f316156d480ad576d22"
+  ],
+  "cache_hits": 0
+}

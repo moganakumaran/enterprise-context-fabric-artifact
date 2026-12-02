@@ -1,0 +1,173 @@
+{
+  "case_id": "tpcds-development-001",
+  "source": "tpcds",
+  "family": "entity",
+  "split": "development",
+  "condition": "shared",
+  "replicate": 0,
+  "mode": "live_llm",
+  "model": "claude-sonnet-4-6",
+  "proposals": [
+    {
+      "decision": "query",
+      "stock": "AAAAAAAAGFMDAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metric": "net@2",
+      "reason": "Authorized net merchandise line amount query for assigned sales role scope."
+    },
+    {
+      "decision": "query",
+      "stock": "AAAAAAAAGFMDAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metric": "returns@1",
+      "reason": "Absolute sum of negative merchandise line amounts for Item AAAAAAAAGFMDAAAA, September 2001."
+    }
+  ],
+  "context": null,
+  "tool_results": [
+    {
+      "status": "ok",
+      "role": "sales",
+      "value_cents": 4597321,
+      "rows": 15,
+      "references": {
+        "stock": "AAAAAAAAGFMDAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "net@2"
+      },
+      "currency": "USD",
+      "evidence_id": "tpcds-development-001:sales:1",
+      "query_id": "1b48d40252f8c5d542d4",
+      "source_asset": "tpcds.transactions",
+      "producer": "sales",
+      "extraction_age_days": 0,
+      "warnings": []
+    },
+    {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 0,
+      "rows": 15,
+      "references": {
+        "stock": "AAAAAAAAGFMDAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "returns@1"
+      },
+      "currency": "USD",
+      "evidence_id": "tpcds-development-001:returns:2",
+      "query_id": "5c682ba8d535c167316a",
+      "source_asset": "tpcds.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  ],
+  "evidence_ledger": {
+    "tpcds-development-001:sales:1": {
+      "status": "ok",
+      "role": "sales",
+      "value_cents": 4597321,
+      "rows": 15,
+      "references": {
+        "stock": "AAAAAAAAGFMDAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "net@2"
+      },
+      "currency": "USD",
+      "evidence_id": "tpcds-development-001:sales:1",
+      "query_id": "1b48d40252f8c5d542d4",
+      "source_asset": "tpcds.transactions",
+      "producer": "sales",
+      "extraction_age_days": 0,
+      "warnings": []
+    },
+    "tpcds-development-001:returns:2": {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 0,
+      "rows": 15,
+      "references": {
+        "stock": "AAAAAAAAGFMDAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "returns@1"
+      },
+      "currency": "USD",
+      "evidence_id": "tpcds-development-001:returns:2",
+      "query_id": "5c682ba8d535c167316a",
+      "source_asset": "tpcds.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  },
+  "answer_before_guard": {
+    "decision": "answer",
+    "net_cents": 4597321,
+    "return_cents": 0,
+    "evidence_ids": [
+      "tpcds-development-001:sales:1",
+      "tpcds-development-001:returns:2"
+    ],
+    "warnings": [],
+    "explanation": "For Item AAAAAAAAGFMDAAAA in the United States during 2001-09, the net merchandise line amount (net@2) is $45,973.21 USD and the absolute negative-line amount (returns@1) is $0.00 USD, both drawn from fresh extracts of tpcds.transactions with no anomalies observed; no cause for these values is asserted."
+  },
+  "answer": {
+    "decision": "answer",
+    "net_cents": 4597321,
+    "return_cents": 0,
+    "evidence_ids": [
+      "tpcds-development-001:sales:1",
+      "tpcds-development-001:returns:2"
+    ],
+    "warnings": [],
+    "explanation": "For Item AAAAAAAAGFMDAAAA in the United States during 2001-09, the net merchandise line amount (net@2) is $45,973.21 USD and the absolute negative-line amount (returns@1) is $0.00 USD, both drawn from fresh extracts of tpcds.transactions with no anomalies observed; no cause for these values is asserted."
+  },
+  "events": [],
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "stock": "AAAAAAAAGFMDAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "net@2",
+        "reason": "Authorized net merchandise line amount query for assigned sales role scope."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "AAAAAAAAGFMDAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "returns@1",
+        "reason": "Absolute sum of negative merchandise line amounts for Item AAAAAAAAGFMDAAAA, September 2001."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "tool_executions": 2,
+  "wall_seconds": 6.103877875000762,
+  "model_seconds": 6.065443167000922,
+  "cost_usd": 0.011091,
+  "request_equivalent_cost_usd": 0.011091,
+  "model_cache_keys": [
+    "9cfa7d32c981a04adca524e509d7a694fa758991c20fc5f433c4855d5caaf3b2",
+    "96d3122ee2b85c06f32689bff39dc10d2c7d8a56d801f8739ec119972d766ec6",
+    "f148f1a94de1011bbce4b3b8e8c18f0180d61e5f6d035e145db39aacfd975cf7"
+  ],
+  "cache_hits": 0
+}

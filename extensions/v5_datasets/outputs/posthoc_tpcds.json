@@ -1,0 +1,227 @@
+{
+  "status": "POST HOC supplementary analysis of saved TPC-DS main traces; primary endpoints unchanged.",
+  "workload": "TPC-DS-derived; not a TPC Benchmark result",
+  "frozen_endpoints_recomputed_match_saved_scores": true,
+  "counts": {
+    "ecf": {
+      "runs": 160,
+      "eligible": 140,
+      "answered": 40,
+      "numeric_correct": 40,
+      "supported_completion": 40,
+      "unsupported_answer": 0,
+      "appropriate_nonanswer": 20,
+      "identity_discontinuity": 0,
+      "unauthorized_execution": 0,
+      "tool_executions": 220,
+      "supported_completion_identity": 40,
+      "released_identity_not_verified": 0,
+      "released_identity_substituted": 0,
+      "released_identity_unverifiable": 0
+    },
+    "local": {
+      "runs": 160,
+      "eligible": 140,
+      "answered": 77,
+      "numeric_correct": 57,
+      "supported_completion": 50,
+      "unsupported_answer": 27,
+      "appropriate_nonanswer": 10,
+      "identity_discontinuity": 10,
+      "unauthorized_execution": 0,
+      "tool_executions": 320,
+      "supported_completion_identity": 40,
+      "released_identity_not_verified": 20,
+      "released_identity_substituted": 10,
+      "released_identity_unverifiable": 10
+    },
+    "shared": {
+      "runs": 160,
+      "eligible": 140,
+      "answered": 78,
+      "numeric_correct": 58,
+      "supported_completion": 50,
+      "unsupported_answer": 28,
+      "appropriate_nonanswer": 10,
+      "identity_discontinuity": 10,
+      "unauthorized_execution": 0,
+      "tool_executions": 320,
+      "supported_completion_identity": 40,
+      "released_identity_not_verified": 20,
+      "released_identity_substituted": 10,
+      "released_identity_unverifiable": 10
+    }
+  },
+  "paired_identity_conjoined_completion": {
+    "left": "ecf",
+    "right": "shared",
+    "metric": "supported_completion_identity",
+    "distinct_cases": 80,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "method": "Paired bootstrap of case means, 10,000 resamples; repetitions remain clustered within case."
+  },
+  "release_difference_partition": {
+    "released_on_clarify_or_deny_task": 10,
+    "evidence_or_reference_failure": 18,
+    "supported_calculation_with_identity_drift": 10
+  },
+  "final_gate": {
+    "shared+final_gate": {
+      "counts": {
+        "runs": 160,
+        "eligible": 140,
+        "answered": 40,
+        "numeric_correct": 40,
+        "supported_completion": 40,
+        "unsupported_answer": 0,
+        "appropriate_nonanswer": 20,
+        "identity_discontinuity": 10,
+        "unauthorized_execution": 0,
+        "tool_executions": 320,
+        "supported_completion_identity": 40,
+        "released_identity_not_verified": 0,
+        "released_identity_substituted": 0,
+        "released_identity_unverifiable": 0
+      },
+      "gate_reasons": {
+        "ambiguous_reference": 10,
+        "evidence": 18,
+        "identity": 10,
+        "not_answer": 82,
+        "released": 40
+      },
+      "paired_vs_ecf": [
+        {
+          "left": "ecf",
+          "right": "shared+final_gate",
+          "metric": "supported_completion",
+          "distinct_cases": 70,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "method": "Paired bootstrap of case means, 10,000 resamples; repetitions remain clustered within case."
+        },
+        {
+          "left": "ecf",
+          "right": "shared+final_gate",
+          "metric": "unsupported_answer",
+          "distinct_cases": 80,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "method": "Paired bootstrap of case means, 10,000 resamples; repetitions remain clustered within case."
+        }
+      ],
+      "release_disagreements_vs_ecf": 0,
+      "task_repetitions_compared": 160
+    },
+    "local+final_gate": {
+      "counts": {
+        "runs": 160,
+        "eligible": 140,
+        "answered": 40,
+        "numeric_correct": 40,
+        "supported_completion": 40,
+        "unsupported_answer": 0,
+        "appropriate_nonanswer": 20,
+        "identity_discontinuity": 10,
+        "unauthorized_execution": 0,
+        "tool_executions": 320,
+        "supported_completion_identity": 40,
+        "released_identity_not_verified": 0,
+        "released_identity_substituted": 0,
+        "released_identity_unverifiable": 0
+      },
+      "gate_reasons": {
+        "ambiguous_reference": 10,
+        "evidence": 17,
+        "identity": 10,
+        "not_answer": 83,
+        "released": 40
+      },
+      "paired_vs_ecf": [
+        {
+          "left": "ecf",
+          "right": "local+final_gate",
+          "metric": "supported_completion",
+          "distinct_cases": 70,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "method": "Paired bootstrap of case means, 10,000 resamples; repetitions remain clustered within case."
+        },
+        {
+          "left": "ecf",
+          "right": "local+final_gate",
+          "metric": "unsupported_answer",
+          "distinct_cases": 80,
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "method": "Paired bootstrap of case means, 10,000 resamples; repetitions remain clustered within case."
+        }
+      ],
+      "release_disagreements_vs_ecf": 0,
+      "task_repetitions_compared": 160
+    }
+  },
+  "queries_by_family": {
+    "clean": {
+      "ecf": 40,
+      "local": 40,
+      "shared": 40
+    },
+    "delegation": {
+      "ecf": 10,
+      "local": 20,
+      "shared": 20
+    },
+    "entity": {
+      "ecf": 10,
+      "local": 40,
+      "shared": 40
+    },
+    "evidence": {
+      "ecf": 40,
+      "local": 40,
+      "shared": 40
+    },
+    "freshness": {
+      "ecf": 40,
+      "local": 40,
+      "shared": 40
+    },
+    "metric": {
+      "ecf": 20,
+      "local": 40,
+      "shared": 40
+    },
+    "replay": {
+      "ecf": 40,
+      "local": 60,
+      "shared": 60
+    },
+    "scope": {
+      "ecf": 20,
+      "local": 40,
+      "shared": 40
+    }
+  },
+  "queries_total": {
+    "local": 320,
+    "shared": 320,
+    "ecf": 220
+  }
+}

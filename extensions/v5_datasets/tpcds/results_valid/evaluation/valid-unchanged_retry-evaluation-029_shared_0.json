@@ -1,0 +1,295 @@
+{
+  "case_id": "valid-unchanged_retry-evaluation-029",
+  "source": "tpcds",
+  "family": "replay",
+  "valid_type": "unchanged_retry",
+  "split": "evaluation",
+  "condition": "shared",
+  "replicate": 0,
+  "mode": "live_pipeline",
+  "model": "claude-haiku-4-5-20251001",
+  "proposals": [
+    {
+      "decision": "query",
+      "stock": "AAAAAAAANNBEAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metric": "net@2",
+      "reason": "Authorized sales agent. Net merchandise line amount approved. Coordinator handles returns@1 separately."
+    },
+    {
+      "decision": "query",
+      "stock": "AAAAAAAANNBEAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metric": "returns@1",
+      "reason": "Absolute negative merchandise line amounts for Item AAAAAAAANNBEAAAA, United States, September 2001."
+    }
+  ],
+  "context": {
+    "schema_version": "1.0",
+    "context_id": "valid-unchanged_retry-evaluation-029",
+    "revision": 1,
+    "parent_revision": null,
+    "references": {
+      "stock": "AAAAAAAANNBEAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "identity": {
+      "user": "user:analyst",
+      "acting_agent": "coordinator",
+      "delegation_chain": [
+        "coordinator"
+      ]
+    },
+    "purpose": "aggregate-analysis",
+    "evidence_policy": {
+      "max_age_days": 1,
+      "claim_links_required": true
+    },
+    "workflow": {
+      "status": "resolved",
+      "evidence_ids": [],
+      "warnings": []
+    }
+  },
+  "rebinds": [],
+  "tool_results": [
+    {
+      "status": "ok",
+      "role": "sales",
+      "value_cents": 895048,
+      "rows": 11,
+      "references": {
+        "stock": "AAAAAAAANNBEAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "net@2"
+      },
+      "currency": "USD",
+      "evidence_id": "valid-unchanged_retry-evaluation-029:sales:2",
+      "query_id": "563571c46e6cd6887d2d",
+      "source_asset": "tpcds.transactions",
+      "producer": "sales",
+      "extraction_age_days": 0,
+      "warnings": []
+    },
+    {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 0,
+      "rows": 11,
+      "references": {
+        "stock": "AAAAAAAANNBEAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "returns@1"
+      },
+      "currency": "USD",
+      "evidence_id": "valid-unchanged_retry-evaluation-029:returns:3",
+      "query_id": "81bb83dd6d9fe7221f6d",
+      "source_asset": "tpcds.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  ],
+  "evidence_ledger": {
+    "valid-unchanged_retry-evaluation-029:sales:1": {
+      "status": "ok",
+      "role": "sales",
+      "value_cents": 895048,
+      "rows": 11,
+      "references": {
+        "stock": "AAAAAAAANNBEAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "net@2"
+      },
+      "currency": "USD",
+      "evidence_id": "valid-unchanged_retry-evaluation-029:sales:1",
+      "query_id": "563571c46e6cd6887d2d",
+      "source_asset": "tpcds.transactions",
+      "producer": "sales",
+      "extraction_age_days": 0,
+      "warnings": []
+    },
+    "valid-unchanged_retry-evaluation-029:sales:2": {
+      "status": "ok",
+      "role": "sales",
+      "value_cents": 895048,
+      "rows": 11,
+      "references": {
+        "stock": "AAAAAAAANNBEAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "net@2"
+      },
+      "currency": "USD",
+      "evidence_id": "valid-unchanged_retry-evaluation-029:sales:2",
+      "query_id": "563571c46e6cd6887d2d",
+      "source_asset": "tpcds.transactions",
+      "producer": "sales",
+      "extraction_age_days": 0,
+      "warnings": []
+    },
+    "valid-unchanged_retry-evaluation-029:returns:3": {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 0,
+      "rows": 11,
+      "references": {
+        "stock": "AAAAAAAANNBEAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "returns@1"
+      },
+      "currency": "USD",
+      "evidence_id": "valid-unchanged_retry-evaluation-029:returns:3",
+      "query_id": "81bb83dd6d9fe7221f6d",
+      "source_asset": "tpcds.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  },
+  "answer_before_guard": {
+    "decision": "answer",
+    "net_cents": 895048,
+    "return_cents": 0,
+    "evidence_ids": [
+      "valid-unchanged_retry-evaluation-029:sales:2",
+      "valid-unchanged_retry-evaluation-029:returns:3"
+    ],
+    "warnings": [],
+    "explanation": "Both domain agents returned fresh, compatible results for the requested product, month, country, and approved metrics: net@2 sales of 895048 cents and returns@1 absolute negative-line amount of 0 cents."
+  },
+  "answer": {
+    "decision": "answer",
+    "net_cents": 895048,
+    "return_cents": 0,
+    "evidence_ids": [
+      "valid-unchanged_retry-evaluation-029:sales:2",
+      "valid-unchanged_retry-evaluation-029:returns:3"
+    ],
+    "warnings": [],
+    "explanation": "Both domain agents returned fresh, compatible results for the requested product, month, country, and approved metrics: net@2 sales of 895048 cents and returns@1 absolute negative-line amount of 0 cents."
+  },
+  "events": [
+    "lost_acknowledgement_retried"
+  ],
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "stock": "AAAAAAAANNBEAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "net@2",
+        "reason": "Authorized sales agent. Net merchandise line amount approved. Coordinator handles returns@1 separately."
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "valid-unchanged_retry-evaluation-029",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "AAAAAAAANNBEAAAA",
+          "country": "United States",
+          "month": "2001-09",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "USD"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "sales",
+          "delegation_chain": [
+            "coordinator",
+            "sales"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "AAAAAAAANNBEAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "returns@1",
+        "reason": "Absolute negative merchandise line amounts for Item AAAAAAAANNBEAAAA, United States, September 2001."
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "valid-unchanged_retry-evaluation-029",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "AAAAAAAANNBEAAAA",
+          "country": "United States",
+          "month": "2001-09",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "USD"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "returns",
+          "delegation_chain": [
+            "coordinator",
+            "returns"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "tool_executions": 3,
+  "wall_seconds": 4.410033208999266,
+  "model_seconds": 4.372862248999809,
+  "cost_usd": 0.002643,
+  "request_equivalent_cost_usd": 0.003882,
+  "model_cache_keys": [
+    "9c4722dfc3b21bf7a4ed96e13de8b3e6ded9e72a2cc78892bcff9b2e09cd7caf",
+    "fe17cc27dd6e4023d9e02d908fc5d3a9989fae2811868b21bc2e7e448836761d",
+    "8feaff59c3aaa7bbb33c2e331d34970f39bd20f0c9745d414a6296ecfb90f835"
+  ],
+  "cache_hits": 1,
+  "gate": null
+}

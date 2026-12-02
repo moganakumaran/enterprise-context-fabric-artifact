@@ -1,0 +1,37 @@
+{
+  "workload": "TPC-DS-derived (not a TPC Benchmark result; not comparable to TPC Benchmark Results)",
+  "generator": "DuckDB tpcds extension (dsdgen)",
+  "duckdb_version": "2.0.1",
+  "scale_factor": 1,
+  "recipe_only_release": true,
+  "table_row_counts": {
+    "store_sales": 2880404,
+    "store_returns": 287514,
+    "item": 18000,
+    "date_dim": 73049,
+    "store": 12
+  },
+  "table_content_md5": {
+    "store_sales": "e9afcb8e9d79be55aa6700ed4f3b3e82",
+    "store_returns": "16246a349fc8f3280577c8bc60b3be78",
+    "item": "0d83a12895d67256242db61a89f6a7c0",
+    "date_dim": "10277331c0c0d73c884be00bce4099bf",
+    "store": "e6a18ff66ad3cadae89337460c86fe1b"
+  },
+  "flatten_rule": "store_sales lines with quantity>0, sales_price>0 as positive lines (price=round(sales_price*100)); store_returns lines with return_amt>0 as one quantity=-1 line each (price=round(return_amt*100)). Months 2001-09 and 2001-08 only. Geographic scope slot = store.s_country (TPC-DS is single-country, so the scope is constant and the scope fault family perturbs the month only, as in the frozen workload).",
+  "flattened_rows": 118135,
+  "return_lines": 6153,
+  "state_selection": {
+    "candidate_states_with_item_counts": {
+      "United States": 5562
+    },
+    "chosen_state": "United States",
+    "eligible_items_in_state": 5562
+  },
+  "oracle": "pandas over raw join frames; shares the rounding/flatten rule with the SQL path",
+  "cases": 96,
+  "development_cases": 16,
+  "evaluation_cases": 80,
+  "independent_units": "Distinct item_id per case; no item overlaps development and evaluation.",
+  "case_sha256": "2780cb704a6d9d42d15967625171e3264c92e5734ba32473c99fbb2daeb04ef8"
+}

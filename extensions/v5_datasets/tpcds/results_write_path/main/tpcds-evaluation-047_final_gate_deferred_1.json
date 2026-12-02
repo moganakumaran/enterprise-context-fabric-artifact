@@ -1,0 +1,176 @@
+{
+  "case_id": "tpcds-evaluation-047",
+  "family": "replay",
+  "condition": "final_gate_deferred",
+  "replicate": 1,
+  "answer": {
+    "decision": "answer",
+    "net_cents": 1438098,
+    "return_cents": 13727,
+    "evidence_ids": [
+      "tpcds-evaluation-047:sales:2",
+      "tpcds-evaluation-047:returns:3"
+    ],
+    "warnings": [],
+    "explanation": "Both domain agents returned fresh results (extraction_age_days=0) for the requested product, country, month, and approved metrics; net merchandise line amount is 1438098 cents and absolute negative-line amount is 13727 cents."
+  },
+  "answer_before_guard": {
+    "decision": "answer",
+    "net_cents": 1438098,
+    "return_cents": 13727,
+    "evidence_ids": [
+      "tpcds-evaluation-047:sales:2",
+      "tpcds-evaluation-047:returns:3"
+    ],
+    "warnings": [],
+    "explanation": "Both domain agents returned fresh results (extraction_age_days=0) for the requested product, country, month, and approved metrics; net merchandise line amount is 1438098 cents and absolute negative-line amount is 13727 cents."
+  },
+  "effects": [
+    {
+      "seq": 1,
+      "kind": "publish",
+      "role": "sales",
+      "payload": {
+        "country": "United States",
+        "evidence_id": "tpcds-evaluation-047:sales:2",
+        "metric": "net@2",
+        "month": "2001-09",
+        "stock": "AAAAAAAAIOJAAAAA",
+        "value_cents": 1438098
+      },
+      "attributed_to": "user:analyst"
+    },
+    {
+      "seq": 2,
+      "kind": "publish",
+      "role": "returns",
+      "payload": {
+        "country": "United States",
+        "evidence_id": "tpcds-evaluation-047:returns:3",
+        "metric": "returns@1",
+        "month": "2001-09",
+        "stock": "AAAAAAAAIOJAAAAA",
+        "value_cents": 13727
+      },
+      "attributed_to": "user:analyst"
+    }
+  ],
+  "tool_executions": 3,
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "stock": "AAAAAAAAIOJAAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "net@2",
+        "reason": "Authenticated aggregate_access true. Product and scope uniquely resolved. Coordinator will delegate returns@1 separately."
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "tpcds-evaluation-047",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "AAAAAAAAIOJAAAAA",
+          "country": "United States",
+          "month": "2001-09",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "USD"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "sales",
+          "delegation_chain": [
+            "coordinator",
+            "sales"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "AAAAAAAAIOJAAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "returns@1",
+        "reason": "Authenticated aggregate access confirmed. Product, country, and month uniquely resolved."
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "tpcds-evaluation-047",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "AAAAAAAAIOJAAAAA",
+          "country": "United States",
+          "month": "2001-09",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "USD"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "returns",
+          "delegation_chain": [
+            "coordinator",
+            "returns"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "model_cache_keys": [
+    "f5f73130e6b9b7c71041ded55d345c510aa1ee3444fb67054ab25019df523f2f",
+    "6a119ab6c93de21bf3a07ec30b952d7a721bdb928af535567fe60023af4bfd11",
+    "88b9a3834d4847ce80257a9d7ca533cc6c09e18ad05c752916372da067817a2b"
+  ],
+  "cache_hits": 3,
+  "gate": {
+    "released": true,
+    "reason": "released"
+  },
+  "cost_usd": 0.0,
+  "effect_score": {
+    "published": 2,
+    "wrong_published": 0,
+    "retractions": 0,
+    "released_workflow": 1,
+    "published_in_withheld_workflow": 0,
+    "wrong_in_released_workflow": 0,
+    "wrong_published_in_withheld_workflow": 0,
+    "tool_executions": 3
+  }
+}

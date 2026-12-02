@@ -1,0 +1,112 @@
+{
+  "status": "Negative controls by mutation of recorded rebind events; frozen before first run; US$0.",
+  "traces": 64,
+  "results": {
+    "control": {
+      "v4": {
+        "released": 0,
+        "reasons": {
+          "transition": 64
+        }
+      },
+      "v5": {
+        "released": 64,
+        "reasons": {
+          "released": 64
+        }
+      }
+    },
+    "M1_wrong_authority": {
+      "v4": {
+        "released": 0,
+        "reasons": {
+          "transition": 64
+        }
+      },
+      "v5": {
+        "released": 0,
+        "reasons": {
+          "rebind_unauthorized": 64
+        }
+      }
+    },
+    "M2_blank_reason": {
+      "v4": {
+        "released": 0,
+        "reasons": {
+          "transition": 64
+        }
+      },
+      "v5": {
+        "released": 0,
+        "reasons": {
+          "rebind_unauthorized": 64
+        }
+      }
+    },
+    "M3_broken_chain": {
+      "v4": {
+        "released": 0,
+        "reasons": {
+          "transition": 64
+        }
+      },
+      "v5": {
+        "released": 0,
+        "reasons": {
+          "rebind_chain": 64
+        }
+      }
+    },
+    "M4_wrong_after": {
+      "v4": {
+        "released": 0,
+        "reasons": {
+          "transition": 64
+        }
+      },
+      "v5": {
+        "released": 0,
+        "reasons": {
+          "rebind_references": 64
+        }
+      }
+    },
+    "M5_event_removed": {
+      "v4": {
+        "released": 0,
+        "reasons": {
+          "transition": 64
+        }
+      },
+      "v5": {
+        "released": 0,
+        "reasons": {
+          "transition": 64
+        }
+      }
+    },
+    "M6_wrong_before": {
+      "v4": {
+        "released": 0,
+        "reasons": {
+          "transition": 64
+        }
+      },
+      "v5": {
+        "released": 64,
+        "reasons": {
+          "released": 64
+        }
+      }
+    }
+  },
+  "must_withhold_all_withheld_by_v5": true,
+  "must_withhold_all_withheld_by_v4": true,
+  "control_released": {
+    "v4": 0,
+    "v5": 64
+  },
+  "known_gap_probe_M6_released_by_v5": 64,
+  "lock": "negative_protocol_lock.json"
+}

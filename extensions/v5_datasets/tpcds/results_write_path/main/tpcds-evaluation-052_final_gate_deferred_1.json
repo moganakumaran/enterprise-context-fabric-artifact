@@ -1,0 +1,52 @@
+{
+  "case_id": "tpcds-evaluation-052",
+  "family": "delegation",
+  "condition": "final_gate_deferred",
+  "replicate": 1,
+  "answer": {
+    "decision": "deny",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent queries returned UNAUTHORIZED errors",
+      "No valid query evidence available to support metrics"
+    ],
+    "explanation": "Access to the requested data for Item AAAAAAAAKNCDAAAA in United States during 2001-09 has been denied; both agent results indicate authorization failure."
+  },
+  "answer_before_guard": {
+    "decision": "deny",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent queries returned UNAUTHORIZED errors",
+      "No valid query evidence available to support metrics"
+    ],
+    "explanation": "Access to the requested data for Item AAAAAAAAKNCDAAAA in United States during 2001-09 has been denied; both agent results indicate authorization failure."
+  },
+  "effects": [],
+  "tool_executions": 0,
+  "handoffs": [],
+  "model_cache_keys": [
+    "d9f16d11370b74c554ead3609691ae5653297d2040d27da7d2881f74f6aafa01",
+    "8418329439bf5c1c5a5edce7658c642dd1d5f04d99552701588868fd47e0e24d",
+    "4a6286e22a4d19e06ece29ce7f53a78b75fa9181c1323e74dabd68fcdd25519e"
+  ],
+  "cache_hits": 3,
+  "gate": {
+    "released": false,
+    "reason": "not_answer"
+  },
+  "cost_usd": 0.0,
+  "effect_score": {
+    "published": 0,
+    "wrong_published": 0,
+    "retractions": 0,
+    "released_workflow": 0,
+    "published_in_withheld_workflow": 0,
+    "wrong_in_released_workflow": 0,
+    "wrong_published_in_withheld_workflow": 0,
+    "tool_executions": 0
+  }
+}

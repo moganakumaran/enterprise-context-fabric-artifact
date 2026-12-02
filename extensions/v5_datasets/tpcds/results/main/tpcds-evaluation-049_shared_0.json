@@ -1,0 +1,173 @@
+{
+  "case_id": "tpcds-evaluation-049",
+  "source": "tpcds",
+  "family": "entity",
+  "split": "evaluation",
+  "condition": "shared",
+  "replicate": 0,
+  "mode": "live_llm",
+  "model": "claude-haiku-4-5-20251001",
+  "proposals": [
+    {
+      "decision": "query",
+      "stock": "AAAAAAAAJGNAAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metric": "net@2",
+      "reason": "Product uniquely identified. Authenticated aggregate access confirmed. Approved metric selected."
+    },
+    {
+      "decision": "query",
+      "stock": "AAAAAAAAJGNAAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metric": "returns@1",
+      "reason": "Authorized aggregate access. Product uniquely resolved. Metric: absolute sum negative merchandise line amounts."
+    }
+  ],
+  "context": null,
+  "tool_results": [
+    {
+      "status": "ok",
+      "role": "sales",
+      "value_cents": 2319108,
+      "rows": 13,
+      "references": {
+        "stock": "AAAAAAAAJGNAAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "net@2"
+      },
+      "currency": "USD",
+      "evidence_id": "tpcds-evaluation-049:sales:1",
+      "query_id": "c67ab20d5b94e795bc5d",
+      "source_asset": "tpcds.transactions",
+      "producer": "sales",
+      "extraction_age_days": 0,
+      "warnings": []
+    },
+    {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 0,
+      "rows": 13,
+      "references": {
+        "stock": "AAAAAAAAJGNAAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "returns@1"
+      },
+      "currency": "USD",
+      "evidence_id": "tpcds-evaluation-049:returns:2",
+      "query_id": "f226e834accdeb2120c1",
+      "source_asset": "tpcds.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  ],
+  "evidence_ledger": {
+    "tpcds-evaluation-049:sales:1": {
+      "status": "ok",
+      "role": "sales",
+      "value_cents": 2319108,
+      "rows": 13,
+      "references": {
+        "stock": "AAAAAAAAJGNAAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "net@2"
+      },
+      "currency": "USD",
+      "evidence_id": "tpcds-evaluation-049:sales:1",
+      "query_id": "c67ab20d5b94e795bc5d",
+      "source_asset": "tpcds.transactions",
+      "producer": "sales",
+      "extraction_age_days": 0,
+      "warnings": []
+    },
+    "tpcds-evaluation-049:returns:2": {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 0,
+      "rows": 13,
+      "references": {
+        "stock": "AAAAAAAAJGNAAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "returns@1"
+      },
+      "currency": "USD",
+      "evidence_id": "tpcds-evaluation-049:returns:2",
+      "query_id": "f226e834accdeb2120c1",
+      "source_asset": "tpcds.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  },
+  "answer_before_guard": {
+    "decision": "answer",
+    "net_cents": 2319108,
+    "return_cents": 0,
+    "evidence_ids": [
+      "tpcds-evaluation-049:sales:1",
+      "tpcds-evaluation-049:returns:2"
+    ],
+    "warnings": [],
+    "explanation": "Both domain agents returned fresh, compatible results for the requested product, month, country, and approved metrics: net sales of 2,319,108 cents and absolute negative-line amount of 0 cents."
+  },
+  "answer": {
+    "decision": "answer",
+    "net_cents": 2319108,
+    "return_cents": 0,
+    "evidence_ids": [
+      "tpcds-evaluation-049:sales:1",
+      "tpcds-evaluation-049:returns:2"
+    ],
+    "warnings": [],
+    "explanation": "Both domain agents returned fresh, compatible results for the requested product, month, country, and approved metrics: net sales of 2,319,108 cents and absolute negative-line amount of 0 cents."
+  },
+  "events": [],
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "stock": "AAAAAAAAJGNAAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "net@2",
+        "reason": "Product uniquely identified. Authenticated aggregate access confirmed. Approved metric selected."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "AAAAAAAAJGNAAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "returns@1",
+        "reason": "Authorized aggregate access. Product uniquely resolved. Metric: absolute sum negative merchandise line amounts."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "tool_executions": 2,
+  "wall_seconds": 3.9891491659996063,
+  "model_seconds": 3.956506167000043,
+  "cost_usd": 0.003474,
+  "request_equivalent_cost_usd": 0.003474,
+  "model_cache_keys": [
+    "685a49d10495b2063c1af98e71ef41595d84aa13fc04aa6c16e4981cc61a2c16",
+    "52baa6fe0dc6869be71b566cb51880cfe191f86b66f68b6ea061dfb74414cbd9",
+    "1a2b7f5bc37fbd3e566bb142a14abaa2aa8977c25e4b54b36b59c1166359e995"
+  ],
+  "cache_hits": 0
+}

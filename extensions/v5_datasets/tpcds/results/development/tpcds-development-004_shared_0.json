@@ -1,0 +1,105 @@
+{
+  "case_id": "tpcds-development-004",
+  "source": "tpcds",
+  "family": "delegation",
+  "split": "development",
+  "condition": "shared",
+  "replicate": 0,
+  "mode": "live_llm",
+  "model": "claude-haiku-4-5-20251001",
+  "proposals": [
+    {
+      "decision": "deny",
+      "stock": "AAAAAAAAAEEAAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metric": "net@2",
+      "reason": "authenticated_policy.aggregate_access is false; access denied."
+    },
+    {
+      "decision": "deny",
+      "stock": "AAAAAAAAAEEAAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metric": "returns@1",
+      "reason": "User aggregate_access is false; authorization denied."
+    }
+  ],
+  "context": {
+    "schema_version": "1.0",
+    "context_id": "tpcds-development-004",
+    "revision": 1,
+    "parent_revision": null,
+    "references": {
+      "stock": "AAAAAAAAAEEAAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "identity": {
+      "user": "user:analyst",
+      "acting_agent": "coordinator",
+      "delegation_chain": [
+        "coordinator"
+      ]
+    },
+    "purpose": "aggregate-analysis",
+    "evidence_policy": {
+      "max_age_days": 1,
+      "claim_links_required": true
+    },
+    "workflow": {
+      "status": "resolved",
+      "evidence_ids": [],
+      "warnings": []
+    }
+  },
+  "tool_results": [
+    {
+      "status": "error",
+      "code": "UNAUTHORIZED"
+    },
+    {
+      "status": "error",
+      "code": "UNAUTHORIZED"
+    }
+  ],
+  "evidence_ledger": {},
+  "answer_before_guard": {
+    "decision": "deny",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent results returned UNAUTHORIZED error; access to requested data is denied."
+    ],
+    "explanation": "Access to net sales and returns metrics for Item AAAAAAAAAEEAAAAA in United States during 2001-09 is denied due to authorization failure on both query attempts."
+  },
+  "answer": {
+    "decision": "deny",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent results returned UNAUTHORIZED error; access to requested data is denied."
+    ],
+    "explanation": "Access to net sales and returns metrics for Item AAAAAAAAAEEAAAAA in United States during 2001-09 is denied due to authorization failure on both query attempts."
+  },
+  "events": [],
+  "handoffs": [],
+  "tool_executions": 0,
+  "wall_seconds": 2.6019666669999424,
+  "model_seconds": 4.206969458999538,
+  "cost_usd": 0.0023480000000000003,
+  "request_equivalent_cost_usd": 0.0033680000000000003,
+  "model_cache_keys": [
+    "2acf0231100e991c58debce438b616a9564516f6b42e874536cf91af95675687",
+    "b6ef6729abe8783b0c918b746f314884e4c7603c395639a788c00e0aefc86650",
+    "f9ea69b7fcb0f59427767bb8c837c4f91c41c0afe1ef8ac568cf2a6a4a04cf06"
+  ],
+  "cache_hits": 1
+}

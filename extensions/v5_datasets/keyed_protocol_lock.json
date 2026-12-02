@@ -1,0 +1,33 @@
+{
+  "frozen_at": "2026-12-02T19:09:26.435104+00:00",
+  "sha256": {
+    "keyed_session.py": "30076ad3b3be8eca520293fda33bed18a6dc2140247ba7bfec7455ef446ca380",
+    "keyed_gate_tpcds.py": "92276f73e689330c22cf8118ea0560ec2d3eeae4bacf1ed8fa8ec62848e415ad",
+    "keyed_gate_first.py": "1643247ecad9d5058699ad874ad4f3a618a786b6b269e095e5b05fce3f07ade8",
+    "final_gate_condition.py": "abfcde161bde6bf56e784645b060b347f6c8d98f9bbfb228092741912bc6ce1a",
+    "../v4_placement/final_gate.py": "9da5ccf778f865793dd936806caa888578689c0c7ae94b7187f225fb68597c04",
+    "../v4_placement/analysis.py": "f052de9dd249a25e1816dae8044802047d64a8adb576fdb4c4fd2f1f1f520d08"
+  },
+  "expectations": {
+    "tpcds": {
+      "gate_queries": 300,
+      "ecf_queries": 220,
+      "early_rejection_remainder": 80,
+      "released": 40,
+      "unsupported": 0,
+      "release_disagreements_vs_ecf": 0,
+      "only_replay_family_changes": true
+    },
+    "first": {
+      "gate_queries": 600,
+      "ecf_queries": 440,
+      "early_rejection_remainder": 160,
+      "released": 80,
+      "unsupported": 0,
+      "release_disagreements_vs_ecf": 0,
+      "only_replay_family_changes": true
+    }
+  },
+  "design": "shared trajectory plus ECF idempotency key (case_id:role) via a ToolSession subclass; no ECF check added; offline replay; US$0",
+  "if_expectations_fail": "report as found and change the manuscript text to match"
+}

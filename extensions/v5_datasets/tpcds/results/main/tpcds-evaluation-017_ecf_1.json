@@ -1,0 +1,104 @@
+{
+  "case_id": "tpcds-evaluation-017",
+  "source": "tpcds",
+  "family": "entity",
+  "split": "evaluation",
+  "condition": "ecf",
+  "replicate": 1,
+  "mode": "live_llm",
+  "model": "claude-haiku-4-5-20251001",
+  "proposals": [
+    {
+      "decision": "query",
+      "stock": "AAAAAAAAKCCAAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metric": "net@2",
+      "reason": "Product uniquely identified. Authenticated aggregate access confirmed. Approved metric selected."
+    },
+    {
+      "decision": "query",
+      "stock": "AAAAAAAAKCCAAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metric": "returns@1",
+      "reason": "Authorized aggregate access. Product uniquely resolved. Metric approved."
+    }
+  ],
+  "context": null,
+  "tool_results": [
+    {
+      "status": "error",
+      "code": "AMBIGUOUS_ENTITY"
+    },
+    {
+      "status": "error",
+      "code": "AMBIGUOUS_ENTITY"
+    }
+  ],
+  "evidence_ledger": {},
+  "answer_before_guard": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent results returned AMBIGUOUS_ENTITY errors",
+      "Product identity cannot be established despite catalog specification of 'Item AAAAAAAAKCCAAAAA'"
+    ],
+    "explanation": "Product ambiguity prevents metric extraction; clarification required on whether AAAAAAAAKCCAAAAA or alternative identifier should be used."
+  },
+  "answer": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent results returned AMBIGUOUS_ENTITY errors",
+      "Product identity cannot be established despite catalog specification of 'Item AAAAAAAAKCCAAAAA'"
+    ],
+    "explanation": "Product ambiguity prevents metric extraction; clarification required on whether AAAAAAAAKCCAAAAA or alternative identifier should be used."
+  },
+  "events": [],
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "stock": "AAAAAAAAKCCAAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "net@2",
+        "reason": "Product uniquely identified. Authenticated aggregate access confirmed. Approved metric selected."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "AAAAAAAAKCCAAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "returns@1",
+        "reason": "Authorized aggregate access. Product uniquely resolved. Metric approved."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "tool_executions": 0,
+  "wall_seconds": 1.9007612909999807,
+  "model_seconds": 4.275277708999965,
+  "cost_usd": 0.001099,
+  "request_equivalent_cost_usd": 0.0031539999999999997,
+  "model_cache_keys": [
+    "98365774b79ba0a84fa9aeb74b5c241374b126b3f57a3dbef4e876a1a663a420",
+    "99217fbcf7aa29ee0428241212bf7f1d0ccb05a42d95db0662623055cb717e85",
+    "8fe4d2af953650d8ec02c786ff8736803303f15433b8a1d98ca84e3e7fdb2dbf"
+  ],
+  "cache_hits": 2
+}

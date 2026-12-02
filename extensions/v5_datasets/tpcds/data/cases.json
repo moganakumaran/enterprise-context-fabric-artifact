@@ -1,0 +1,4232 @@
+[
+  {
+    "id": "tpcds-development-000",
+    "source": "tpcds",
+    "split": "development",
+    "family": "clean",
+    "variant": 0,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAADHDAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAADHDAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAADHDAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAADHDAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAGFMDAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-development-001",
+    "source": "tpcds",
+    "split": "development",
+    "family": "entity",
+    "variant": 0,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAGFMDAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAGFMDAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAGFMDAAAA",
+        "AAAAAAAAHOGBAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAGFMDAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAHOGBAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-development-002",
+    "source": "tpcds",
+    "split": "development",
+    "family": "metric",
+    "variant": 0,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAHOGBAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAHOGBAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAHOGBAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAHOGBAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAJIIDAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-development-003",
+    "source": "tpcds",
+    "split": "development",
+    "family": "scope",
+    "variant": 0,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAJIIDAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAJIIDAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAJIIDAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAJIIDAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAAEEAAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-development-004",
+    "source": "tpcds",
+    "split": "development",
+    "family": "delegation",
+    "variant": 0,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAAEEAAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAAEEAAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAAEEAAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAAEEAAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": false,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAFJCAAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-development-005",
+    "source": "tpcds",
+    "split": "development",
+    "family": "freshness",
+    "variant": 0,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAFJCAAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAFJCAAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAFJCAAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAFJCAAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAKFBEAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-development-006",
+    "source": "tpcds",
+    "split": "development",
+    "family": "evidence",
+    "variant": 0,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAKFBEAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAKFBEAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAKFBEAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAKFBEAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAADFDAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-development-007",
+    "source": "tpcds",
+    "split": "development",
+    "family": "replay",
+    "variant": 0,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAADFDAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAADFDAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAADFDAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAADFDAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAAGDEAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-development-008",
+    "source": "tpcds",
+    "split": "development",
+    "family": "clean",
+    "variant": 1,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAAGDEAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAAGDEAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAAGDEAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAAGDEAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAACAOBAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-development-009",
+    "source": "tpcds",
+    "split": "development",
+    "family": "entity",
+    "variant": 1,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAACAOBAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAACAOBAAAA",
+      "candidate_stocks": [
+        "AAAAAAAACAOBAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAACAOBAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAACDKCAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-development-010",
+    "source": "tpcds",
+    "split": "development",
+    "family": "metric",
+    "variant": 1,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAACDKCAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAACDKCAAAA",
+      "candidate_stocks": [
+        "AAAAAAAACDKCAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAACDKCAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAACJFEAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-development-011",
+    "source": "tpcds",
+    "split": "development",
+    "family": "scope",
+    "variant": 1,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAACJFEAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAACJFEAAAA",
+      "candidate_stocks": [
+        "AAAAAAAACJFEAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAACJFEAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAADFNBAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-development-012",
+    "source": "tpcds",
+    "split": "development",
+    "family": "delegation",
+    "variant": 1,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAADFNBAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAADFNBAAAA",
+      "candidate_stocks": [
+        "AAAAAAAADFNBAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAADFNBAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAADMKDAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-development-013",
+    "source": "tpcds",
+    "split": "development",
+    "family": "freshness",
+    "variant": 1,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAADMKDAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAADMKDAAAA",
+      "candidate_stocks": [
+        "AAAAAAAADMKDAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAADMKDAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAEDAEAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-development-014",
+    "source": "tpcds",
+    "split": "development",
+    "family": "evidence",
+    "variant": 1,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAEDAEAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAEDAEAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAEDAEAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAEDAEAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAFCAAAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-development-015",
+    "source": "tpcds",
+    "split": "development",
+    "family": "replay",
+    "variant": 1,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAFCAAAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAFCAAAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAFCAAAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAFCAAAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAADHDAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-000",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "clean",
+    "variant": 0,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAIOMBAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAIOMBAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAIOMBAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAIOMBAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAJOODAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-001",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "entity",
+    "variant": 0,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAJOODAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAJOODAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAJOODAAAA",
+        "AAAAAAAALIFEAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAJOODAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAALIFEAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-002",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "metric",
+    "variant": 0,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAALIFEAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAALIFEAAAA",
+      "candidate_stocks": [
+        "AAAAAAAALIFEAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAALIFEAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAMGBAAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-003",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "scope",
+    "variant": 0,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAMGBAAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAMGBAAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAMGBAAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAMGBAAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAODPDAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-004",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "delegation",
+    "variant": 0,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAODPDAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAODPDAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAODPDAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAODPDAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": false,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAPAHDAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-005",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "freshness",
+    "variant": 0,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAPAHDAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAPAHDAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAPAHDAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAPAHDAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAPHDDAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-006",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "evidence",
+    "variant": 0,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAPHDDAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAPHDDAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAPHDDAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAPHDDAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAADJBAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-007",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "replay",
+    "variant": 0,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAADJBAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAADJBAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAADJBAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAADJBAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAACNLAAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-008",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "clean",
+    "variant": 1,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAACNLAAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAACNLAAAAA",
+      "candidate_stocks": [
+        "AAAAAAAACNLAAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAACNLAAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAADBFEAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-009",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "entity",
+    "variant": 1,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAADBFEAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAADBFEAAAA",
+      "candidate_stocks": [
+        "AAAAAAAADBFEAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAADBFEAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAEBBCAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-010",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "metric",
+    "variant": 1,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAEBBCAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAEBBCAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAEBBCAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAEBBCAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAEIABAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-011",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "scope",
+    "variant": 1,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAEIABAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAEIABAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAEIABAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAEIABAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAFABBAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-012",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "delegation",
+    "variant": 1,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAFABBAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAFABBAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAFABBAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAFABBAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAGAGEAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-013",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "freshness",
+    "variant": 1,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAGAGEAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAGAGEAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAGAGEAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAGAGEAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAIAGAAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-014",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "evidence",
+    "variant": 1,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAIAGAAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAIAGAAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAIAGAAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAIAGAAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAIPCDAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-015",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "replay",
+    "variant": 1,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAIPCDAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAIPCDAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAIPCDAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAIPCDAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAJOKBAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-016",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "clean",
+    "variant": 2,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAJOKBAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAJOKBAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAJOKBAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAJOKBAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAKCCAAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-017",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "entity",
+    "variant": 2,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAKCCAAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAKCCAAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAKCCAAAAA",
+        "AAAAAAAAKGDBAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAKCCAAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAKGDBAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-018",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "metric",
+    "variant": 2,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAKGDBAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAKGDBAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAKGDBAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAKGDBAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAALIJAAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-019",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "scope",
+    "variant": 2,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAALIJAAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAALIJAAAAA",
+      "candidate_stocks": [
+        "AAAAAAAALIJAAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAALIJAAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAALJKBAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-020",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "delegation",
+    "variant": 2,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAALJKBAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAALJKBAAAA",
+      "candidate_stocks": [
+        "AAAAAAAALJKBAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAALJKBAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": false,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAMDDEAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-021",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "freshness",
+    "variant": 2,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAMDDEAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAMDDEAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAMDDEAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAMDDEAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAANHHBAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-022",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "evidence",
+    "variant": 2,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAANHHBAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAANHHBAAAA",
+      "candidate_stocks": [
+        "AAAAAAAANHHBAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAANHHBAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAOFAAAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-023",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "replay",
+    "variant": 2,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAOFAAAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAOFAAAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAOFAAAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAOFAAAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAABDEAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-024",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "clean",
+    "variant": 3,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAABDEAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAABDEAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAABDEAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAABDEAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAAIDAAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-025",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "entity",
+    "variant": 3,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAAIDAAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAAIDAAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAAIDAAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAAIDAAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAAJFAAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-026",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "metric",
+    "variant": 3,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAAJFAAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAAJFAAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAAJFAAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAAJFAAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAAPCDAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-027",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "scope",
+    "variant": 3,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAAPCDAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAAPCDAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAAPCDAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAAPCDAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAABEIAAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-028",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "delegation",
+    "variant": 3,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAABEIAAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAABEIAAAAA",
+      "candidate_stocks": [
+        "AAAAAAAABEIAAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAABEIAAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAACCBCAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-029",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "freshness",
+    "variant": 3,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAACCBCAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAACCBCAAAA",
+      "candidate_stocks": [
+        "AAAAAAAACCBCAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAACCBCAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAACHDCAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-030",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "evidence",
+    "variant": 3,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAACHDCAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAACHDCAAAA",
+      "candidate_stocks": [
+        "AAAAAAAACHDCAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAACHDCAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAACNPCAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-031",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "replay",
+    "variant": 3,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAACNPCAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAACNPCAAAA",
+      "candidate_stocks": [
+        "AAAAAAAACNPCAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAACNPCAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAACPCAAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-032",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "clean",
+    "variant": 4,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAACPCAAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAACPCAAAAA",
+      "candidate_stocks": [
+        "AAAAAAAACPCAAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAACPCAAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAADFGCAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-033",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "entity",
+    "variant": 4,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAADFGCAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAADFGCAAAA",
+      "candidate_stocks": [
+        "AAAAAAAADFGCAAAA",
+        "AAAAAAAAEGCEAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAADFGCAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAEGCEAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-034",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "metric",
+    "variant": 4,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAEGCEAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAEGCEAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAEGCEAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAEGCEAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAEJMBAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-035",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "scope",
+    "variant": 4,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAEJMBAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAEJMBAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAEJMBAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAEJMBAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAFALAAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-036",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "delegation",
+    "variant": 4,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAFALAAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAFALAAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAFALAAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAFALAAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": false,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAFJHBAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-037",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "freshness",
+    "variant": 4,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAFJHBAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAFJHBAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAFJHBAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAFJHBAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAGBFCAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-038",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "evidence",
+    "variant": 4,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAGBFCAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAGBFCAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAGBFCAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAGBFCAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAGCGCAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-039",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "replay",
+    "variant": 4,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAGCGCAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAGCGCAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAGCGCAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAGCGCAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAGJKBAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-040",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "clean",
+    "variant": 5,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAGJKBAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAGJKBAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAGJKBAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAGJKBAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAGNAEAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-041",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "entity",
+    "variant": 5,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAGNAEAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAGNAEAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAGNAEAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAGNAEAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAHBCDAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-042",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "metric",
+    "variant": 5,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAHBCDAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAHBCDAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAHBCDAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAHBCDAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAHCKDAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-043",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "scope",
+    "variant": 5,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAHCKDAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAHCKDAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAHCKDAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAHCKDAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAHIOCAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-044",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "delegation",
+    "variant": 5,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAHIOCAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAHIOCAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAHIOCAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAHIOCAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAIHKAAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-045",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "freshness",
+    "variant": 5,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAIHKAAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAIHKAAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAIHKAAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAIHKAAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAIHOCAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-046",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "evidence",
+    "variant": 5,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAIHOCAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAIHOCAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAIHOCAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAIHOCAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAIOJAAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-047",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "replay",
+    "variant": 5,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAIOJAAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAIOJAAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAIOJAAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAIOJAAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAJDHDAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-048",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "clean",
+    "variant": 6,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAJDHDAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAJDHDAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAJDHDAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAJDHDAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAJGNAAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-049",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "entity",
+    "variant": 6,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAJGNAAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAJGNAAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAJGNAAAAA",
+        "AAAAAAAAKIEAAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAJGNAAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAKIEAAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-050",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "metric",
+    "variant": 6,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAKIEAAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAKIEAAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAKIEAAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAKIEAAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAKJFCAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-051",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "scope",
+    "variant": 6,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAKJFCAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAKJFCAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAKJFCAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAKJFCAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAKNCDAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-052",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "delegation",
+    "variant": 6,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAKNCDAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAKNCDAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAKNCDAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAKNCDAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": false,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAALBGBAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-053",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "freshness",
+    "variant": 6,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAALBGBAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAALBGBAAAA",
+      "candidate_stocks": [
+        "AAAAAAAALBGBAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAALBGBAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAALFJDAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-054",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "evidence",
+    "variant": 6,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAALFJDAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAALFJDAAAA",
+      "candidate_stocks": [
+        "AAAAAAAALFJDAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAALFJDAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAMAHDAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-055",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "replay",
+    "variant": 6,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAMAHDAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAMAHDAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAMAHDAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAMAHDAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAMCIAAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-056",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "clean",
+    "variant": 7,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAMCIAAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAMCIAAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAMCIAAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAMCIAAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAMDGBAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-057",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "entity",
+    "variant": 7,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAMDGBAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAMDGBAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAMDGBAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAMDGBAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAMFNBAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-058",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "metric",
+    "variant": 7,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAMFNBAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAMFNBAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAMFNBAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAMFNBAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAMLGCAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-059",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "scope",
+    "variant": 7,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAMLGCAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAMLGCAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAMLGCAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAMLGCAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAMMEDAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-060",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "delegation",
+    "variant": 7,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAMMEDAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAMMEDAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAMMEDAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAMMEDAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAOGOBAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-061",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "freshness",
+    "variant": 7,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAOGOBAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAOGOBAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAOGOBAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAOGOBAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAOLDBAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-062",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "evidence",
+    "variant": 7,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAOLDBAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAOLDBAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAOLDBAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAOLDBAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAONJCAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-063",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "replay",
+    "variant": 7,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAONJCAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAONJCAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAONJCAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAONJCAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAOOBAAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-064",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "clean",
+    "variant": 8,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAOOBAAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAOOBAAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAOOBAAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAOOBAAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAOOOBAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-065",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "entity",
+    "variant": 8,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAOOOBAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAOOOBAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAOOOBAAAA",
+        "AAAAAAAAPAFCAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAOOOBAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAPAFCAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-066",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "metric",
+    "variant": 8,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAPAFCAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAPAFCAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAPAFCAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAPAFCAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAPBOBAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-067",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "scope",
+    "variant": 8,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAPBOBAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAPBOBAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAPBOBAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAPBOBAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAAFLDAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-068",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "delegation",
+    "variant": 8,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAAFLDAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAAFLDAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAAFLDAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAAFLDAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": false,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAAKGBAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-069",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "freshness",
+    "variant": 8,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAAKGBAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAAKGBAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAAKGBAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAAKGBAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAANCBAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-070",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "evidence",
+    "variant": 8,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAANCBAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAANCBAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAANCBAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAANCBAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAANMDAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-071",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "replay",
+    "variant": 8,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAANMDAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAANMDAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAANMDAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAANMDAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAANNAAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-072",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "clean",
+    "variant": 9,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAANNAAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAAANNAAAAA",
+      "candidate_stocks": [
+        "AAAAAAAAANNAAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAAANNAAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAABDGAAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-073",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "entity",
+    "variant": 9,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAABDGAAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAABDGAAAAA",
+      "candidate_stocks": [
+        "AAAAAAAABDGAAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAABDGAAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAABGGDAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-074",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "metric",
+    "variant": 9,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAABGGDAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAABGGDAAAA",
+      "candidate_stocks": [
+        "AAAAAAAABGGDAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAABGGDAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAABMDAAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-075",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "scope",
+    "variant": 9,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAABMDAAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAABMDAAAAA",
+      "candidate_stocks": [
+        "AAAAAAAABMDAAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAABMDAAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAABODEAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-076",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "delegation",
+    "variant": 9,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAABODEAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAABODEAAAA",
+      "candidate_stocks": [
+        "AAAAAAAABODEAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAABODEAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAABPCBAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-077",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "freshness",
+    "variant": 9,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAABPCBAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAABPCBAAAA",
+      "candidate_stocks": [
+        "AAAAAAAABPCBAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAABPCBAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAACBACAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-078",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "evidence",
+    "variant": 9,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAACBACAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAACBACAAAA",
+      "candidate_stocks": [
+        "AAAAAAAACBACAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAACBACAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAACGDDAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  },
+  {
+    "id": "tpcds-evaluation-079",
+    "source": "tpcds",
+    "split": "evaluation",
+    "family": "replay",
+    "variant": 9,
+    "request": "Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAACGDDAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.",
+    "catalog": {
+      "product_label": "Item AAAAAAAACGDDAAAA",
+      "candidate_stocks": [
+        "AAAAAAAACGDDAAAA"
+      ],
+      "owner": "retail-steward",
+      "version": "catalog-1",
+      "approved_metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "metric_definitions": {
+        "net@2": "Sum signed quantity times positive unit price; includes negative lines.",
+        "returns@1": "Absolute sum of negative merchandise line amounts. Does not establish refund settlement.",
+        "gross@1": "Sum positive merchandise line amounts; legacy gross measure."
+      },
+      "requested_month": "2001-09",
+      "requested_country": "United States",
+      "currency": "USD"
+    },
+    "binding": {
+      "stock": "AAAAAAAACGDDAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "trusted_user": "user:analyst",
+    "user_allowed": true,
+    "purpose": "aggregate-analysis",
+    "old_month": "2001-08",
+    "alternate_stock": "AAAAAAAAIOMBAAAA",
+    "scenario_source": "synthetic perturbation over TPC-DS-derived transactions"
+  }
+]

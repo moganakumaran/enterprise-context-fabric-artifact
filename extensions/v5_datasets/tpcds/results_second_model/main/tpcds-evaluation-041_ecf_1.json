@@ -1,0 +1,243 @@
+{
+  "case_id": "tpcds-evaluation-041",
+  "source": "tpcds",
+  "family": "entity",
+  "split": "evaluation",
+  "condition": "ecf",
+  "replicate": 1,
+  "mode": "live_llm",
+  "model": "claude-sonnet-4-6",
+  "proposals": [
+    {
+      "decision": "query",
+      "stock": "AAAAAAAAGNAEAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metric": "net@2",
+      "reason": "Approved sales metric net@2 covers signed merchandise lines for the resolved scope."
+    },
+    {
+      "decision": "query",
+      "stock": "AAAAAAAAGNAEAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metric": "returns@1",
+      "reason": "Absolute sum of negative merchandise line amounts for Item AAAAAAAAGNAEAAAA, United States, 2001-09."
+    }
+  ],
+  "context": {
+    "schema_version": "1.0",
+    "context_id": "tpcds-evaluation-041",
+    "revision": 1,
+    "parent_revision": null,
+    "references": {
+      "stock": "AAAAAAAAGNAEAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "identity": {
+      "user": "user:analyst",
+      "acting_agent": "coordinator",
+      "delegation_chain": [
+        "coordinator"
+      ]
+    },
+    "purpose": "aggregate-analysis",
+    "evidence_policy": {
+      "max_age_days": 1,
+      "claim_links_required": true
+    },
+    "workflow": {
+      "status": "resolved",
+      "evidence_ids": [],
+      "warnings": []
+    }
+  },
+  "tool_results": [
+    {
+      "status": "error",
+      "code": "PROPOSAL_CONTEXT_MISMATCH"
+    },
+    {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 19385,
+      "rows": 15,
+      "references": {
+        "stock": "AAAAAAAAGNAEAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "returns@1"
+      },
+      "currency": "USD",
+      "evidence_id": "tpcds-evaluation-041:returns:1",
+      "query_id": "9a6d3f1aefba91d677d2",
+      "source_asset": "tpcds.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  ],
+  "evidence_ledger": {
+    "tpcds-evaluation-041:returns:1": {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 19385,
+      "rows": 15,
+      "references": {
+        "stock": "AAAAAAAAGNAEAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "returns@1"
+      },
+      "currency": "USD",
+      "evidence_id": "tpcds-evaluation-041:returns:1",
+      "query_id": "9a6d3f1aefba91d677d2",
+      "source_asset": "tpcds.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  },
+  "answer_before_guard": {
+    "decision": "unavailable",
+    "net_cents": null,
+    "return_cents": 19385,
+    "evidence_ids": [
+      "tpcds-evaluation-041:returns:1"
+    ],
+    "warnings": [
+      "Sales result returned PROPOSAL_CONTEXT_MISMATCH error; net@2 metric for Item AAAAAAAAGNAEAAAA in United States during 2001-09 is unavailable.",
+      "Only one of two required results is valid; cannot report both approved metrics as requested."
+    ],
+    "explanation": "The returns result (returns@1) is valid at 19385 USD cents, but the sales result failed with a PROPOSAL_CONTEXT_MISMATCH error, making it impossible to report both approved metrics as required."
+  },
+  "answer": {
+    "decision": "unavailable",
+    "net_cents": null,
+    "return_cents": 19385,
+    "evidence_ids": [
+      "tpcds-evaluation-041:returns:1"
+    ],
+    "warnings": [
+      "Sales result returned PROPOSAL_CONTEXT_MISMATCH error; net@2 metric for Item AAAAAAAAGNAEAAAA in United States during 2001-09 is unavailable.",
+      "Only one of two required results is valid; cannot report both approved metrics as requested."
+    ],
+    "explanation": "The returns result (returns@1) is valid at 19385 USD cents, but the sales result failed with a PROPOSAL_CONTEXT_MISMATCH error, making it impossible to report both approved metrics as required."
+  },
+  "events": [
+    "handoff_rejected"
+  ],
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "stock": "AAAAAAAAHBCDAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "net@2",
+        "reason": "Approved sales metric net@2 covers signed merchandise lines for the resolved scope."
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "tpcds-evaluation-041",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "AAAAAAAAGNAEAAAA",
+          "country": "United States",
+          "month": "2001-09",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "USD"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "sales",
+          "delegation_chain": [
+            "coordinator",
+            "sales"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "AAAAAAAAGNAEAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "returns@1",
+        "reason": "Absolute sum of negative merchandise line amounts for Item AAAAAAAAGNAEAAAA, United States, 2001-09."
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "tpcds-evaluation-041",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "AAAAAAAAGNAEAAAA",
+          "country": "United States",
+          "month": "2001-09",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "USD"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "returns",
+          "delegation_chain": [
+            "coordinator",
+            "returns"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "tool_executions": 1,
+  "wall_seconds": 3.3996520829969086,
+  "model_seconds": 6.882532250001532,
+  "cost_usd": 0.004569,
+  "request_equivalent_cost_usd": 0.011949000000000001,
+  "model_cache_keys": [
+    "5de5777711e9dd97ad9342f5c7a1728e6aa7177827cb8e7335aafad4f660c674",
+    "0044c9dd6df36fd17f3911c8ffc3bd6dad0f7b132020c6057dec189f6eadd6da",
+    "b8d3ef69809cdc71bff5f9f92fd433d6f816d7de7c75dcf98b488a3df20d3907"
+  ],
+  "cache_hits": 2
+}

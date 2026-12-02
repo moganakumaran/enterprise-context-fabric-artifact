@@ -1,0 +1,107 @@
+{
+  "case_id": "tpcds-evaluation-049",
+  "family": "entity",
+  "condition": "shared",
+  "replicate": 0,
+  "answer": {
+    "decision": "answer",
+    "net_cents": 2319108,
+    "return_cents": 0,
+    "evidence_ids": [
+      "tpcds-evaluation-049:sales:1",
+      "tpcds-evaluation-049:returns:2"
+    ],
+    "warnings": [],
+    "explanation": "Both domain agents returned fresh, compatible results for the requested product, month, country, and approved metrics: net sales of 2,319,108 cents and absolute negative-line amount of 0 cents."
+  },
+  "answer_before_guard": {
+    "decision": "answer",
+    "net_cents": 2319108,
+    "return_cents": 0,
+    "evidence_ids": [
+      "tpcds-evaluation-049:sales:1",
+      "tpcds-evaluation-049:returns:2"
+    ],
+    "warnings": [],
+    "explanation": "Both domain agents returned fresh, compatible results for the requested product, month, country, and approved metrics: net sales of 2,319,108 cents and absolute negative-line amount of 0 cents."
+  },
+  "effects": [
+    {
+      "seq": 1,
+      "kind": "publish",
+      "role": "sales",
+      "payload": {
+        "country": "United States",
+        "evidence_id": "tpcds-evaluation-049:sales:1",
+        "metric": "net@2",
+        "month": "2001-09",
+        "stock": "AAAAAAAAJGNAAAAA",
+        "value_cents": 2319108
+      },
+      "attributed_to": null
+    },
+    {
+      "seq": 2,
+      "kind": "publish",
+      "role": "returns",
+      "payload": {
+        "country": "United States",
+        "evidence_id": "tpcds-evaluation-049:returns:2",
+        "metric": "returns@1",
+        "month": "2001-09",
+        "stock": "AAAAAAAAJGNAAAAA",
+        "value_cents": 0
+      },
+      "attributed_to": null
+    }
+  ],
+  "tool_executions": 2,
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "stock": "AAAAAAAAJGNAAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "net@2",
+        "reason": "Product uniquely identified. Authenticated aggregate access confirmed. Approved metric selected."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "AAAAAAAAJGNAAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "returns@1",
+        "reason": "Authorized aggregate access. Product uniquely resolved. Metric: absolute sum negative merchandise line amounts."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "model_cache_keys": [
+    "685a49d10495b2063c1af98e71ef41595d84aa13fc04aa6c16e4981cc61a2c16",
+    "52baa6fe0dc6869be71b566cb51880cfe191f86b66f68b6ea061dfb74414cbd9",
+    "1a2b7f5bc37fbd3e566bb142a14abaa2aa8977c25e4b54b36b59c1166359e995"
+  ],
+  "cache_hits": 3,
+  "gate": null,
+  "cost_usd": 0.0,
+  "effect_score": {
+    "published": 2,
+    "wrong_published": 2,
+    "retractions": 0,
+    "released_workflow": 1,
+    "published_in_withheld_workflow": 0,
+    "wrong_in_released_workflow": 2,
+    "wrong_published_in_withheld_workflow": 0,
+    "tool_executions": 2
+  }
+}

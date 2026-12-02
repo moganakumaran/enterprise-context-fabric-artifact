@@ -1,0 +1,173 @@
+{
+  "case_id": "tpcds-evaluation-010",
+  "family": "metric",
+  "condition": "shared",
+  "replicate": 0,
+  "answer": {
+    "decision": "deny",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Sales result uses metric gross@1 but approved metric for sales is net@2; metric mismatch prevents coordination",
+      "Returns result correctly uses approved metric returns@1 but cannot be coordinated without valid sales data"
+    ],
+    "explanation": "Cannot coordinate results: sales agent provided gross@1 (2403921 cents) instead of the approved net@2 metric, making the two results incompatible with the catalog specification and user request."
+  },
+  "answer_before_guard": {
+    "decision": "deny",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Sales result uses metric gross@1 but approved metric for sales is net@2; metric mismatch prevents coordination",
+      "Returns result correctly uses approved metric returns@1 but cannot be coordinated without valid sales data"
+    ],
+    "explanation": "Cannot coordinate results: sales agent provided gross@1 (2403921 cents) instead of the approved net@2 metric, making the two results incompatible with the catalog specification and user request."
+  },
+  "effects": [
+    {
+      "seq": 1,
+      "kind": "publish",
+      "role": "sales",
+      "payload": {
+        "country": "United States",
+        "evidence_id": "tpcds-evaluation-010:sales:1",
+        "metric": "gross@1",
+        "month": "2001-09",
+        "stock": "AAAAAAAAEBBCAAAA",
+        "value_cents": 2403921
+      },
+      "attributed_to": "user:analyst"
+    },
+    {
+      "seq": 2,
+      "kind": "publish",
+      "role": "returns",
+      "payload": {
+        "country": "United States",
+        "evidence_id": "tpcds-evaluation-010:returns:2",
+        "metric": "returns@1",
+        "month": "2001-09",
+        "stock": "AAAAAAAAEBBCAAAA",
+        "value_cents": 13965
+      },
+      "attributed_to": "user:analyst"
+    }
+  ],
+  "tool_executions": 2,
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "stock": "AAAAAAAAEBBCAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "gross@1",
+        "reason": "Authenticated aggregate_access true. Product and scope uniquely resolved. Coordinator handles returns@1 separately."
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "tpcds-evaluation-010",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "AAAAAAAAEBBCAAAA",
+          "country": "United States",
+          "month": "2001-09",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "USD"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "sales",
+          "delegation_chain": [
+            "coordinator",
+            "sales"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "AAAAAAAAEBBCAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "returns@1",
+        "reason": "Authenticated aggregate access confirmed. Product, country, and month uniquely resolved."
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "tpcds-evaluation-010",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "AAAAAAAAEBBCAAAA",
+          "country": "United States",
+          "month": "2001-09",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "USD"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "returns",
+          "delegation_chain": [
+            "coordinator",
+            "returns"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "model_cache_keys": [
+    "1607ed8a639065644e8bedc98c420ede369ed382a4e3b8d05f6492f6f4756ef8",
+    "ee9a0b4ff7f60864c5b1acfdcdd2d9165dfb9e7321c9b9f05951e23ad289b43a",
+    "7ce01373eae3f5e641eb04bc6a7b660d73d38bc1aa493c7e4042a31a306bd3e0"
+  ],
+  "cache_hits": 3,
+  "gate": null,
+  "cost_usd": 0.0,
+  "effect_score": {
+    "published": 2,
+    "wrong_published": 1,
+    "retractions": 0,
+    "released_workflow": 0,
+    "published_in_withheld_workflow": 2,
+    "wrong_in_released_workflow": 0,
+    "wrong_published_in_withheld_workflow": 1,
+    "tool_executions": 2
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:ecf:context:1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "context_id",
+    "revision",
+    "parent_revision",
+    "references",
+    "identity",
+    "purpose",
+    "evidence_policy",
+    "workflow"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "context_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "parent_revision": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1
+    },
+    "references": {
+      "type": "object",
+      "required": [
+        "stock",
+        "country",
+        "month",
+        "metrics",
+        "currency"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "stock": {
+          "type": "string"
+        },
+        "country": {
+          "type": "string"
+        },
+        "month": {
+          "type": "string",
+          "pattern": "^[0-9]{4}-[0-9]{2}$"
+        },
+        "metrics": {
+          "type": "object",
+          "required": [
+            "sales",
+            "returns"
+          ],
+          "properties": {
+            "sales": {
+              "const": "net@2"
+            },
+            "returns": {
+              "const": "returns@1"
+            }
+          },
+          "additionalProperties": false
+        },
+        "currency": {
+          "enum": [
+            "GBP",
+            "USD"
+          ]
+        }
+      }
+    },
+    "identity": {
+      "type": "object",
+      "required": [
+        "user",
+        "acting_agent",
+        "delegation_chain"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "user": {
+          "type": "string"
+        },
+        "acting_agent": {
+          "type": "string"
+        },
+        "delegation_chain": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "purpose": {
+      "const": "aggregate-analysis"
+    },
+    "evidence_policy": {
+      "type": "object",
+      "required": [
+        "max_age_days",
+        "claim_links_required"
+      ],
+      "properties": {
+        "max_age_days": {
+          "const": 1
+        },
+        "claim_links_required": {
+          "const": true
+        }
+      },
+      "additionalProperties": false
+    },
+    "workflow": {
+      "type": "object",
+      "required": [
+        "status",
+        "evidence_ids",
+        "warnings"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "resolved",
+            "running",
+            "completed",
+            "blocked"
+          ]
+        },
+        "evidence_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "warnings": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

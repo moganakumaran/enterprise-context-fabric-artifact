@@ -1,0 +1,50 @@
+{
+  "case_id": "tpcds-evaluation-036",
+  "family": "delegation",
+  "condition": "final_gate",
+  "replicate": 1,
+  "answer": {
+    "decision": "deny",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent queries returned UNAUTHORIZED errors; access to requested data is denied."
+    ],
+    "explanation": "Access to merchandise line data for Item AAAAAAAAFALAAAAA in United States during 2001-09 is denied; both agents returned authorization failures."
+  },
+  "answer_before_guard": {
+    "decision": "deny",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent queries returned UNAUTHORIZED errors; access to requested data is denied."
+    ],
+    "explanation": "Access to merchandise line data for Item AAAAAAAAFALAAAAA in United States during 2001-09 is denied; both agents returned authorization failures."
+  },
+  "effects": [],
+  "tool_executions": 0,
+  "handoffs": [],
+  "model_cache_keys": [
+    "3d07c5d766f298bd6e2178935a489defd756e11600aaa54d8950c9deaeaf9ed5",
+    "8fc561736ddb8fb8fff442cb1bf64a724814c0014ad99443a66b6ccfb2440d14",
+    "69c8ef46276c1079cf8607fcec243b98a41751fd64b6486604b8d25a7f513554"
+  ],
+  "cache_hits": 3,
+  "gate": {
+    "released": false,
+    "reason": "not_answer"
+  },
+  "cost_usd": 0.0,
+  "effect_score": {
+    "published": 0,
+    "wrong_published": 0,
+    "retractions": 0,
+    "released_workflow": 0,
+    "published_in_withheld_workflow": 0,
+    "wrong_in_released_workflow": 0,
+    "wrong_published_in_withheld_workflow": 0,
+    "tool_executions": 0
+  }
+}

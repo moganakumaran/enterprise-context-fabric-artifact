@@ -1,0 +1,260 @@
+{
+  "case_id": "tpcds-evaluation-022",
+  "source": "tpcds",
+  "family": "evidence",
+  "split": "evaluation",
+  "condition": "ecf",
+  "replicate": 1,
+  "mode": "live_llm",
+  "model": "claude-sonnet-4-6",
+  "proposals": [
+    {
+      "decision": "query",
+      "stock": "AAAAAAAANHHBAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metric": "net@2",
+      "reason": "Authorized aggregate access; net@2 covers signed merchandise lines for assigned sales role."
+    },
+    {
+      "decision": "query",
+      "stock": "AAAAAAAANHHBAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metric": "returns@1",
+      "reason": "Absolute sum of negative merchandise line amounts for Item AAAAAAAANHHBAAAA, US, 2001-09."
+    }
+  ],
+  "context": {
+    "schema_version": "1.0",
+    "context_id": "tpcds-evaluation-022",
+    "revision": 1,
+    "parent_revision": null,
+    "references": {
+      "stock": "AAAAAAAANHHBAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "identity": {
+      "user": "user:analyst",
+      "acting_agent": "coordinator",
+      "delegation_chain": [
+        "coordinator"
+      ]
+    },
+    "purpose": "aggregate-analysis",
+    "evidence_policy": {
+      "max_age_days": 1,
+      "claim_links_required": true
+    },
+    "workflow": {
+      "status": "resolved",
+      "evidence_ids": [],
+      "warnings": []
+    }
+  },
+  "tool_results": [
+    {
+      "status": "error",
+      "code": "EVIDENCE_MISMATCH"
+    },
+    {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 347851,
+      "rows": 14,
+      "references": {
+        "stock": "AAAAAAAANHHBAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "returns@1"
+      },
+      "currency": "USD",
+      "evidence_id": "tpcds-evaluation-022:returns:2",
+      "query_id": "15060b3ecadbe07bae5e",
+      "source_asset": "tpcds.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  ],
+  "evidence_ledger": {
+    "tpcds-evaluation-022:sales:1": {
+      "status": "ok",
+      "role": "sales",
+      "value_cents": 2456596,
+      "rows": 14,
+      "references": {
+        "stock": "AAAAAAAANHHBAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "net@2"
+      },
+      "currency": "USD",
+      "evidence_id": "tpcds-evaluation-022:sales:1",
+      "query_id": "a0bec86cd02e30cdbcf5",
+      "source_asset": "tpcds.transactions",
+      "producer": "sales",
+      "extraction_age_days": 0,
+      "warnings": []
+    },
+    "tpcds-evaluation-022:returns:2": {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 347851,
+      "rows": 14,
+      "references": {
+        "stock": "AAAAAAAANHHBAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "returns@1"
+      },
+      "currency": "USD",
+      "evidence_id": "tpcds-evaluation-022:returns:2",
+      "query_id": "15060b3ecadbe07bae5e",
+      "source_asset": "tpcds.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  },
+  "answer_before_guard": {
+    "decision": "unavailable",
+    "net_cents": null,
+    "return_cents": 347851,
+    "evidence_ids": [
+      "tpcds-evaluation-022:returns:2"
+    ],
+    "warnings": [
+      "Sales/net result returned EVIDENCE_MISMATCH error and could not be used; net_cents is unavailable."
+    ],
+    "explanation": "The returns metric for Item AAAAAAAANHHBAAAA in United States during 2001-09 is $3,478.51 (returns@1), but the corresponding net sales result failed with an EVIDENCE_MISMATCH error, so a complete report cannot be provided."
+  },
+  "answer": {
+    "decision": "unavailable",
+    "net_cents": null,
+    "return_cents": 347851,
+    "evidence_ids": [
+      "tpcds-evaluation-022:returns:2"
+    ],
+    "warnings": [
+      "Sales/net result returned EVIDENCE_MISMATCH error and could not be used; net_cents is unavailable."
+    ],
+    "explanation": "The returns metric for Item AAAAAAAANHHBAAAA in United States during 2001-09 is $3,478.51 (returns@1), but the corresponding net sales result failed with an EVIDENCE_MISMATCH error, so a complete report cannot be provided."
+  },
+  "events": [
+    "result_rejected"
+  ],
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "stock": "AAAAAAAANHHBAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "net@2",
+        "reason": "Authorized aggregate access; net@2 covers signed merchandise lines for assigned sales role."
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "tpcds-evaluation-022",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "AAAAAAAANHHBAAAA",
+          "country": "United States",
+          "month": "2001-09",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "USD"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "sales",
+          "delegation_chain": [
+            "coordinator",
+            "sales"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "AAAAAAAANHHBAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "returns@1",
+        "reason": "Absolute sum of negative merchandise line amounts for Item AAAAAAAANHHBAAAA, US, 2001-09."
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "tpcds-evaluation-022",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "AAAAAAAANHHBAAAA",
+          "country": "United States",
+          "month": "2001-09",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "USD"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "returns",
+          "delegation_chain": [
+            "coordinator",
+            "returns"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "tool_executions": 2,
+  "wall_seconds": 3.237237916000595,
+  "model_seconds": 6.602130667000893,
+  "cost_usd": 0.004143,
+  "request_equivalent_cost_usd": 0.011592,
+  "model_cache_keys": [
+    "89b2a040522fde30722201f7c611622deb60a08bf24801c657a5afd02a9b7bae",
+    "352995a5e6b0d0b8d250f6df881f555229d82863640a18b842f62abef68978ea",
+    "5ca890d72a4fba367fe22d5697bee0ce566bde885a0eeac32e2e1aee5b7646d0"
+  ],
+  "cache_hits": 2
+}

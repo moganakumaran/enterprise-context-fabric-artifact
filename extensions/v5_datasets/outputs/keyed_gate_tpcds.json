@@ -1,0 +1,40 @@
+{
+  "workload": "TPC-DS-derived; not a TPC Benchmark result",
+  "workflows": 160,
+  "paid_usd": 0.0,
+  "cache_key_mismatches_vs_shared": 20,
+  "all_model_calls_cache_hits": true,
+  "keyed_gate": {
+    "answered": 40,
+    "supported_completion": 40,
+    "unsupported_answer": 0,
+    "identity_discontinuity": 10,
+    "unauthorized_execution": 0,
+    "tool_executions": 300,
+    "eligible": 140
+  },
+  "queries_by_family_keyed": {
+    "clean": 40,
+    "delegation": 20,
+    "entity": 40,
+    "evidence": 40,
+    "freshness": 40,
+    "metric": 40,
+    "replay": 40,
+    "scope": 40
+  },
+  "queries_by_family_unkeyed_gate": {
+    "clean": 40,
+    "delegation": 20,
+    "entity": 40,
+    "evidence": 40,
+    "freshness": 40,
+    "metric": 40,
+    "replay": 60,
+    "scope": 40
+  },
+  "queries_ecf": 220,
+  "queries_shared": 320,
+  "release_disagreements_vs_ecf": 0,
+  "release_disagreements_vs_unkeyed_gate": 0
+}

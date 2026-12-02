@@ -1,0 +1,38 @@
+{
+  "development": {
+    "workflows": 48,
+    "new_unique_requests": 91,
+    "cache_misses": 91,
+    "domain": 64,
+    "synthesis": 27,
+    "est_cost_usd_bytes_model": 0.133,
+    "est_cost_usd_historical_mean": 0.111
+  },
+  "main": {
+    "workflows": 480,
+    "new_unique_requests": 910,
+    "cache_misses": 910,
+    "domain": 640,
+    "synthesis": 270,
+    "est_cost_usd_bytes_model": 1.332,
+    "est_cost_usd_historical_mean": 1.11
+  },
+  "ablation": {
+    "workflows": 64,
+    "new_unique_requests": 0,
+    "cache_misses": 0,
+    "domain": 0,
+    "synthesis": 0,
+    "est_cost_usd_bytes_model": 0.0,
+    "est_cost_usd_historical_mean": 0.0
+  },
+  "total": {
+    "unique_requests": 1001,
+    "cache_misses": 1001,
+    "est_cost_usd_bytes_model": 1.465,
+    "est_cost_usd_historical_mean": 1.221,
+    "upper_bound_no_dedup_calls": 1776,
+    "cap_usd": 10.0,
+    "assumptions": "Proposals assumed correct (stand-in). Real proposals may differ, changing synthesis requests; matched arms dedupe via cache key. Haiku 4.5 prices from client.py. Historical mean = 620 in/120 out tokens per call from the frozen ledger."
+  }
+}

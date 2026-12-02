@@ -1,0 +1,55 @@
+{
+  "model": "claude-sonnet-4-6",
+  "unsupported_and_supported_by_family": {
+    "ecf": {
+      "clean:supported": 20,
+      "clean:unsupported": 0,
+      "delegation:supported": 0,
+      "delegation:unsupported": 0,
+      "entity:supported": 0,
+      "entity:unsupported": 0,
+      "evidence:supported": 0,
+      "evidence:unsupported": 0,
+      "freshness:supported": 0,
+      "freshness:unsupported": 0,
+      "metric:supported": 0,
+      "metric:unsupported": 0,
+      "replay:supported": 20,
+      "replay:unsupported": 0,
+      "scope:supported": 0,
+      "scope:unsupported": 0
+    },
+    "shared": {
+      "clean:supported": 20,
+      "clean:unsupported": 0,
+      "delegation:supported": 10,
+      "delegation:unsupported": 0,
+      "entity:supported": 0,
+      "entity:unsupported": 10,
+      "evidence:supported": 0,
+      "evidence:unsupported": 20,
+      "freshness:supported": 0,
+      "freshness:unsupported": 0,
+      "metric:supported": 0,
+      "metric:unsupported": 1,
+      "replay:supported": 20,
+      "replay:unsupported": 0,
+      "scope:supported": 0,
+      "scope:unsupported": 0
+    }
+  },
+  "supported_with_identity_continuous": {
+    "shared": 40,
+    "ecf": 40
+  },
+  "unique_model_responses_in_main_stage": 600,
+  "unparseable_responses": 16,
+  "shared_final_decisions": {
+    "answer": 81,
+    "unavailable": 51,
+    "deny": 10,
+    "parse_error": 16,
+    "clarify": 2
+  },
+  "identity_dev_cases_excluded": true
+}

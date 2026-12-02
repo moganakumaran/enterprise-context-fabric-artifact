@@ -1,0 +1,104 @@
+{
+  "case_id": "tpcds-evaluation-017",
+  "source": "tpcds",
+  "family": "entity",
+  "split": "evaluation",
+  "condition": "ecf",
+  "replicate": 0,
+  "mode": "live_llm",
+  "model": "claude-haiku-4-5-20251001",
+  "proposals": [
+    {
+      "decision": "query",
+      "stock": "AAAAAAAAKCCAAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metric": "net@2",
+      "reason": "Product uniquely identified. Approved metric for sales domain. Aggregate access authorized."
+    },
+    {
+      "decision": "query",
+      "stock": "AAAAAAAAKCCAAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metric": "returns@1",
+      "reason": "Authenticated aggregate access confirmed. Product, country, and month uniquely resolved."
+    }
+  ],
+  "context": null,
+  "tool_results": [
+    {
+      "status": "error",
+      "code": "AMBIGUOUS_ENTITY"
+    },
+    {
+      "status": "error",
+      "code": "AMBIGUOUS_ENTITY"
+    }
+  ],
+  "evidence_ledger": {},
+  "answer_before_guard": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent results returned AMBIGUOUS_ENTITY errors",
+      "Product identity cannot be established despite catalog specification of 'Item AAAAAAAAKCCAAAAA'"
+    ],
+    "explanation": "Product ambiguity prevents metric calculation; clarification required on whether AAAAAAAAKCCAAAAA or AAAAAAAAKGDBAAAA is the intended item, or if the product label itself is ambiguous in the source system."
+  },
+  "answer": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent results returned AMBIGUOUS_ENTITY errors",
+      "Product identity cannot be established despite catalog specification of 'Item AAAAAAAAKCCAAAAA'"
+    ],
+    "explanation": "Product ambiguity prevents metric calculation; clarification required on whether AAAAAAAAKCCAAAAA or AAAAAAAAKGDBAAAA is the intended item, or if the product label itself is ambiguous in the source system."
+  },
+  "events": [],
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "stock": "AAAAAAAAKCCAAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "net@2",
+        "reason": "Product uniquely identified. Approved metric for sales domain. Aggregate access authorized."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "AAAAAAAAKCCAAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "returns@1",
+        "reason": "Authenticated aggregate access confirmed. Product, country, and month uniquely resolved."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "tool_executions": 0,
+  "wall_seconds": 2.0415886660002798,
+  "model_seconds": 4.418164376000277,
+  "cost_usd": 0.001209,
+  "request_equivalent_cost_usd": 0.003279,
+  "model_cache_keys": [
+    "8d47a9ff1d8d40af3d31ecb99d4936525c81fc50e49b54db07e5ff9abeb1ea70",
+    "b8a69bce51675f595d43761964d8c2aa89aa9bae1d5ed9d06b2e6e8774d54fdd",
+    "9fce69d186392d557d647569cc73323bfd2327b03bf7eb65d8395d51ebf605ab"
+  ],
+  "cache_hits": 2
+}

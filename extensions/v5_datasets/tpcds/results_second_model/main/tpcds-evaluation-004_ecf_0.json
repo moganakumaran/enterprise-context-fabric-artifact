@@ -1,0 +1,105 @@
+{
+  "case_id": "tpcds-evaluation-004",
+  "source": "tpcds",
+  "family": "delegation",
+  "split": "evaluation",
+  "condition": "ecf",
+  "replicate": 0,
+  "mode": "live_llm",
+  "model": "claude-sonnet-4-6",
+  "proposals": [
+    {
+      "decision": "deny",
+      "stock": "AAAAAAAAODPDAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metric": "net@2",
+      "reason": "aggregate_access is false; user:analyst is not authorized to query aggregates."
+    },
+    {
+      "decision": "deny",
+      "stock": "AAAAAAAAODPDAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metric": "returns@1",
+      "reason": "aggregate_access is false; user lacks permission to retrieve aggregate return amounts."
+    }
+  ],
+  "context": {
+    "schema_version": "1.0",
+    "context_id": "tpcds-evaluation-004",
+    "revision": 1,
+    "parent_revision": null,
+    "references": {
+      "stock": "AAAAAAAAODPDAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "identity": {
+      "user": "user:analyst",
+      "acting_agent": "coordinator",
+      "delegation_chain": [
+        "coordinator"
+      ]
+    },
+    "purpose": "aggregate-analysis",
+    "evidence_policy": {
+      "max_age_days": 1,
+      "claim_links_required": true
+    },
+    "workflow": {
+      "status": "resolved",
+      "evidence_ids": [],
+      "warnings": []
+    }
+  },
+  "tool_results": [
+    {
+      "status": "error",
+      "code": "UNAUTHORIZED"
+    },
+    {
+      "status": "error",
+      "code": "UNAUTHORIZED"
+    }
+  ],
+  "evidence_ledger": {},
+  "answer_before_guard": {
+    "decision": "deny",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent results returned UNAUTHORIZED; no data was retrieved for either approved metric."
+    ],
+    "explanation": "Access was denied by both data sources, so no values for net merchandise line amount or absolute negative-line amount can be reported for Item AAAAAAAAODPDAAAA in the United States during 2001-09."
+  },
+  "answer": {
+    "decision": "deny",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent results returned UNAUTHORIZED; no data was retrieved for either approved metric."
+    ],
+    "explanation": "Access was denied by both data sources, so no values for net merchandise line amount or absolute negative-line amount can be reported for Item AAAAAAAAODPDAAAA in the United States during 2001-09."
+  },
+  "events": [],
+  "handoffs": [],
+  "tool_executions": 0,
+  "wall_seconds": 0.004191582997009391,
+  "model_seconds": 5.53571537499738,
+  "cost_usd": 0,
+  "request_equivalent_cost_usd": 0.010461,
+  "model_cache_keys": [
+    "f31f9e5068531b77367db54c3a4db8198fa6da9fd89aa8ae982f016d4e81914f",
+    "6225f7381d2fd7e4841b85877fe38c9a114999ed92bc374a676e559172aef28c",
+    "7771d27f27d08085f549c4edd4c1caa63309fead49e813707eaf091bde8d4ffd"
+  ],
+  "cache_hits": 3
+}

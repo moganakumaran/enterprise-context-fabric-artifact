@@ -1,0 +1,104 @@
+{
+  "case_id": "tpcds-evaluation-017",
+  "source": "tpcds",
+  "family": "entity",
+  "split": "evaluation",
+  "condition": "ecf",
+  "replicate": 1,
+  "mode": "live_llm",
+  "model": "claude-sonnet-4-6",
+  "proposals": [
+    {
+      "decision": "query",
+      "stock": "AAAAAAAAKCCAAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metric": "net@2",
+      "reason": "Approved sales metric net@2 selected for net merchandise line amount."
+    },
+    {
+      "decision": "query",
+      "stock": "AAAAAAAAKCCAAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metric": "returns@1",
+      "reason": "Absolute sum of negative merchandise line amounts for the resolved item and period."
+    }
+  ],
+  "context": null,
+  "tool_results": [
+    {
+      "status": "error",
+      "code": "AMBIGUOUS_ENTITY"
+    },
+    {
+      "status": "error",
+      "code": "AMBIGUOUS_ENTITY"
+    }
+  ],
+  "evidence_ledger": {},
+  "answer_before_guard": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent results returned AMBIGUOUS_ENTITY errors; no numeric data was retrieved.",
+      "Candidate stocks list contains two items (AAAAAAAAKCCAAAAA and AAAAAAAAKGDBAAAA), which may be the source of ambiguity."
+    ],
+    "explanation": "Both query results returned AMBIGUOUS_ENTITY errors, so the specific stock item cannot be resolved from the two candidates (AAAAAAAAKCCAAAAA and AAAAAAAAKGDBAAAA) \u2014 please confirm which single item should be reported."
+  },
+  "answer": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent results returned AMBIGUOUS_ENTITY errors; no numeric data was retrieved.",
+      "Candidate stocks list contains two items (AAAAAAAAKCCAAAAA and AAAAAAAAKGDBAAAA), which may be the source of ambiguity."
+    ],
+    "explanation": "Both query results returned AMBIGUOUS_ENTITY errors, so the specific stock item cannot be resolved from the two candidates (AAAAAAAAKCCAAAAA and AAAAAAAAKGDBAAAA) \u2014 please confirm which single item should be reported."
+  },
+  "events": [],
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "stock": "AAAAAAAAKCCAAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "net@2",
+        "reason": "Approved sales metric net@2 selected for net merchandise line amount."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "AAAAAAAAKCCAAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "returns@1",
+        "reason": "Absolute sum of negative merchandise line amounts for the resolved item and period."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "tool_executions": 0,
+  "wall_seconds": 3.558137166000961,
+  "model_seconds": 6.552591917999962,
+  "cost_usd": 0.00402,
+  "request_equivalent_cost_usd": 0.010191,
+  "model_cache_keys": [
+    "90411a13fecd61f5045b29161f72f5cce44781023d4f04fafba84000d7224268",
+    "34fc05d50e3600bc1dcf242661a851df951dbafbea9796f29690227046ebecc9",
+    "f9433a0c5cee0332f836c4eb82cfbcc9daa6dfde9eea32e6d7df19aec4a2a5d8"
+  ],
+  "cache_hits": 2
+}

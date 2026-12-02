@@ -1,0 +1,47 @@
+{
+  "workflows": 320,
+  "paid_usd": 0.0,
+  "cache_key_mismatches_vs_saved_shared": 40,
+  "keyed_gate": {
+    "answered": 80,
+    "supported_completion": 80,
+    "unsupported_answer": 0,
+    "identity_discontinuity": 20,
+    "unauthorized_execution": 0,
+    "tool_executions": 600,
+    "eligible": 280
+  },
+  "queries_by_family_keyed": {
+    "clean": 80,
+    "delegation": 40,
+    "entity": 80,
+    "evidence": 80,
+    "freshness": 80,
+    "metric": 80,
+    "replay": 80,
+    "scope": 80
+  },
+  "queries_by_family_ecf": {
+    "clean": 80,
+    "delegation": 20,
+    "entity": 20,
+    "evidence": 80,
+    "freshness": 80,
+    "metric": 40,
+    "replay": 80,
+    "scope": 40
+  },
+  "queries_by_family_shared_unkeyed": {
+    "clean": 80,
+    "delegation": 40,
+    "entity": 80,
+    "evidence": 80,
+    "freshness": 80,
+    "metric": 80,
+    "replay": 120,
+    "scope": 80
+  },
+  "queries_ecf": 440,
+  "queries_shared_unkeyed": 640,
+  "release_disagreements_vs_ecf": 0
+}

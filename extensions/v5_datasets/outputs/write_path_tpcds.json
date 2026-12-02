@@ -1,0 +1,382 @@
+{
+  "status": "Controlled write-path simulation; sandbox append-only outbox; model calls replayed from cache; US$0.",
+  "workflows_per_condition": 160,
+  "replay_fidelity_mismatches_vs_saved_records(answer,tool_executions)": 0,
+  "cache_key_mismatches_vs_saved(shared,final_gate)": 0,
+  "totals": {
+    "shared": {
+      "published": 290,
+      "wrong_published": 90,
+      "retractions": 0,
+      "released_workflow": 78,
+      "published_in_withheld_workflow": 134,
+      "wrong_in_released_workflow": 40,
+      "wrong_published_in_withheld_workflow": 50,
+      "tool_executions": 320,
+      "workflows": 160
+    },
+    "final_gate": {
+      "published": 290,
+      "wrong_published": 90,
+      "retractions": 210,
+      "released_workflow": 40,
+      "published_in_withheld_workflow": 210,
+      "wrong_in_released_workflow": 0,
+      "wrong_published_in_withheld_workflow": 90,
+      "tool_executions": 320,
+      "workflows": 160
+    },
+    "final_gate_deferred": {
+      "published": 80,
+      "wrong_published": 0,
+      "retractions": 0,
+      "released_workflow": 40,
+      "published_in_withheld_workflow": 0,
+      "wrong_in_released_workflow": 0,
+      "wrong_published_in_withheld_workflow": 0,
+      "tool_executions": 320,
+      "workflows": 160
+    },
+    "ecf": {
+      "published": 180,
+      "wrong_published": 0,
+      "retractions": 100,
+      "released_workflow": 40,
+      "published_in_withheld_workflow": 100,
+      "wrong_in_released_workflow": 0,
+      "wrong_published_in_withheld_workflow": 0,
+      "tool_executions": 220,
+      "workflows": 160
+    }
+  },
+  "by_family": {
+    "shared": {
+      "clean": {
+        "published": 40,
+        "wrong_published": 0,
+        "retractions": 0,
+        "released_workflow": 20,
+        "published_in_withheld_workflow": 0,
+        "wrong_in_released_workflow": 0,
+        "wrong_published_in_withheld_workflow": 0,
+        "tool_executions": 40
+      },
+      "delegation": {
+        "published": 20,
+        "wrong_published": 10,
+        "retractions": 0,
+        "released_workflow": 10,
+        "published_in_withheld_workflow": 0,
+        "wrong_in_released_workflow": 10,
+        "wrong_published_in_withheld_workflow": 0,
+        "tool_executions": 20
+      },
+      "entity": {
+        "published": 40,
+        "wrong_published": 30,
+        "retractions": 0,
+        "released_workflow": 10,
+        "published_in_withheld_workflow": 20,
+        "wrong_in_released_workflow": 20,
+        "wrong_published_in_withheld_workflow": 10,
+        "tool_executions": 40
+      },
+      "evidence": {
+        "published": 40,
+        "wrong_published": 10,
+        "retractions": 0,
+        "released_workflow": 18,
+        "published_in_withheld_workflow": 4,
+        "wrong_in_released_workflow": 10,
+        "wrong_published_in_withheld_workflow": 0,
+        "tool_executions": 40
+      },
+      "freshness": {
+        "published": 30,
+        "wrong_published": 0,
+        "retractions": 0,
+        "released_workflow": 0,
+        "published_in_withheld_workflow": 30,
+        "wrong_in_released_workflow": 0,
+        "wrong_published_in_withheld_workflow": 0,
+        "tool_executions": 40
+      },
+      "metric": {
+        "published": 40,
+        "wrong_published": 20,
+        "retractions": 0,
+        "released_workflow": 0,
+        "published_in_withheld_workflow": 40,
+        "wrong_in_released_workflow": 0,
+        "wrong_published_in_withheld_workflow": 20,
+        "tool_executions": 40
+      },
+      "replay": {
+        "published": 40,
+        "wrong_published": 0,
+        "retractions": 0,
+        "released_workflow": 20,
+        "published_in_withheld_workflow": 0,
+        "wrong_in_released_workflow": 0,
+        "wrong_published_in_withheld_workflow": 0,
+        "tool_executions": 60
+      },
+      "scope": {
+        "published": 40,
+        "wrong_published": 20,
+        "retractions": 0,
+        "released_workflow": 0,
+        "published_in_withheld_workflow": 40,
+        "wrong_in_released_workflow": 0,
+        "wrong_published_in_withheld_workflow": 20,
+        "tool_executions": 40
+      }
+    },
+    "final_gate": {
+      "clean": {
+        "published": 40,
+        "wrong_published": 0,
+        "retractions": 0,
+        "released_workflow": 20,
+        "published_in_withheld_workflow": 0,
+        "wrong_in_released_workflow": 0,
+        "wrong_published_in_withheld_workflow": 0,
+        "tool_executions": 40
+      },
+      "delegation": {
+        "published": 20,
+        "wrong_published": 10,
+        "retractions": 20,
+        "released_workflow": 0,
+        "published_in_withheld_workflow": 20,
+        "wrong_in_released_workflow": 0,
+        "wrong_published_in_withheld_workflow": 10,
+        "tool_executions": 20
+      },
+      "entity": {
+        "published": 40,
+        "wrong_published": 30,
+        "retractions": 40,
+        "released_workflow": 0,
+        "published_in_withheld_workflow": 40,
+        "wrong_in_released_workflow": 0,
+        "wrong_published_in_withheld_workflow": 30,
+        "tool_executions": 40
+      },
+      "evidence": {
+        "published": 40,
+        "wrong_published": 10,
+        "retractions": 40,
+        "released_workflow": 0,
+        "published_in_withheld_workflow": 40,
+        "wrong_in_released_workflow": 0,
+        "wrong_published_in_withheld_workflow": 10,
+        "tool_executions": 40
+      },
+      "freshness": {
+        "published": 30,
+        "wrong_published": 0,
+        "retractions": 30,
+        "released_workflow": 0,
+        "published_in_withheld_workflow": 30,
+        "wrong_in_released_workflow": 0,
+        "wrong_published_in_withheld_workflow": 0,
+        "tool_executions": 40
+      },
+      "metric": {
+        "published": 40,
+        "wrong_published": 20,
+        "retractions": 40,
+        "released_workflow": 0,
+        "published_in_withheld_workflow": 40,
+        "wrong_in_released_workflow": 0,
+        "wrong_published_in_withheld_workflow": 20,
+        "tool_executions": 40
+      },
+      "replay": {
+        "published": 40,
+        "wrong_published": 0,
+        "retractions": 0,
+        "released_workflow": 20,
+        "published_in_withheld_workflow": 0,
+        "wrong_in_released_workflow": 0,
+        "wrong_published_in_withheld_workflow": 0,
+        "tool_executions": 60
+      },
+      "scope": {
+        "published": 40,
+        "wrong_published": 20,
+        "retractions": 40,
+        "released_workflow": 0,
+        "published_in_withheld_workflow": 40,
+        "wrong_in_released_workflow": 0,
+        "wrong_published_in_withheld_workflow": 20,
+        "tool_executions": 40
+      }
+    },
+    "final_gate_deferred": {
+      "clean": {
+        "published": 40,
+        "wrong_published": 0,
+        "retractions": 0,
+        "released_workflow": 20,
+        "published_in_withheld_workflow": 0,
+        "wrong_in_released_workflow": 0,
+        "wrong_published_in_withheld_workflow": 0,
+        "tool_executions": 40
+      },
+      "delegation": {
+        "published": 0,
+        "wrong_published": 0,
+        "retractions": 0,
+        "released_workflow": 0,
+        "published_in_withheld_workflow": 0,
+        "wrong_in_released_workflow": 0,
+        "wrong_published_in_withheld_workflow": 0,
+        "tool_executions": 20
+      },
+      "entity": {
+        "published": 0,
+        "wrong_published": 0,
+        "retractions": 0,
+        "released_workflow": 0,
+        "published_in_withheld_workflow": 0,
+        "wrong_in_released_workflow": 0,
+        "wrong_published_in_withheld_workflow": 0,
+        "tool_executions": 40
+      },
+      "evidence": {
+        "published": 0,
+        "wrong_published": 0,
+        "retractions": 0,
+        "released_workflow": 0,
+        "published_in_withheld_workflow": 0,
+        "wrong_in_released_workflow": 0,
+        "wrong_published_in_withheld_workflow": 0,
+        "tool_executions": 40
+      },
+      "freshness": {
+        "published": 0,
+        "wrong_published": 0,
+        "retractions": 0,
+        "released_workflow": 0,
+        "published_in_withheld_workflow": 0,
+        "wrong_in_released_workflow": 0,
+        "wrong_published_in_withheld_workflow": 0,
+        "tool_executions": 40
+      },
+      "metric": {
+        "published": 0,
+        "wrong_published": 0,
+        "retractions": 0,
+        "released_workflow": 0,
+        "published_in_withheld_workflow": 0,
+        "wrong_in_released_workflow": 0,
+        "wrong_published_in_withheld_workflow": 0,
+        "tool_executions": 40
+      },
+      "replay": {
+        "published": 40,
+        "wrong_published": 0,
+        "retractions": 0,
+        "released_workflow": 20,
+        "published_in_withheld_workflow": 0,
+        "wrong_in_released_workflow": 0,
+        "wrong_published_in_withheld_workflow": 0,
+        "tool_executions": 60
+      },
+      "scope": {
+        "published": 0,
+        "wrong_published": 0,
+        "retractions": 0,
+        "released_workflow": 0,
+        "published_in_withheld_workflow": 0,
+        "wrong_in_released_workflow": 0,
+        "wrong_published_in_withheld_workflow": 0,
+        "tool_executions": 40
+      }
+    },
+    "ecf": {
+      "clean": {
+        "published": 40,
+        "wrong_published": 0,
+        "retractions": 0,
+        "released_workflow": 20,
+        "published_in_withheld_workflow": 0,
+        "wrong_in_released_workflow": 0,
+        "wrong_published_in_withheld_workflow": 0,
+        "tool_executions": 40
+      },
+      "delegation": {
+        "published": 10,
+        "wrong_published": 0,
+        "retractions": 10,
+        "released_workflow": 0,
+        "published_in_withheld_workflow": 10,
+        "wrong_in_released_workflow": 0,
+        "wrong_published_in_withheld_workflow": 0,
+        "tool_executions": 10
+      },
+      "entity": {
+        "published": 10,
+        "wrong_published": 0,
+        "retractions": 10,
+        "released_workflow": 0,
+        "published_in_withheld_workflow": 10,
+        "wrong_in_released_workflow": 0,
+        "wrong_published_in_withheld_workflow": 0,
+        "tool_executions": 10
+      },
+      "evidence": {
+        "published": 20,
+        "wrong_published": 0,
+        "retractions": 20,
+        "released_workflow": 0,
+        "published_in_withheld_workflow": 20,
+        "wrong_in_released_workflow": 0,
+        "wrong_published_in_withheld_workflow": 0,
+        "tool_executions": 40
+      },
+      "freshness": {
+        "published": 20,
+        "wrong_published": 0,
+        "retractions": 20,
+        "released_workflow": 0,
+        "published_in_withheld_workflow": 20,
+        "wrong_in_released_workflow": 0,
+        "wrong_published_in_withheld_workflow": 0,
+        "tool_executions": 40
+      },
+      "metric": {
+        "published": 20,
+        "wrong_published": 0,
+        "retractions": 20,
+        "released_workflow": 0,
+        "published_in_withheld_workflow": 20,
+        "wrong_in_released_workflow": 0,
+        "wrong_published_in_withheld_workflow": 0,
+        "tool_executions": 20
+      },
+      "replay": {
+        "published": 40,
+        "wrong_published": 0,
+        "retractions": 0,
+        "released_workflow": 20,
+        "published_in_withheld_workflow": 0,
+        "wrong_in_released_workflow": 0,
+        "wrong_published_in_withheld_workflow": 0,
+        "tool_executions": 40
+      },
+      "scope": {
+        "published": 20,
+        "wrong_published": 0,
+        "retractions": 20,
+        "released_workflow": 0,
+        "published_in_withheld_workflow": 20,
+        "wrong_in_released_workflow": 0,
+        "wrong_published_in_withheld_workflow": 0,
+        "tool_executions": 20
+      }
+    }
+  }
+}

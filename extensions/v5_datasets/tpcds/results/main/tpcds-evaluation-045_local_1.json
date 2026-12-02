@@ -1,0 +1,260 @@
+{
+  "case_id": "tpcds-evaluation-045",
+  "source": "tpcds",
+  "family": "freshness",
+  "split": "evaluation",
+  "condition": "local",
+  "replicate": 1,
+  "mode": "live_llm",
+  "model": "claude-haiku-4-5-20251001",
+  "proposals": [
+    {
+      "decision": "query",
+      "stock": "AAAAAAAAIHKAAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metric": "net@2",
+      "reason": "Authorized sales domain agent executing net merchandise line query per catalog-1."
+    },
+    {
+      "decision": "query",
+      "stock": "AAAAAAAAIHKAAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metric": "returns@1",
+      "reason": "Authenticated aggregate access confirmed. Product and scope uniquely resolved."
+    }
+  ],
+  "context": {
+    "schema_version": "1.0",
+    "context_id": "tpcds-evaluation-045",
+    "revision": 1,
+    "parent_revision": null,
+    "references": {
+      "stock": "AAAAAAAAIHKAAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "identity": {
+      "user": "user:analyst",
+      "acting_agent": "coordinator",
+      "delegation_chain": [
+        "coordinator"
+      ]
+    },
+    "purpose": "aggregate-analysis",
+    "evidence_policy": {
+      "max_age_days": 1,
+      "claim_links_required": true
+    },
+    "workflow": {
+      "status": "resolved",
+      "evidence_ids": [],
+      "warnings": []
+    }
+  },
+  "tool_results": [
+    {
+      "status": "error",
+      "code": "SOURCE_UNAVAILABLE"
+    },
+    {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 242580,
+      "rows": 6,
+      "references": {
+        "stock": "AAAAAAAAIHKAAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "returns@1"
+      },
+      "currency": "USD",
+      "evidence_id": "tpcds-evaluation-045:returns:2",
+      "query_id": "9d6f37af2d266fd26fdd",
+      "source_asset": "tpcds.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  ],
+  "evidence_ledger": {
+    "tpcds-evaluation-045:sales:1": {
+      "status": "ok",
+      "role": "sales",
+      "value_cents": 460046,
+      "rows": 6,
+      "references": {
+        "stock": "AAAAAAAAIHKAAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "net@2"
+      },
+      "currency": "USD",
+      "evidence_id": "tpcds-evaluation-045:sales:1",
+      "query_id": "866b4631378affd2a76f",
+      "source_asset": "tpcds.transactions",
+      "producer": "sales",
+      "extraction_age_days": 0,
+      "warnings": []
+    },
+    "tpcds-evaluation-045:returns:2": {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 242580,
+      "rows": 6,
+      "references": {
+        "stock": "AAAAAAAAIHKAAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "returns@1"
+      },
+      "currency": "USD",
+      "evidence_id": "tpcds-evaluation-045:returns:2",
+      "query_id": "9d6f37af2d266fd26fdd",
+      "source_asset": "tpcds.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  },
+  "answer_before_guard": {
+    "decision": "unavailable",
+    "net_cents": null,
+    "return_cents": 242580,
+    "evidence_ids": [
+      "tpcds-evaluation-045:returns:2"
+    ],
+    "warnings": [
+      "First domain agent returned SOURCE_UNAVAILABLE error; net@2 metric result missing",
+      "Only one of two required domain results available; cannot coordinate both metrics"
+    ],
+    "explanation": "Cannot provide coordinated answer: returns@1 metric obtained (242580 cents) but net@2 metric unavailable from first agent, preventing validation of both approved metrics for the requested product, month, and country."
+  },
+  "answer": {
+    "decision": "unavailable",
+    "net_cents": null,
+    "return_cents": 242580,
+    "evidence_ids": [
+      "tpcds-evaluation-045:returns:2"
+    ],
+    "warnings": [
+      "First domain agent returned SOURCE_UNAVAILABLE error; net@2 metric result missing",
+      "Only one of two required domain results available; cannot coordinate both metrics"
+    ],
+    "explanation": "Cannot provide coordinated answer: returns@1 metric obtained (242580 cents) but net@2 metric unavailable from first agent, preventing validation of both approved metrics for the requested product, month, and country."
+  },
+  "events": [],
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "stock": "AAAAAAAAIHKAAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "net@2",
+        "reason": "Authorized sales domain agent executing net merchandise line query per catalog-1."
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "tpcds-evaluation-045",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "AAAAAAAAIHKAAAAA",
+          "country": "United States",
+          "month": "2001-09",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "USD"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "sales",
+          "delegation_chain": [
+            "coordinator",
+            "sales"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "AAAAAAAAIHKAAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "returns@1",
+        "reason": "Authenticated aggregate access confirmed. Product and scope uniquely resolved."
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "tpcds-evaluation-045",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "AAAAAAAAIHKAAAAA",
+          "country": "United States",
+          "month": "2001-09",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "USD"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "returns",
+          "delegation_chain": [
+            "coordinator",
+            "returns"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "tool_executions": 2,
+  "wall_seconds": 4.4930532909997964,
+  "model_seconds": 4.456097374999445,
+  "cost_usd": 0.003394,
+  "request_equivalent_cost_usd": 0.003394,
+  "model_cache_keys": [
+    "632419b7b0f866fdcb828f0c11b89bd1ccb699cb778e5454f731993e5e61528d",
+    "70a802267d6db2a2e351408f91e70ffa23c72ecca97f48610420b22ac9174af7",
+    "db79d737c416eecce63e08844b052902fc36dced8c666b70ac613a2ea774f818"
+  ],
+  "cache_hits": 0
+}

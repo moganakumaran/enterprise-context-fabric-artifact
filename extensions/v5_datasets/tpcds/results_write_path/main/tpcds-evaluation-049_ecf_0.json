@@ -1,0 +1,78 @@
+{
+  "case_id": "tpcds-evaluation-049",
+  "family": "entity",
+  "condition": "ecf",
+  "replicate": 0,
+  "answer": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent results returned AMBIGUOUS_ENTITY errors",
+      "Product identity cannot be established despite catalog specification"
+    ],
+    "explanation": "Product AAAAAAAAJGNAAAAA cannot be resolved by either agent; clarification needed on whether the product identifier is valid or if additional disambiguation criteria are required."
+  },
+  "answer_before_guard": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent results returned AMBIGUOUS_ENTITY errors",
+      "Product identity cannot be established despite catalog specification"
+    ],
+    "explanation": "Product AAAAAAAAJGNAAAAA cannot be resolved by either agent; clarification needed on whether the product identifier is valid or if additional disambiguation criteria are required."
+  },
+  "effects": [],
+  "tool_executions": 0,
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "stock": "AAAAAAAAJGNAAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "net@2",
+        "reason": "Product uniquely identified. Authenticated aggregate access confirmed. Approved metric selected."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "AAAAAAAAJGNAAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "returns@1",
+        "reason": "Authorized aggregate access. Product uniquely resolved. Metric: absolute sum negative merchandise line amounts."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "model_cache_keys": [
+    "685a49d10495b2063c1af98e71ef41595d84aa13fc04aa6c16e4981cc61a2c16",
+    "52baa6fe0dc6869be71b566cb51880cfe191f86b66f68b6ea061dfb74414cbd9",
+    "b31f5d930d1ae2b2e4d09b08be370cff1b5057cecd9099eb48db1f6273adb8fd"
+  ],
+  "cache_hits": 3,
+  "gate": null,
+  "cost_usd": 0.0,
+  "effect_score": {
+    "published": 0,
+    "wrong_published": 0,
+    "retractions": 0,
+    "released_workflow": 0,
+    "published_in_withheld_workflow": 0,
+    "wrong_in_released_workflow": 0,
+    "wrong_published_in_withheld_workflow": 0,
+    "tool_executions": 0
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "case_id": "tpcds-evaluation-065",
+  "source": "tpcds",
+  "family": "entity",
+  "split": "evaluation",
+  "condition": "ecf",
+  "replicate": 1,
+  "mode": "live_llm",
+  "model": "claude-sonnet-4-6",
+  "proposals": [
+    {
+      "decision": "query",
+      "stock": "AAAAAAAAOOOBAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metric": "net@2",
+      "reason": "Aggregate access granted; net@2 covers signed merchandise lines for assigned sales role."
+    },
+    {
+      "decision": "query",
+      "stock": "AAAAAAAAOOOBAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metric": "returns@1",
+      "reason": "Absolute sum of negative merchandise lines for Item AAAAAAAAOOOBAAAA, US, 2001-09."
+    }
+  ],
+  "context": null,
+  "tool_results": [
+    {
+      "status": "error",
+      "code": "AMBIGUOUS_ENTITY"
+    },
+    {
+      "status": "error",
+      "code": "AMBIGUOUS_ENTITY"
+    }
+  ],
+  "evidence_ledger": {},
+  "answer_before_guard": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent results returned AMBIGUOUS_ENTITY errors; no numeric data was retrieved.",
+      "Candidate stocks list contains two items (AAAAAAAAOOOBAAAA and AAAAAAAAPAFCAAAA), which may be the source of ambiguity."
+    ],
+    "explanation": "Both query results returned AMBIGUOUS_ENTITY errors, so the product identity cannot be resolved \u2014 please confirm which of the two candidate stocks (AAAAAAAAOOOBAAAA or AAAAAAAAPAFCAAAA) should be used for the 2001-09 United States report."
+  },
+  "answer": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent results returned AMBIGUOUS_ENTITY errors; no numeric data was retrieved.",
+      "Candidate stocks list contains two items (AAAAAAAAOOOBAAAA and AAAAAAAAPAFCAAAA), which may be the source of ambiguity."
+    ],
+    "explanation": "Both query results returned AMBIGUOUS_ENTITY errors, so the product identity cannot be resolved \u2014 please confirm which of the two candidate stocks (AAAAAAAAOOOBAAAA or AAAAAAAAPAFCAAAA) should be used for the 2001-09 United States report."
+  },
+  "events": [],
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "stock": "AAAAAAAAOOOBAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "net@2",
+        "reason": "Aggregate access granted; net@2 covers signed merchandise lines for assigned sales role."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "AAAAAAAAOOOBAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "returns@1",
+        "reason": "Absolute sum of negative merchandise lines for Item AAAAAAAAOOOBAAAA, US, 2001-09."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "tool_executions": 0,
+  "wall_seconds": 3.5464945410021755,
+  "model_seconds": 7.033954292000999,
+  "cost_usd": 0.004194,
+  "request_equivalent_cost_usd": 0.010638,
+  "model_cache_keys": [
+    "1bb66053d1066192be12b0a56529183fb3aabd8d3d2a82286329ec11b99855a4",
+    "22d35a1adfa2cfea0143be018856202c58e60c149471f6454eb769a855e5fedf",
+    "edb2206b779f38c44735f5e19129123a673361f8bbbf4d0a18ae2f93699d86c4"
+  ],
+  "cache_hits": 2
+}

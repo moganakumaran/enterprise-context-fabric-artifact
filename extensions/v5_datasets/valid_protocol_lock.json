@@ -1,0 +1,38 @@
+{
+  "frozen_at": "2026-12-02T06:58:03.403933+00:00",
+  "sha256": {
+    "valid_runner.py": "37bee74206baaad2a4fd0e2931a02288d1120724fcf9baefdf1287ed461e0b42",
+    "gate_v5.py": "d428004bc48d0c25581f38d00139189b5fc615b1a9d994d67cb048e68ea2ca74",
+    "run_valid.py": "fff827e2045078828403b7c456f9f327407102117004bf20c40a1bf017497cc6",
+    "tpcds/data/valid_cases.json": "0159532dc55758be08520ac04c52de60eab4dee38a629e450311d2153262ccd2",
+    "tpcds/data/valid_oracle.json": "0466097b41b1e4274e8edd87fac4a28f7e7c44ceda354bae1bd43e0ba5fc2197",
+    "tpcds/data/transactions.sqlite": "161b143059bca9b9cb925eb226362cdf33058a1a4d751041e636a210da8ff1a9",
+    "tpcds/protocol_lock.json": "a6691530faebfc1923196a8caaf31ea35ff8b8f4933bdacdd9bbcaccd4386f43",
+    "tpcds/agents.py": "1509c30b40036dea53eccf78292d4630ec68c72333f48d4fdfe351b75185f288",
+    "tpcds/runtime.py": "8048be2b9fd05e0dafa0b6accc2f1e5667c98e16876441affb4e27ce8e2abe4c",
+    "tpcds/contracts.py": "8430aa884684d79b8aa3dfe13136a257f0e5887ffe79cec7eb2a7f3ab85c5617",
+    "tpcds/evaluate.py": "f81b0bea8b684729ba9cb61a42d41cdb8134ce4744fa522090fbb8f1b2c72d39",
+    "tpcds/client.py": "83f174a1905941c3b01e33bcb69224a17ba622ef50826fcb3868391e448b75cd",
+    "../v4_placement/final_gate.py": "9da5ccf778f865793dd936806caa888578689c0c7ae94b7187f225fb68597c04",
+    "../v4_placement/analysis.py": "f052de9dd249a25e1816dae8044802047d64a8adb576fdb4c4fd2f1f1f520d08"
+  },
+  "primary_model": "claude-haiku-4-5-20251001",
+  "temperature": 0.3,
+  "evaluation": {
+    "cases": 128,
+    "live_conditions": [
+      "shared",
+      "ecf"
+    ],
+    "replayed_conditions": [
+      "final_gate_v4",
+      "final_gate_v5"
+    ],
+    "repetitions": 2
+  },
+  "endpoints": "false rejection = eligible request not answered; unsupported = answered but not supported completion; Wilson 95% intervals per condition and type",
+  "development_rule": "24 development cases were used for debugging; they are excluded from every reported rate",
+  "rebind_gate_note": "final_gate_v4 re-resolves from the catalog only and was expected to reject a legitimate rebind (code reading before any run); final_gate_v5 is the rebind-aware variant. Both are reported.",
+  "budget_usd": 10,
+  "evaluation_type": "Held-out valid-request set; development tests are not held-out evidence."
+}

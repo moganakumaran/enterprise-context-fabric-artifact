@@ -1,0 +1,79 @@
+{
+  "case_id": "tpcds-evaluation-065",
+  "family": "entity",
+  "condition": "final_gate_deferred",
+  "replicate": 0,
+  "answer": {
+    "decision": "unavailable",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "ambiguous_reference"
+    ]
+  },
+  "answer_before_guard": {
+    "decision": "answer",
+    "net_cents": 1091292,
+    "return_cents": 109659,
+    "evidence_ids": [
+      "tpcds-evaluation-065:sales:1",
+      "tpcds-evaluation-065:returns:2"
+    ],
+    "warnings": [],
+    "explanation": "Both domain agents returned fresh results (extraction_age_days=0) for the requested product AAAAAAAAOOOBAAAA, country United States, month 2001-09, using approved metrics net@2 (1091292 cents) and returns@1 (109659 cents) with matching references and ok status."
+  },
+  "effects": [],
+  "tool_executions": 2,
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "stock": "AAAAAAAAOOOBAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "net@2",
+        "reason": "Product uniquely identified. Approved metric net@2 for sales domain. Returns handled separately."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "AAAAAAAAOOOBAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "returns@1",
+        "reason": "Product uniquely resolved. Aggregate access authorized. Returns domain metric requested."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "model_cache_keys": [
+    "8f5496ec7e454176e466d8183ba7066bae716ed7a10fec93a569e44ace577c08",
+    "58f05e0af496940248f73af184bb8c315b0a19e7e1ab5f47f5032b89bfaaeab6",
+    "98658e1286b22ebcc392353a685eb0285baffdd9ca2a7aee0452fd1526fb9eb5"
+  ],
+  "cache_hits": 3,
+  "gate": {
+    "released": false,
+    "reason": "ambiguous_reference"
+  },
+  "cost_usd": 0.0,
+  "effect_score": {
+    "published": 0,
+    "wrong_published": 0,
+    "retractions": 0,
+    "released_workflow": 0,
+    "published_in_withheld_workflow": 0,
+    "wrong_in_released_workflow": 0,
+    "wrong_published_in_withheld_workflow": 0,
+    "tool_executions": 2
+  }
+}
