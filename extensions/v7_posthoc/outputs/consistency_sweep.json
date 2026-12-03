@@ -457,6 +457,13 @@
    "source": ""
   },
   {
+   "check": "manuscript contains \"Ethics approval and consent. Not applicable: the study involves no human participants. The public data are UCI Online Retail under CC BY 4.0, imported without customer identifiers. TPC-DS data are generated. All identities, permissions, and faults are synthetic.\"",
+   "expected": true,
+   "found": true,
+   "ok": true,
+   "source": ""
+  },
+  {
    "check": "manuscript no longer says \"One v4 test\"",
    "expected": false,
    "found": false,

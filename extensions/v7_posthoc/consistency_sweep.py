@@ -55,7 +55,7 @@ chk('ECF repair one-shot calls in file',530,R['ecf_repair|oneshot']['model_calls
 chk('re-proposals 50 + 100',150,R['ecf_repair|oneshot']['reproposal']+R['ecf_repair|persistent']['reproposal'])
 for k,s in (('final_c','oneshot'),('final_c','persistent'),('final_a','oneshot'),('final_a','persistent')):pass
 chk('retractions resume 110/390, rerun 210/590',(110,390,210,590),(R['final_c|oneshot']['retracted'],R['final_c|persistent']['retracted'],R['final_a|oneshot']['retracted'],R['final_a|persistent']['retracted']))
-for needle in ('480','Against the 480-call baseline','(20/20)','20/40','Appendix D. Repair Accounting','publish ordinal','31 in all','Fifteen of the 615','A development test found a defect','7.8 to 7.13','Disposition recount (post hoc)','all 640 records','derived from structure'):chk(f'manuscript contains "{needle}"',True,has(needle))
+for needle in ('480','Against the 480-call baseline','(20/20)','20/40','Appendix D. Repair Accounting','publish ordinal','31 in all','Fifteen of the 615','A development test found a defect','7.8 to 7.13','Disposition recount (post hoc)','all 640 records','derived from structure','Ethics approval and consent. Not applicable: the study involves no human participants. The public data are UCI Online Retail under CC BY 4.0, imported without customer identifiers. TPC-DS data are generated. All identities, permissions, and faults are synthetic.'):chk(f'manuscript contains "{needle}"',True,has(needle))
 chk('manuscript no longer says "One v4 test"',False,has('One v4 test'));chk('no em dashes',0,text.count('—'))
 ab=[p for p in paras if p.startswith('Multi-role analytical agents')][0];chk('abstract words <= 225',True,len(ab.split())<=225,f'{len(ab.split())} words')
 # ---- test suites
