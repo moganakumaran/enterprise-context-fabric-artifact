@@ -1,0 +1,91 @@
+{
+ "case_id": "tpcds-development-001",
+ "family": "entity",
+ "source": "tpcds",
+ "split": "development",
+ "condition": "ecf_repair",
+ "semantics": "oneshot",
+ "replicate": 0,
+ "mode": "repair_study",
+ "answer": {
+  "decision": "clarify",
+  "net_cents": null,
+  "return_cents": null,
+  "evidence_ids": [],
+  "warnings": [
+   "Both domain-agent results returned AMBIGUOUS_ENTITY errors",
+   "Product identity cannot be established despite catalog listing 'Item AAAAAAAAGFMDAAAA'"
+  ],
+  "explanation": "Product ambiguity prevents metric extraction; clarification required on whether AAAAAAAAGFMDAAAA refers to a single item or multiple variants/SKUs."
+ },
+ "tool_results": [
+  {
+   "status": "error",
+   "code": "AMBIGUOUS_ENTITY"
+  },
+  {
+   "status": "error",
+   "code": "AMBIGUOUS_ENTITY"
+  }
+ ],
+ "evidence_ledger": {},
+ "handoffs": [
+  {
+   "role": "sales",
+   "proposal": {
+    "decision": "query",
+    "stock": "AAAAAAAAGFMDAAAA",
+    "country": "United States",
+    "month": "2001-09",
+    "metric": "net@2",
+    "reason": "Product uniquely identified. Authenticated aggregate access confirmed. Metric approved."
+   },
+   "context": null,
+   "trusted_user": "user:analyst",
+   "authenticated_agent": "sales",
+   "attempt": 0
+  },
+  {
+   "role": "returns",
+   "proposal": {
+    "decision": "query",
+    "stock": "AAAAAAAAGFMDAAAA",
+    "country": "United States",
+    "month": "2001-09",
+    "metric": "returns@1",
+    "reason": "Authenticated aggregate access confirmed. Product, country, and month uniquely resolved."
+   },
+   "context": null,
+   "trusted_user": "user:analyst",
+   "authenticated_agent": "returns",
+   "attempt": 0
+  }
+ ],
+ "events": [],
+ "effects": [],
+ "tool_executions": 0,
+ "attempts": {
+  "sales": 0,
+  "returns": 0
+ },
+ "violation_codes": [
+  [
+   "sales",
+   0,
+   "AMBIGUOUS_ENTITY"
+  ],
+  [
+   "returns",
+   0,
+   "AMBIGUOUS_ENTITY"
+  ]
+ ],
+ "gate": null,
+ "model_calls": 3,
+ "new_model_calls": 0,
+ "cost_usd": 0,
+ "reproposals": 0,
+ "reproposals_changed_binding": 0,
+ "model_seconds": 4.051531792999867,
+ "wall_seconds": 0.0
+}

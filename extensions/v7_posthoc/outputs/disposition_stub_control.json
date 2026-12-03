@@ -1,0 +1,16 @@
+{
+ "shared": {
+  "records": 320,
+  "stub_equals_direct_apply_gate": 320,
+  "direct": 40,
+  "stub": 40,
+  "n": 40
+ },
+ "local": {
+  "records": 320,
+  "stub_equals_direct_apply_gate": 320,
+  "direct": 40,
+  "stub": 40,
+  "n": 40
+ }
+}

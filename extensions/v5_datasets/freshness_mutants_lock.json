@@ -1,0 +1,23 @@
+{
+  "frozen_at": "2026-12-03T01:22:25.639159+00:00",
+  "sha256": {
+    "freshness_mutants.py": "c684a6b5298e34352eed19fef9a293932c0147d1dcb23ba00a5f48a188425032",
+    "run_ablation.py": "ecd8c47d8293d9b5e98825263aee6c803e9a8d76f39c07bec7699979587ca148",
+    "ablation_gate.py": "18d4c21fffa35fd627f4649e8beffb65bfd703d026c8599646f28d9ab10df1e8",
+    "gate_v5.py": "d428004bc48d0c25581f38d00139189b5fc615b1a9d994d67cb048e68ea2ca74",
+    "tpcds/contracts.py": "8430aa884684d79b8aa3dfe13136a257f0e5887ffe79cec7eb2a7f3ab85c5617",
+    "ablation_protocol_lock.json": "b0bbb6d70cea31d9a27374f20161e0f079ab7c07974d8e55a071403955539b51"
+  },
+  "mutants": 240,
+  "prediction_released": {
+    "none": 0,
+    "E5|open": 240,
+    "E3+E5|open": 240,
+    "E3|open": 0,
+    "E0|open": 0,
+    "E1|open": 0,
+    "E2|open": 0,
+    "closed_all": 0
+  },
+  "cost_usd": 0
+}

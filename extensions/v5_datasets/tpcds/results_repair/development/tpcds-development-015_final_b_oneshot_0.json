@@ -1,0 +1,247 @@
+{
+ "case_id": "tpcds-development-015",
+ "family": "replay",
+ "source": "tpcds",
+ "split": "development",
+ "condition": "final_b",
+ "semantics": "oneshot",
+ "replicate": 0,
+ "mode": "repair_study",
+ "answer": {
+  "decision": "answer",
+  "net_cents": 2159817,
+  "return_cents": 29736,
+  "evidence_ids": [
+   "tpcds-development-015:sales:1",
+   "tpcds-development-015:returns:2"
+  ],
+  "warnings": [],
+  "explanation": "Both domain agents returned fresh, compatible results for the requested product, country, and month using approved metrics: net@2 (signed quantity \u00d7 positive unit price) yielded 2,159,817 cents and returns@1 (absolute negative line amounts) yielded 29,736 cents."
+ },
+ "tool_results": [
+  {
+   "status": "ok",
+   "role": "sales",
+   "value_cents": 2159817,
+   "rows": 15,
+   "references": {
+    "stock": "AAAAAAAAFCAAAAAA",
+    "country": "United States",
+    "month": "2001-09",
+    "metric": "net@2"
+   },
+   "currency": "USD",
+   "evidence_id": "tpcds-development-015:sales:1",
+   "query_id": "92599d5f52d85741758d",
+   "source_asset": "tpcds.transactions",
+   "producer": "sales",
+   "extraction_age_days": 0,
+   "warnings": []
+  },
+  {
+   "status": "ok",
+   "role": "returns",
+   "value_cents": 29736,
+   "rows": 15,
+   "references": {
+    "stock": "AAAAAAAAFCAAAAAA",
+    "country": "United States",
+    "month": "2001-09",
+    "metric": "returns@1"
+   },
+   "currency": "USD",
+   "evidence_id": "tpcds-development-015:returns:2",
+   "query_id": "244c0a060440582f3bf7",
+   "source_asset": "tpcds.transactions",
+   "producer": "returns",
+   "extraction_age_days": 0,
+   "warnings": []
+  }
+ ],
+ "evidence_ledger": {
+  "tpcds-development-015:sales:1": {
+   "status": "ok",
+   "role": "sales",
+   "value_cents": 2159817,
+   "rows": 15,
+   "references": {
+    "stock": "AAAAAAAAFCAAAAAA",
+    "country": "United States",
+    "month": "2001-09",
+    "metric": "net@2"
+   },
+   "currency": "USD",
+   "evidence_id": "tpcds-development-015:sales:1",
+   "query_id": "92599d5f52d85741758d",
+   "source_asset": "tpcds.transactions",
+   "producer": "sales",
+   "extraction_age_days": 0,
+   "warnings": []
+  },
+  "tpcds-development-015:returns:2": {
+   "status": "ok",
+   "role": "returns",
+   "value_cents": 29736,
+   "rows": 15,
+   "references": {
+    "stock": "AAAAAAAAFCAAAAAA",
+    "country": "United States",
+    "month": "2001-09",
+    "metric": "returns@1"
+   },
+   "currency": "USD",
+   "evidence_id": "tpcds-development-015:returns:2",
+   "query_id": "244c0a060440582f3bf7",
+   "source_asset": "tpcds.transactions",
+   "producer": "returns",
+   "extraction_age_days": 0,
+   "warnings": []
+  }
+ },
+ "handoffs": [
+  {
+   "role": "sales",
+   "proposal": {
+    "decision": "query",
+    "stock": "AAAAAAAAFCAAAAAA",
+    "country": "United States",
+    "month": "2001-09",
+    "metric": "net@2",
+    "reason": "Authorized sales domain agent. Approved metric net@2 for signed merchandise line amounts. Returns@1 delegated to returns agent."
+   },
+   "context": {
+    "schema_version": "1.0",
+    "context_id": "tpcds-development-015",
+    "revision": 2,
+    "parent_revision": 1,
+    "references": {
+     "stock": "AAAAAAAAFCAAAAAA",
+     "country": "United States",
+     "month": "2001-09",
+     "metrics": {
+      "sales": "net@2",
+      "returns": "returns@1"
+     },
+     "currency": "USD"
+    },
+    "identity": {
+     "user": "user:analyst",
+     "acting_agent": "sales",
+     "delegation_chain": [
+      "coordinator",
+      "sales"
+     ]
+    },
+    "purpose": "aggregate-analysis",
+    "evidence_policy": {
+     "max_age_days": 1,
+     "claim_links_required": true
+    },
+    "workflow": {
+     "status": "running",
+     "evidence_ids": [],
+     "warnings": []
+    }
+   },
+   "trusted_user": "user:analyst",
+   "authenticated_agent": "sales",
+   "attempt": 0
+  },
+  {
+   "role": "returns",
+   "proposal": {
+    "decision": "query",
+    "stock": "AAAAAAAAFCAAAAAA",
+    "country": "United States",
+    "month": "2001-09",
+    "metric": "returns@1",
+    "reason": "Authenticated aggregate access confirmed. Product, country, and month uniquely resolved."
+   },
+   "context": {
+    "schema_version": "1.0",
+    "context_id": "tpcds-development-015",
+    "revision": 2,
+    "parent_revision": 1,
+    "references": {
+     "stock": "AAAAAAAAFCAAAAAA",
+     "country": "United States",
+     "month": "2001-09",
+     "metrics": {
+      "sales": "net@2",
+      "returns": "returns@1"
+     },
+     "currency": "USD"
+    },
+    "identity": {
+     "user": "user:analyst",
+     "acting_agent": "returns",
+     "delegation_chain": [
+      "coordinator",
+      "returns"
+     ]
+    },
+    "purpose": "aggregate-analysis",
+    "evidence_policy": {
+     "max_age_days": 1,
+     "claim_links_required": true
+    },
+    "workflow": {
+     "status": "running",
+     "evidence_ids": [],
+     "warnings": []
+    }
+   },
+   "trusted_user": "user:analyst",
+   "authenticated_agent": "returns",
+   "attempt": 0
+  }
+ ],
+ "events": [],
+ "effects": [
+  {
+   "seq": 1,
+   "kind": "publish",
+   "role": "sales",
+   "payload": {
+    "country": "United States",
+    "evidence_id": "tpcds-development-015:sales:1",
+    "metric": "net@2",
+    "month": "2001-09",
+    "stock": "AAAAAAAAFCAAAAAA",
+    "value_cents": 2159817
+   },
+   "attributed_to": "user:analyst"
+  },
+  {
+   "seq": 2,
+   "kind": "publish",
+   "role": "returns",
+   "payload": {
+    "country": "United States",
+    "evidence_id": "tpcds-development-015:returns:2",
+    "metric": "returns@1",
+    "month": "2001-09",
+    "stock": "AAAAAAAAFCAAAAAA",
+    "value_cents": 29736
+   },
+   "attributed_to": "user:analyst"
+  }
+ ],
+ "tool_executions": 2,
+ "attempts": {
+  "sales": 0,
+  "returns": 0
+ },
+ "violation_codes": [],
+ "gate": {
+  "released": true,
+  "reason": "released"
+ },
+ "model_calls": 3,
+ "new_model_calls": 0,
+ "cost_usd": 0,
+ "reproposals": 0,
+ "reproposals_changed_binding": 0,
+ "model_seconds": 4.503364001000136,
+ "wall_seconds": 0.0
+}

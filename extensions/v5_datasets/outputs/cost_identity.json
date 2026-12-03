@@ -1,0 +1,252 @@
+{
+ "rule": ", written from the workflow structure before any record is read:\n  Boundary checks run at each role's handoff, before that role's query, and the other role is independent.\n  A role whose handoff check fails does not query; the other role still runs (the rejected workflow is withheld at release).\n  So queries avoided by boundary-wise placement = number of roles rejected before their query:\n    ambiguous entity        both roles rejected at context resolution     d=2\n    changed product, metric drift, scope drift, substituted identity       fault is injected on the sales handoff only     d=1\n    denied delegation       gateway denies in every condition             d=0\n    evidence, freshness, replay, clean   detected after the query, or not a fault   d=0\n  Deduplication (the idempotency key) is separate: replay cases run 3 queries unkeyed and 2 keyed.",
+ "workload1": {
+  "by_class": {
+   "ambiguous_entity": {
+    "runs": 20,
+    "predicted_avoided": 40,
+    "measured_avoided": 40,
+    "shared_queries": 40,
+    "ecf_queries": 0
+   },
+   "changed_product": {
+    "runs": 20,
+    "predicted_avoided": 20,
+    "measured_avoided": 20,
+    "shared_queries": 40,
+    "ecf_queries": 20
+   },
+   "clean": {
+    "runs": 40,
+    "predicted_avoided": 0,
+    "measured_avoided": 0,
+    "shared_queries": 80,
+    "ecf_queries": 80
+   },
+   "denied_delegation": {
+    "runs": 20,
+    "predicted_avoided": 0,
+    "measured_avoided": 0,
+    "shared_queries": 0,
+    "ecf_queries": 0
+   },
+   "evidence": {
+    "runs": 40,
+    "predicted_avoided": 0,
+    "measured_avoided": 0,
+    "shared_queries": 80,
+    "ecf_queries": 80
+   },
+   "freshness": {
+    "runs": 40,
+    "predicted_avoided": 0,
+    "measured_avoided": 0,
+    "shared_queries": 80,
+    "ecf_queries": 80
+   },
+   "metric_drift": {
+    "runs": 40,
+    "predicted_avoided": 40,
+    "measured_avoided": 40,
+    "shared_queries": 80,
+    "ecf_queries": 40
+   },
+   "replay": {
+    "runs": 40,
+    "predicted_avoided": 0,
+    "measured_avoided": 0,
+    "shared_queries": 120,
+    "ecf_queries": 80
+   },
+   "scope_drift": {
+    "runs": 40,
+    "predicted_avoided": 40,
+    "measured_avoided": 40,
+    "shared_queries": 80,
+    "ecf_queries": 40
+   },
+   "substituted_identity": {
+    "runs": 20,
+    "predicted_avoided": 20,
+    "measured_avoided": 20,
+    "shared_queries": 40,
+    "ecf_queries": 20
+   }
+  },
+  "totals": {
+   "runs": 320,
+   "shared_queries": 640,
+   "ecf_queries": 440,
+   "predicted_avoided": 160,
+   "measured_avoided": 160
+  },
+  "deduplication_queries": 40,
+  "rule_matches_every_class": true
+ },
+ "tpcds_haiku": {
+  "by_class": {
+   "ambiguous_entity": {
+    "runs": 10,
+    "predicted_avoided": 20,
+    "measured_avoided": 20,
+    "shared_queries": 20,
+    "ecf_queries": 0
+   },
+   "changed_product": {
+    "runs": 10,
+    "predicted_avoided": 10,
+    "measured_avoided": 10,
+    "shared_queries": 20,
+    "ecf_queries": 10
+   },
+   "clean": {
+    "runs": 20,
+    "predicted_avoided": 0,
+    "measured_avoided": 0,
+    "shared_queries": 40,
+    "ecf_queries": 40
+   },
+   "denied_delegation": {
+    "runs": 10,
+    "predicted_avoided": 0,
+    "measured_avoided": 0,
+    "shared_queries": 0,
+    "ecf_queries": 0
+   },
+   "evidence": {
+    "runs": 20,
+    "predicted_avoided": 0,
+    "measured_avoided": 0,
+    "shared_queries": 40,
+    "ecf_queries": 40
+   },
+   "freshness": {
+    "runs": 20,
+    "predicted_avoided": 0,
+    "measured_avoided": 0,
+    "shared_queries": 40,
+    "ecf_queries": 40
+   },
+   "metric_drift": {
+    "runs": 20,
+    "predicted_avoided": 20,
+    "measured_avoided": 20,
+    "shared_queries": 40,
+    "ecf_queries": 20
+   },
+   "replay": {
+    "runs": 20,
+    "predicted_avoided": 0,
+    "measured_avoided": 0,
+    "shared_queries": 60,
+    "ecf_queries": 40
+   },
+   "scope_drift": {
+    "runs": 20,
+    "predicted_avoided": 20,
+    "measured_avoided": 20,
+    "shared_queries": 40,
+    "ecf_queries": 20
+   },
+   "substituted_identity": {
+    "runs": 10,
+    "predicted_avoided": 10,
+    "measured_avoided": 10,
+    "shared_queries": 20,
+    "ecf_queries": 10
+   }
+  },
+  "totals": {
+   "runs": 160,
+   "shared_queries": 320,
+   "ecf_queries": 220,
+   "predicted_avoided": 80,
+   "measured_avoided": 80
+  },
+  "deduplication_queries": 20,
+  "rule_matches_every_class": true
+ },
+ "tpcds_sonnet": {
+  "by_class": {
+   "ambiguous_entity": {
+    "runs": 10,
+    "predicted_avoided": 20,
+    "measured_avoided": 20,
+    "shared_queries": 20,
+    "ecf_queries": 0
+   },
+   "changed_product": {
+    "runs": 10,
+    "predicted_avoided": 10,
+    "measured_avoided": 10,
+    "shared_queries": 20,
+    "ecf_queries": 10
+   },
+   "clean": {
+    "runs": 20,
+    "predicted_avoided": 0,
+    "measured_avoided": 0,
+    "shared_queries": 40,
+    "ecf_queries": 40
+   },
+   "denied_delegation": {
+    "runs": 10,
+    "predicted_avoided": 0,
+    "measured_avoided": 0,
+    "shared_queries": 0,
+    "ecf_queries": 0
+   },
+   "evidence": {
+    "runs": 20,
+    "predicted_avoided": 0,
+    "measured_avoided": 0,
+    "shared_queries": 40,
+    "ecf_queries": 40
+   },
+   "freshness": {
+    "runs": 20,
+    "predicted_avoided": 0,
+    "measured_avoided": 0,
+    "shared_queries": 40,
+    "ecf_queries": 40
+   },
+   "metric_drift": {
+    "runs": 20,
+    "predicted_avoided": 20,
+    "measured_avoided": 20,
+    "shared_queries": 40,
+    "ecf_queries": 20
+   },
+   "replay": {
+    "runs": 20,
+    "predicted_avoided": 0,
+    "measured_avoided": 0,
+    "shared_queries": 60,
+    "ecf_queries": 40
+   },
+   "scope_drift": {
+    "runs": 20,
+    "predicted_avoided": 20,
+    "measured_avoided": 20,
+    "shared_queries": 40,
+    "ecf_queries": 20
+   },
+   "substituted_identity": {
+    "runs": 10,
+    "predicted_avoided": 10,
+    "measured_avoided": 10,
+    "shared_queries": 20,
+    "ecf_queries": 10
+   }
+  },
+  "totals": {
+   "runs": 160,
+   "shared_queries": 320,
+   "ecf_queries": 220,
+   "predicted_avoided": 80,
+   "measured_avoided": 80
+  },
+  "deduplication_queries": 20,
+  "rule_matches_every_class": true
+ }
+}

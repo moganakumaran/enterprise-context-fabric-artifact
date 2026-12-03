@@ -1,0 +1,15 @@
+{
+ "sonnet46_shared_unsupported_by_family": {
+  "entity": 10,
+  "evidence": 20,
+  "metric": 1
+ },
+ "sum": 31,
+ "ledger_sonnet46_complete_calls": 615,
+ "unique_responses_main": 600,
+ "unique_responses_smoke": 15,
+ "smoke_overlap_with_main": 0,
+ "gate_stage_responses_not_in_main": 0,
+ "main_plus_smoke": 615,
+ "extra_calls_explained_by_smoke": true
+}

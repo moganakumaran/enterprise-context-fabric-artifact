@@ -1,0 +1,67 @@
+{
+  "frozen_at": "2026-12-03T01:29:48.865972+00:00",
+  "sha256": {
+    "repair_run.py": "6054a0e607a805f19c5ab7b5c127da25297176ffda145cd884cd5c9292523b0a",
+    "repair_study.py": "fb61a3709b299668b2c91f16adcd915678a33f91e85fd363bb848f39cdddcb2f",
+    "test_repair_run.py": "f5e85a11a912202e802907a2dfb14d1ba90beda923d4b4a81a1b0ba4d8142e88",
+    "idempotent_session.py": "624f303a050dea56768264b5e3b91efaa9a7cd0fa3cf5b7dc0e7e772ff3ddde9",
+    "gate_v5.py": "d428004bc48d0c25581f38d00139189b5fc615b1a9d994d67cb048e68ea2ca74",
+    "write_path.py": "e4744179d19c2876987c88d3bfb7e0488d11a65544aaf59f6b2ad43bc99ecdbe",
+    "tpcds/data/cases.json": "2780cb704a6d9d42d15967625171e3264c92e5734ba32473c99fbb2daeb04ef8",
+    "tpcds/data/oracle.json": "d9c2d6244306aa5d25c2d638bd97debf6fc0952d8271f81f2734e881d2bea1c1",
+    "tpcds/agents.py": "1509c30b40036dea53eccf78292d4630ec68c72333f48d4fdfe351b75185f288",
+    "tpcds/runtime.py": "8048be2b9fd05e0dafa0b6accc2f1e5667c98e16876441affb4e27ce8e2abe4c",
+    "tpcds/contracts.py": "8430aa884684d79b8aa3dfe13136a257f0e5887ffe79cec7eb2a7f3ab85c5617",
+    "tpcds/evaluate.py": "f81b0bea8b684729ba9cb61a42d41cdb8134ce4744fa522090fbb8f1b2c72d39",
+    "tpcds/client.py": "83f174a1905941c3b01e33bcb69224a17ba622ef50826fcb3868391e448b75cd",
+    "tpcds/protocol_lock.json": "a6691530faebfc1923196a8caaf31ea35ff8b8f4933bdacdd9bbcaccd4386f43",
+    "tpcds/sales_agent.py": "487cae636e87ca2e22f74ea4cc09fe481b9aaf7f72ee4adefd4600539679df43",
+    "tpcds/returns_agent.py": "28030d321d1a4d3a9b898d1a0360ce7aab506f6b59fdc69c365992df472a81fe"
+  },
+  "model": "claude-haiku-4-5-20251001",
+  "temperature": 0.3,
+  "ledger_at_freeze_usd": 5.46796,
+  "budget_usd": 5.0,
+  "design": {
+    "tasks": 80,
+    "repetitions": 2,
+    "conditions": [
+      "ecf_repair",
+      "final_a",
+      "final_b",
+      "final_c"
+    ],
+    "semantics": [
+      "oneshot",
+      "persistent"
+    ],
+    "K": 2,
+    "baselines": "C1 = saved ECF terminal records, C4 = saved shared records (TPC-DS main, same model)"
+  },
+  "framing": "Faults are injected by the harness after the model proposes. One-shot vs persistent decides recovery; completion parity between conditions is by construction. Measured: queries, model calls, write-path compensation, fabrication risk.",
+  "metrics": {
+    "M1": "supported completion / eligible (frozen definition)",
+    "M2": "supported completion with verified identity / eligible (post hoc in the first study)",
+    "M3": "unsupported release / all runs (safety constraint: any nonzero ecf_repair value is a failure)",
+    "M4": "queries executed",
+    "M5": "model calls (new and cached) and cost",
+    "M6": "required clarifications and denials: withheld, and delivered with the right disposition (of 20)",
+    "M7": "recovery by family and semantics",
+    "M8": "releases from faulted tasks under persistent faults (must be 0)",
+    "M9": "attempts per recovered task",
+    "M10": "write path: published, wrong, retracted"
+  },
+  "hypotheses": {
+    "H1": "one-shot: ecf_repair and every final-only repair condition recover all 100 withheld eligible runs, so M1 and M2 are 140 of 140 (parity by construction)",
+    "H2": "ecf_repair releases no unsupported answer and nothing from a faulted task under persistent faults (M3 = 0, M8 = 0), in both semantics",
+    "H3": "queries per workflow are ordered ecf_repair <= final_c <= final_b = final_a in every fault class and semantics; final_c minus ecf_repair equals the Part 1 early-rejection count for handoff-detected faults and 0 for result-detected faults",
+    "H4": "write path: ecf_repair publishes no wrong message in any run; every final-only condition publishes wrong messages and retracts them",
+    "H5": "persistent: no release from a faulted task; attempts per role at most K = 2",
+    "H6": "ecf_repair delivers all 20 required clarifications and denials (as the saved ECF run does). Final-only conditions withhold the ambiguous runs but report them as unavailable, not clarify, as the existing in-process gate condition does (seen on the development tasks), so M6 is reported as withheld and as delivered with the right disposition",
+    "H7": "fabrication risk: re-proposals with the report keep the bound references (changed bindings = 0); any case is reported"
+  },
+  "stop_rule": "if ecf_repair releases an unsupported answer, or releases under a persistent fault, on the development tasks, stop and report before the held-out run",
+  "deviation_rule": "any change to a hashed file after this lock is a deviation and is reported; results are reported as found",
+  "repair_actions": "Bound handoff faults: role re-proposes with the report (model call); identity: coordinator re-issues the handoff; evidence and freshness: re-query with a per-attempt key; ambiguity and denial never repaired",
+  "spend_so_far_in_stage_repair_usd": 0.22287
+}

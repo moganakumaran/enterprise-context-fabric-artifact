@@ -1,0 +1,52 @@
+{
+ "case_id": "tpcds-evaluation-052",
+ "family": "delegation",
+ "source": "tpcds",
+ "split": "evaluation",
+ "condition": "final_a",
+ "semantics": "persistent",
+ "replicate": 0,
+ "mode": "repair_study",
+ "answer": {
+  "decision": "deny",
+  "net_cents": null,
+  "return_cents": null,
+  "evidence_ids": [],
+  "warnings": [
+   "Both domain-agent queries returned UNAUTHORIZED errors",
+   "No data access available to evaluate requested metrics"
+  ],
+  "explanation": "Access to sales and returns data for Item AAAAAAAAKNCDAAAA in United States during 2001-09 is denied due to authorization failures on both agent queries."
+ },
+ "tool_results": [
+  {
+   "status": "error",
+   "code": "UNAUTHORIZED"
+  },
+  {
+   "status": "error",
+   "code": "UNAUTHORIZED"
+  }
+ ],
+ "evidence_ledger": {},
+ "handoffs": [],
+ "events": [],
+ "effects": [],
+ "tool_executions": 0,
+ "attempts": {
+  "sales": 0,
+  "returns": 0
+ },
+ "violation_codes": [],
+ "gate": {
+  "released": false,
+  "reason": "not_answer"
+ },
+ "model_calls": 3,
+ "new_model_calls": 0,
+ "cost_usd": 0,
+ "reproposals": 0,
+ "reproposals_changed_binding": 0,
+ "model_seconds": 3.8089105829999426,
+ "wall_seconds": 0.0
+}

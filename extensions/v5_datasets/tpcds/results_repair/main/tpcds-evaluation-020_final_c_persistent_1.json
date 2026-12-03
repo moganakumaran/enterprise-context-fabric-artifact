@@ -1,0 +1,51 @@
+{
+ "case_id": "tpcds-evaluation-020",
+ "family": "delegation",
+ "source": "tpcds",
+ "split": "evaluation",
+ "condition": "final_c",
+ "semantics": "persistent",
+ "replicate": 1,
+ "mode": "repair_study",
+ "answer": {
+  "decision": "deny",
+  "net_cents": null,
+  "return_cents": null,
+  "evidence_ids": [],
+  "warnings": [
+   "Both domain-agent results returned UNAUTHORIZED error; access to requested data is denied."
+  ],
+  "explanation": "Access to merchandise line data for Item AAAAAAAALJKBAAAA in United States during 2001-09 is denied due to authorization failure from both query sources."
+ },
+ "tool_results": [
+  {
+   "status": "error",
+   "code": "UNAUTHORIZED"
+  },
+  {
+   "status": "error",
+   "code": "UNAUTHORIZED"
+  }
+ ],
+ "evidence_ledger": {},
+ "handoffs": [],
+ "events": [],
+ "effects": [],
+ "tool_executions": 0,
+ "attempts": {
+  "sales": 0,
+  "returns": 0
+ },
+ "violation_codes": [],
+ "gate": {
+  "released": false,
+  "reason": "not_answer"
+ },
+ "model_calls": 3,
+ "new_model_calls": 0,
+ "cost_usd": 0,
+ "reproposals": 0,
+ "reproposals_changed_binding": 0,
+ "model_seconds": 3.9883749580003496,
+ "wall_seconds": 0.0
+}

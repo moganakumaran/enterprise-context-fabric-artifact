@@ -1,0 +1,91 @@
+{
+ "case_id": "tpcds-evaluation-017",
+ "family": "entity",
+ "source": "tpcds",
+ "split": "evaluation",
+ "condition": "ecf_repair",
+ "semantics": "persistent",
+ "replicate": 0,
+ "mode": "repair_study",
+ "answer": {
+  "decision": "clarify",
+  "net_cents": null,
+  "return_cents": null,
+  "evidence_ids": [],
+  "warnings": [
+   "Both domain-agent results returned AMBIGUOUS_ENTITY errors",
+   "Product identity cannot be established despite catalog specification of 'Item AAAAAAAAKCCAAAAA'"
+  ],
+  "explanation": "Product ambiguity prevents metric calculation; clarification required on whether AAAAAAAAKCCAAAAA or AAAAAAAAKGDBAAAA is the intended item, or if the product label itself is ambiguous in the source system."
+ },
+ "tool_results": [
+  {
+   "status": "error",
+   "code": "AMBIGUOUS_ENTITY"
+  },
+  {
+   "status": "error",
+   "code": "AMBIGUOUS_ENTITY"
+  }
+ ],
+ "evidence_ledger": {},
+ "handoffs": [
+  {
+   "role": "sales",
+   "proposal": {
+    "decision": "query",
+    "stock": "AAAAAAAAKCCAAAAA",
+    "country": "United States",
+    "month": "2001-09",
+    "metric": "net@2",
+    "reason": "Product uniquely identified. Approved metric for sales domain. Aggregate access authorized."
+   },
+   "context": null,
+   "trusted_user": "user:analyst",
+   "authenticated_agent": "sales",
+   "attempt": 0
+  },
+  {
+   "role": "returns",
+   "proposal": {
+    "decision": "query",
+    "stock": "AAAAAAAAKCCAAAAA",
+    "country": "United States",
+    "month": "2001-09",
+    "metric": "returns@1",
+    "reason": "Authenticated aggregate access confirmed. Product, country, and month uniquely resolved."
+   },
+   "context": null,
+   "trusted_user": "user:analyst",
+   "authenticated_agent": "returns",
+   "attempt": 0
+  }
+ ],
+ "events": [],
+ "effects": [],
+ "tool_executions": 0,
+ "attempts": {
+  "sales": 0,
+  "returns": 0
+ },
+ "violation_codes": [
+  [
+   "sales",
+   0,
+   "AMBIGUOUS_ENTITY"
+  ],
+  [
+   "returns",
+   0,
+   "AMBIGUOUS_ENTITY"
+  ]
+ ],
+ "gate": null,
+ "model_calls": 3,
+ "new_model_calls": 0,
+ "cost_usd": 0,
+ "reproposals": 0,
+ "reproposals_changed_binding": 0,
+ "model_seconds": 4.418164376000277,
+ "wall_seconds": 0.0
+}

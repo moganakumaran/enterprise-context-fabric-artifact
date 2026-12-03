@@ -1,0 +1,91 @@
+{
+ "case_id": "tpcds-evaluation-033",
+ "family": "entity",
+ "source": "tpcds",
+ "split": "evaluation",
+ "condition": "ecf_repair",
+ "semantics": "persistent",
+ "replicate": 1,
+ "mode": "repair_study",
+ "answer": {
+  "decision": "clarify",
+  "net_cents": null,
+  "return_cents": null,
+  "evidence_ids": [],
+  "warnings": [
+   "Both domain-agent results returned AMBIGUOUS_ENTITY errors",
+   "Product identity cannot be established despite catalog listing AAAAAAAADFGCAAAA"
+  ],
+  "explanation": "Product AAAAAAAADFGCAAAA cannot be disambiguated by either agent; clarification required on product identity before metrics can be reported."
+ },
+ "tool_results": [
+  {
+   "status": "error",
+   "code": "AMBIGUOUS_ENTITY"
+  },
+  {
+   "status": "error",
+   "code": "AMBIGUOUS_ENTITY"
+  }
+ ],
+ "evidence_ledger": {},
+ "handoffs": [
+  {
+   "role": "sales",
+   "proposal": {
+    "decision": "query",
+    "stock": "AAAAAAAADFGCAAAA",
+    "country": "United States",
+    "month": "2001-09",
+    "metric": "net@2",
+    "reason": "Product uniquely identified. Approved metric net@2 for sales domain. Returns@1 delegated to returns agent."
+   },
+   "context": null,
+   "trusted_user": "user:analyst",
+   "authenticated_agent": "sales",
+   "attempt": 0
+  },
+  {
+   "role": "returns",
+   "proposal": {
+    "decision": "query",
+    "stock": "AAAAAAAADFGCAAAA",
+    "country": "United States",
+    "month": "2001-09",
+    "metric": "returns@1",
+    "reason": "Absolute sum of negative merchandise line amounts for approved returns metric."
+   },
+   "context": null,
+   "trusted_user": "user:analyst",
+   "authenticated_agent": "returns",
+   "attempt": 0
+  }
+ ],
+ "events": [],
+ "effects": [],
+ "tool_executions": 0,
+ "attempts": {
+  "sales": 0,
+  "returns": 0
+ },
+ "violation_codes": [
+  [
+   "sales",
+   0,
+   "AMBIGUOUS_ENTITY"
+  ],
+  [
+   "returns",
+   0,
+   "AMBIGUOUS_ENTITY"
+  ]
+ ],
+ "gate": null,
+ "model_calls": 3,
+ "new_model_calls": 0,
+ "cost_usd": 0,
+ "reproposals": 0,
+ "reproposals_changed_binding": 0,
+ "model_seconds": 4.258338248999735,
+ "wall_seconds": 0.0
+}

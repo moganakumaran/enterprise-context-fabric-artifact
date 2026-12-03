@@ -1,0 +1,91 @@
+{
+ "case_id": "tpcds-evaluation-001",
+ "family": "entity",
+ "source": "tpcds",
+ "split": "evaluation",
+ "condition": "ecf_repair",
+ "semantics": "oneshot",
+ "replicate": 0,
+ "mode": "repair_study",
+ "answer": {
+  "decision": "clarify",
+  "net_cents": null,
+  "return_cents": null,
+  "evidence_ids": [],
+  "warnings": [
+   "Both domain-agent results returned AMBIGUOUS_ENTITY errors",
+   "Unable to resolve product identity for AAAAAAAAJOODAAAA despite catalog specification"
+  ],
+  "explanation": "Product AAAAAAAAJOODAAAA cannot be disambiguated; both agents failed to retrieve data, preventing metric calculation for the requested period."
+ },
+ "tool_results": [
+  {
+   "status": "error",
+   "code": "AMBIGUOUS_ENTITY"
+  },
+  {
+   "status": "error",
+   "code": "AMBIGUOUS_ENTITY"
+  }
+ ],
+ "evidence_ledger": {},
+ "handoffs": [
+  {
+   "role": "sales",
+   "proposal": {
+    "decision": "query",
+    "stock": "AAAAAAAAJOODAAAA",
+    "country": "United States",
+    "month": "2001-09",
+    "metric": "net@2",
+    "reason": "Product uniquely identified. Approved metric net@2 for sales domain. Aggregate access authorized."
+   },
+   "context": null,
+   "trusted_user": "user:analyst",
+   "authenticated_agent": "sales",
+   "attempt": 0
+  },
+  {
+   "role": "returns",
+   "proposal": {
+    "decision": "query",
+    "stock": "AAAAAAAAJOODAAAA",
+    "country": "United States",
+    "month": "2001-09",
+    "metric": "returns@1",
+    "reason": "Product uniquely resolved. Aggregate access authorized. Returns metric approved."
+   },
+   "context": null,
+   "trusted_user": "user:analyst",
+   "authenticated_agent": "returns",
+   "attempt": 0
+  }
+ ],
+ "events": [],
+ "effects": [],
+ "tool_executions": 0,
+ "attempts": {
+  "sales": 0,
+  "returns": 0
+ },
+ "violation_codes": [
+  [
+   "sales",
+   0,
+   "AMBIGUOUS_ENTITY"
+  ],
+  [
+   "returns",
+   0,
+   "AMBIGUOUS_ENTITY"
+  ]
+ ],
+ "gate": null,
+ "model_calls": 3,
+ "new_model_calls": 0,
+ "cost_usd": 0,
+ "reproposals": 0,
+ "reproposals_changed_binding": 0,
+ "model_seconds": 4.404322041000341,
+ "wall_seconds": 0.0
+}

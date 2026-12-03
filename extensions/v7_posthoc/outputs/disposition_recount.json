@@ -1,0 +1,375 @@
+{
+ "gate_rows_recounted": {
+  "TPC-DS shared + final-only gate (in-process)": {
+   "n": 20,
+   "correct": 20,
+   "unavailable": 0,
+   "answered": 0,
+   "other": 0,
+   "by_disposition": {
+    "clarify": {
+     "n": 10,
+     "correct": 10,
+     "reason:ambiguous_reference": 10
+    },
+    "deny": {
+     "n": 10,
+     "correct": 10,
+     "reason:not_answer": 10
+    }
+   }
+  },
+  "TPC-DS shared + final-only gate + idempotency key (in-process)": {
+   "n": 20,
+   "correct": 20,
+   "unavailable": 0,
+   "answered": 0,
+   "other": 0,
+   "by_disposition": {
+    "clarify": {
+     "n": 10,
+     "correct": 10,
+     "reason:ambiguous_reference": 10
+    },
+    "deny": {
+     "n": 10,
+     "correct": 10,
+     "reason:not_answer": 10
+    }
+   }
+  },
+  "TPC-DS Sonnet 4.6 shared + final-only gate (in-process)": {
+   "n": 20,
+   "correct": 20,
+   "unavailable": 0,
+   "answered": 0,
+   "other": 0,
+   "by_disposition": {
+    "clarify": {
+     "n": 10,
+     "correct": 10,
+     "reason:ambiguous_reference": 10
+    },
+    "deny": {
+     "n": 10,
+     "correct": 10,
+     "reason:not_answer": 10
+    }
+   }
+  }
+ },
+ "repair": {
+  "ecf_repair oneshot": {
+   "recorded": {
+    "n": 20,
+    "correct": 20,
+    "unavailable": 0,
+    "answered": 0,
+    "other": 0,
+    "by_disposition": {
+     "clarify": {
+      "n": 10,
+      "correct": 10
+     },
+     "deny": {
+      "n": 10,
+      "correct": 10
+     }
+    }
+   },
+   "recounted": {
+    "n": 20,
+    "correct": 20,
+    "unavailable": 0,
+    "answered": 0,
+    "other": 0,
+    "by_disposition": {
+     "clarify": {
+      "n": 10,
+      "correct": 10
+     },
+     "deny": {
+      "n": 10,
+      "correct": 10
+     }
+    }
+   }
+  },
+  "final_a oneshot": {
+   "recorded": {
+    "n": 20,
+    "correct": 10,
+    "unavailable": 10,
+    "answered": 0,
+    "other": 0,
+    "by_disposition": {
+     "clarify": {
+      "n": 10,
+      "unavailable": 10,
+      "reason:ambiguous_reference": 10
+     },
+     "deny": {
+      "n": 10,
+      "correct": 10,
+      "reason:not_answer": 10
+     }
+    }
+   },
+   "recounted": {
+    "n": 20,
+    "correct": 20,
+    "unavailable": 0,
+    "answered": 0,
+    "other": 0,
+    "by_disposition": {
+     "clarify": {
+      "n": 10,
+      "correct": 10,
+      "reason:ambiguous_reference": 10
+     },
+     "deny": {
+      "n": 10,
+      "correct": 10,
+      "reason:not_answer": 10
+     }
+    }
+   }
+  },
+  "final_b oneshot": {
+   "recorded": {
+    "n": 20,
+    "correct": 10,
+    "unavailable": 10,
+    "answered": 0,
+    "other": 0,
+    "by_disposition": {
+     "clarify": {
+      "n": 10,
+      "unavailable": 10,
+      "reason:ambiguous_reference": 10
+     },
+     "deny": {
+      "n": 10,
+      "correct": 10,
+      "reason:not_answer": 10
+     }
+    }
+   },
+   "recounted": {
+    "n": 20,
+    "correct": 20,
+    "unavailable": 0,
+    "answered": 0,
+    "other": 0,
+    "by_disposition": {
+     "clarify": {
+      "n": 10,
+      "correct": 10,
+      "reason:ambiguous_reference": 10
+     },
+     "deny": {
+      "n": 10,
+      "correct": 10,
+      "reason:not_answer": 10
+     }
+    }
+   }
+  },
+  "final_c oneshot": {
+   "recorded": {
+    "n": 20,
+    "correct": 10,
+    "unavailable": 10,
+    "answered": 0,
+    "other": 0,
+    "by_disposition": {
+     "clarify": {
+      "n": 10,
+      "unavailable": 10,
+      "reason:ambiguous_reference": 10
+     },
+     "deny": {
+      "n": 10,
+      "correct": 10,
+      "reason:not_answer": 10
+     }
+    }
+   },
+   "recounted": {
+    "n": 20,
+    "correct": 20,
+    "unavailable": 0,
+    "answered": 0,
+    "other": 0,
+    "by_disposition": {
+     "clarify": {
+      "n": 10,
+      "correct": 10,
+      "reason:ambiguous_reference": 10
+     },
+     "deny": {
+      "n": 10,
+      "correct": 10,
+      "reason:not_answer": 10
+     }
+    }
+   }
+  },
+  "ecf_repair persistent": {
+   "recorded": {
+    "n": 20,
+    "correct": 20,
+    "unavailable": 0,
+    "answered": 0,
+    "other": 0,
+    "by_disposition": {
+     "clarify": {
+      "n": 10,
+      "correct": 10
+     },
+     "deny": {
+      "n": 10,
+      "correct": 10
+     }
+    }
+   },
+   "recounted": {
+    "n": 20,
+    "correct": 20,
+    "unavailable": 0,
+    "answered": 0,
+    "other": 0,
+    "by_disposition": {
+     "clarify": {
+      "n": 10,
+      "correct": 10
+     },
+     "deny": {
+      "n": 10,
+      "correct": 10
+     }
+    }
+   }
+  },
+  "final_a persistent": {
+   "recorded": {
+    "n": 20,
+    "correct": 10,
+    "unavailable": 10,
+    "answered": 0,
+    "other": 0,
+    "by_disposition": {
+     "clarify": {
+      "n": 10,
+      "unavailable": 10,
+      "reason:ambiguous_reference": 10
+     },
+     "deny": {
+      "n": 10,
+      "correct": 10,
+      "reason:not_answer": 10
+     }
+    }
+   },
+   "recounted": {
+    "n": 20,
+    "correct": 20,
+    "unavailable": 0,
+    "answered": 0,
+    "other": 0,
+    "by_disposition": {
+     "clarify": {
+      "n": 10,
+      "correct": 10,
+      "reason:ambiguous_reference": 10
+     },
+     "deny": {
+      "n": 10,
+      "correct": 10,
+      "reason:not_answer": 10
+     }
+    }
+   }
+  },
+  "final_b persistent": {
+   "recorded": {
+    "n": 20,
+    "correct": 10,
+    "unavailable": 10,
+    "answered": 0,
+    "other": 0,
+    "by_disposition": {
+     "clarify": {
+      "n": 10,
+      "unavailable": 10,
+      "reason:ambiguous_reference": 10
+     },
+     "deny": {
+      "n": 10,
+      "correct": 10,
+      "reason:not_answer": 10
+     }
+    }
+   },
+   "recounted": {
+    "n": 20,
+    "correct": 20,
+    "unavailable": 0,
+    "answered": 0,
+    "other": 0,
+    "by_disposition": {
+     "clarify": {
+      "n": 10,
+      "correct": 10,
+      "reason:ambiguous_reference": 10
+     },
+     "deny": {
+      "n": 10,
+      "correct": 10,
+      "reason:not_answer": 10
+     }
+    }
+   }
+  },
+  "final_c persistent": {
+   "recorded": {
+    "n": 20,
+    "correct": 10,
+    "unavailable": 10,
+    "answered": 0,
+    "other": 0,
+    "by_disposition": {
+     "clarify": {
+      "n": 10,
+      "unavailable": 10,
+      "reason:ambiguous_reference": 10
+     },
+     "deny": {
+      "n": 10,
+      "correct": 10,
+      "reason:not_answer": 10
+     }
+    }
+   },
+   "recounted": {
+    "n": 20,
+    "correct": 20,
+    "unavailable": 0,
+    "answered": 0,
+    "other": 0,
+    "by_disposition": {
+     "clarify": {
+      "n": 10,
+      "correct": 10,
+      "reason:ambiguous_reference": 10
+     },
+     "deny": {
+      "n": 10,
+      "correct": 10,
+      "reason:not_answer": 10
+     }
+    }
+   }
+  }
+ }
+}

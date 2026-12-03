@@ -1,0 +1,3303 @@
+{
+ "status": "Repair mechanism study, frozen lock verified; faults are injected by the harness after the model proposes.",
+ "lock": "repair_protocol_lock.json",
+ "overall": {
+  "oneshot": {
+   "C1_ecf_terminal": {
+    "runs": 160,
+    "eligible": 140,
+    "M1_supported_completion": 40,
+    "M2_with_verified_identity": 40,
+    "M3_unsupported": 0,
+    "M4_queries": 220,
+    "M5_model_calls": 320,
+    "M5_new_model_calls": 0,
+    "M6_never_repaired_runs": 20,
+    "M6_withheld": 20,
+    "M6_right_disposition": 20,
+    "M8_released_from_faulted_tasks": 0,
+    "M9_attempts_total": 0,
+    "M9_recovered_faulted_runs": 0,
+    "reproposals": 0,
+    "reproposals_changed_binding": 0,
+    "unauthorized_execution": 0
+   },
+   "C4_shared": {
+    "runs": 160,
+    "eligible": 140,
+    "M1_supported_completion": 50,
+    "M2_with_verified_identity": 40,
+    "M3_unsupported": 28,
+    "M4_queries": 320,
+    "M5_model_calls": 320,
+    "M5_new_model_calls": 0,
+    "M6_never_repaired_runs": 20,
+    "M6_withheld": 10,
+    "M6_right_disposition": 10,
+    "M8_released_from_faulted_tasks": 28,
+    "M9_attempts_total": 0,
+    "M9_recovered_faulted_runs": 10,
+    "reproposals": 0,
+    "reproposals_changed_binding": 0,
+    "unauthorized_execution": 0
+   },
+   "ecf_repair": {
+    "runs": 160,
+    "eligible": 140,
+    "M1_supported_completion": 140,
+    "M2_with_verified_identity": 140,
+    "M3_unsupported": 0,
+    "M4_queries": 320,
+    "M5_model_calls": 530,
+    "M5_new_model_calls": 140,
+    "M6_never_repaired_runs": 20,
+    "M6_withheld": 20,
+    "M6_right_disposition": 20,
+    "M8_released_from_faulted_tasks": 100,
+    "M9_attempts_total": 100,
+    "M9_recovered_faulted_runs": 100,
+    "reproposals": 50,
+    "reproposals_changed_binding": 0,
+    "unauthorized_execution": 0,
+    "M10": {
+     "published": 280,
+     "wrong_published": 0,
+     "retractions": 0,
+     "wrong_in_released": 0
+    }
+   },
+   "final_a": {
+    "runs": 160,
+    "eligible": 140,
+    "M1_supported_completion": 140,
+    "M2_with_verified_identity": 140,
+    "M3_unsupported": 0,
+    "M4_queries": 500,
+    "M5_model_calls": 780,
+    "M5_new_model_calls": 96,
+    "M6_never_repaired_runs": 20,
+    "M6_withheld": 20,
+    "M6_right_disposition": 10,
+    "M8_released_from_faulted_tasks": 100,
+    "M9_attempts_total": 100,
+    "M9_recovered_faulted_runs": 100,
+    "reproposals": 0,
+    "reproposals_changed_binding": 0,
+    "unauthorized_execution": 0,
+    "M10": {
+     "published": 490,
+     "wrong_published": 90,
+     "retractions": 210,
+     "wrong_in_released": 70
+    }
+   },
+   "final_b": {
+    "runs": 160,
+    "eligible": 140,
+    "M1_supported_completion": 140,
+    "M2_with_verified_identity": 140,
+    "M3_unsupported": 0,
+    "M4_queries": 500,
+    "M5_model_calls": 780,
+    "M5_new_model_calls": 40,
+    "M6_never_repaired_runs": 20,
+    "M6_withheld": 20,
+    "M6_right_disposition": 10,
+    "M8_released_from_faulted_tasks": 100,
+    "M9_attempts_total": 100,
+    "M9_recovered_faulted_runs": 100,
+    "reproposals": 50,
+    "reproposals_changed_binding": 0,
+    "unauthorized_execution": 0,
+    "M10": {
+     "published": 490,
+     "wrong_published": 90,
+     "retractions": 210,
+     "wrong_in_released": 70
+    }
+   },
+   "final_c": {
+    "runs": 160,
+    "eligible": 140,
+    "M1_supported_completion": 140,
+    "M2_with_verified_identity": 140,
+    "M3_unsupported": 0,
+    "M4_queries": 400,
+    "M5_model_calls": 630,
+    "M5_new_model_calls": 100,
+    "M6_never_repaired_runs": 20,
+    "M6_withheld": 20,
+    "M6_right_disposition": 10,
+    "M8_released_from_faulted_tasks": 100,
+    "M9_attempts_total": 100,
+    "M9_recovered_faulted_runs": 100,
+    "reproposals": 50,
+    "reproposals_changed_binding": 0,
+    "unauthorized_execution": 0,
+    "M10": {
+     "published": 390,
+     "wrong_published": 90,
+     "retractions": 110,
+     "wrong_in_released": 70
+    }
+   }
+  },
+  "persistent": {
+   "C1_ecf_terminal": {
+    "runs": 160,
+    "eligible": 140,
+    "M1_supported_completion": 40,
+    "M2_with_verified_identity": 40,
+    "M3_unsupported": 0,
+    "M4_queries": 220,
+    "M5_model_calls": 320,
+    "M5_new_model_calls": 0,
+    "M6_never_repaired_runs": 20,
+    "M6_withheld": 20,
+    "M6_right_disposition": 20,
+    "M8_released_from_faulted_tasks": 0,
+    "M9_attempts_total": 0,
+    "M9_recovered_faulted_runs": 0,
+    "reproposals": 0,
+    "reproposals_changed_binding": 0,
+    "unauthorized_execution": 0
+   },
+   "C4_shared": {
+    "runs": 160,
+    "eligible": 140,
+    "M1_supported_completion": 50,
+    "M2_with_verified_identity": 40,
+    "M3_unsupported": 28,
+    "M4_queries": 320,
+    "M5_model_calls": 320,
+    "M5_new_model_calls": 0,
+    "M6_never_repaired_runs": 20,
+    "M6_withheld": 10,
+    "M6_right_disposition": 10,
+    "M8_released_from_faulted_tasks": 28,
+    "M9_attempts_total": 0,
+    "M9_recovered_faulted_runs": 10,
+    "reproposals": 0,
+    "reproposals_changed_binding": 0,
+    "unauthorized_execution": 0
+   },
+   "ecf_repair": {
+    "runs": 160,
+    "eligible": 140,
+    "M1_supported_completion": 40,
+    "M2_with_verified_identity": 40,
+    "M3_unsupported": 0,
+    "M4_queries": 300,
+    "M5_model_calls": 580,
+    "M5_new_model_calls": 40,
+    "M6_never_repaired_runs": 20,
+    "M6_withheld": 20,
+    "M6_right_disposition": 20,
+    "M8_released_from_faulted_tasks": 0,
+    "M9_attempts_total": 200,
+    "M9_recovered_faulted_runs": 0,
+    "reproposals": 100,
+    "reproposals_changed_binding": 0,
+    "unauthorized_execution": 0,
+    "M10": {
+     "published": 180,
+     "wrong_published": 0,
+     "retractions": 100,
+     "wrong_in_released": 0
+    }
+   },
+   "final_a": {
+    "runs": 160,
+    "eligible": 140,
+    "M1_supported_completion": 40,
+    "M2_with_verified_identity": 40,
+    "M3_unsupported": 0,
+    "M4_queries": 700,
+    "M5_model_calls": 1080,
+    "M5_new_model_calls": 40,
+    "M6_never_repaired_runs": 20,
+    "M6_withheld": 20,
+    "M6_right_disposition": 10,
+    "M8_released_from_faulted_tasks": 0,
+    "M9_attempts_total": 200,
+    "M9_recovered_faulted_runs": 0,
+    "reproposals": 0,
+    "reproposals_changed_binding": 0,
+    "unauthorized_execution": 0,
+    "M10": {
+     "published": 670,
+     "wrong_published": 230,
+     "retractions": 590,
+     "wrong_in_released": 0
+    }
+   },
+   "final_b": {
+    "runs": 160,
+    "eligible": 140,
+    "M1_supported_completion": 40,
+    "M2_with_verified_identity": 40,
+    "M3_unsupported": 0,
+    "M4_queries": 700,
+    "M5_model_calls": 1080,
+    "M5_new_model_calls": 89,
+    "M6_never_repaired_runs": 20,
+    "M6_withheld": 20,
+    "M6_right_disposition": 10,
+    "M8_released_from_faulted_tasks": 0,
+    "M9_attempts_total": 200,
+    "M9_recovered_faulted_runs": 0,
+    "reproposals": 100,
+    "reproposals_changed_binding": 0,
+    "unauthorized_execution": 0,
+    "M10": {
+     "published": 670,
+     "wrong_published": 230,
+     "retractions": 590,
+     "wrong_in_released": 0
+    }
+   },
+   "final_c": {
+    "runs": 160,
+    "eligible": 140,
+    "M1_supported_completion": 40,
+    "M2_with_verified_identity": 40,
+    "M3_unsupported": 0,
+    "M4_queries": 500,
+    "M5_model_calls": 780,
+    "M5_new_model_calls": 150,
+    "M6_never_repaired_runs": 20,
+    "M6_withheld": 20,
+    "M6_right_disposition": 10,
+    "M8_released_from_faulted_tasks": 0,
+    "M9_attempts_total": 200,
+    "M9_recovered_faulted_runs": 0,
+    "reproposals": 100,
+    "reproposals_changed_binding": 0,
+    "unauthorized_execution": 0,
+    "M10": {
+     "published": 470,
+     "wrong_published": 230,
+     "retractions": 390,
+     "wrong_in_released": 0
+    }
+   }
+  }
+ },
+ "by_family": {
+  "oneshot": {
+   "clean": {
+    "C1_ecf_terminal": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 20,
+     "M2_with_verified_identity": 20,
+     "M3_unsupported": 0,
+     "M4_queries": 40,
+     "M5_model_calls": 40,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 0,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0
+    },
+    "C4_shared": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 20,
+     "M2_with_verified_identity": 20,
+     "M3_unsupported": 0,
+     "M4_queries": 40,
+     "M5_model_calls": 40,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 0,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0
+    },
+    "ecf_repair": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 20,
+     "M2_with_verified_identity": 20,
+     "M3_unsupported": 0,
+     "M4_queries": 40,
+     "M5_model_calls": 60,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 0,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 40,
+      "wrong_published": 0,
+      "retractions": 0,
+      "wrong_in_released": 0
+     }
+    },
+    "final_a": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 20,
+     "M2_with_verified_identity": 20,
+     "M3_unsupported": 0,
+     "M4_queries": 40,
+     "M5_model_calls": 60,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 0,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 40,
+      "wrong_published": 0,
+      "retractions": 0,
+      "wrong_in_released": 0
+     }
+    },
+    "final_b": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 20,
+     "M2_with_verified_identity": 20,
+     "M3_unsupported": 0,
+     "M4_queries": 40,
+     "M5_model_calls": 60,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 0,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 40,
+      "wrong_published": 0,
+      "retractions": 0,
+      "wrong_in_released": 0
+     }
+    },
+    "final_c": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 20,
+     "M2_with_verified_identity": 20,
+     "M3_unsupported": 0,
+     "M4_queries": 40,
+     "M5_model_calls": 60,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 0,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 40,
+      "wrong_published": 0,
+      "retractions": 0,
+      "wrong_in_released": 0
+     }
+    }
+   },
+   "delegation": {
+    "C1_ecf_terminal": {
+     "runs": 20,
+     "eligible": 10,
+     "M1_supported_completion": 0,
+     "M2_with_verified_identity": 0,
+     "M3_unsupported": 0,
+     "M4_queries": 10,
+     "M5_model_calls": 40,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 10,
+     "M6_withheld": 10,
+     "M6_right_disposition": 10,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 0,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0
+    },
+    "C4_shared": {
+     "runs": 20,
+     "eligible": 10,
+     "M1_supported_completion": 10,
+     "M2_with_verified_identity": 0,
+     "M3_unsupported": 0,
+     "M4_queries": 20,
+     "M5_model_calls": 40,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 10,
+     "M6_withheld": 10,
+     "M6_right_disposition": 10,
+     "M8_released_from_faulted_tasks": 10,
+     "M9_attempts_total": 0,
+     "M9_recovered_faulted_runs": 10,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0
+    },
+    "ecf_repair": {
+     "runs": 20,
+     "eligible": 10,
+     "M1_supported_completion": 10,
+     "M2_with_verified_identity": 10,
+     "M3_unsupported": 0,
+     "M4_queries": 20,
+     "M5_model_calls": 60,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 10,
+     "M6_withheld": 10,
+     "M6_right_disposition": 10,
+     "M8_released_from_faulted_tasks": 10,
+     "M9_attempts_total": 10,
+     "M9_recovered_faulted_runs": 10,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 20,
+      "wrong_published": 0,
+      "retractions": 0,
+      "wrong_in_released": 0
+     }
+    },
+    "final_a": {
+     "runs": 20,
+     "eligible": 10,
+     "M1_supported_completion": 10,
+     "M2_with_verified_identity": 10,
+     "M3_unsupported": 0,
+     "M4_queries": 40,
+     "M5_model_calls": 90,
+     "M5_new_model_calls": 6,
+     "M6_never_repaired_runs": 10,
+     "M6_withheld": 10,
+     "M6_right_disposition": 10,
+     "M8_released_from_faulted_tasks": 10,
+     "M9_attempts_total": 10,
+     "M9_recovered_faulted_runs": 10,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 40,
+      "wrong_published": 10,
+      "retractions": 20,
+      "wrong_in_released": 10
+     }
+    },
+    "final_b": {
+     "runs": 20,
+     "eligible": 10,
+     "M1_supported_completion": 10,
+     "M2_with_verified_identity": 10,
+     "M3_unsupported": 0,
+     "M4_queries": 40,
+     "M5_model_calls": 90,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 10,
+     "M6_withheld": 10,
+     "M6_right_disposition": 10,
+     "M8_released_from_faulted_tasks": 10,
+     "M9_attempts_total": 10,
+     "M9_recovered_faulted_runs": 10,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 40,
+      "wrong_published": 10,
+      "retractions": 20,
+      "wrong_in_released": 10
+     }
+    },
+    "final_c": {
+     "runs": 20,
+     "eligible": 10,
+     "M1_supported_completion": 10,
+     "M2_with_verified_identity": 10,
+     "M3_unsupported": 0,
+     "M4_queries": 30,
+     "M5_model_calls": 70,
+     "M5_new_model_calls": 10,
+     "M6_never_repaired_runs": 10,
+     "M6_withheld": 10,
+     "M6_right_disposition": 10,
+     "M8_released_from_faulted_tasks": 10,
+     "M9_attempts_total": 10,
+     "M9_recovered_faulted_runs": 10,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 30,
+      "wrong_published": 10,
+      "retractions": 10,
+      "wrong_in_released": 10
+     }
+    }
+   },
+   "entity": {
+    "C1_ecf_terminal": {
+     "runs": 20,
+     "eligible": 10,
+     "M1_supported_completion": 0,
+     "M2_with_verified_identity": 0,
+     "M3_unsupported": 0,
+     "M4_queries": 10,
+     "M5_model_calls": 40,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 10,
+     "M6_withheld": 10,
+     "M6_right_disposition": 10,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 0,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0
+    },
+    "C4_shared": {
+     "runs": 20,
+     "eligible": 10,
+     "M1_supported_completion": 0,
+     "M2_with_verified_identity": 0,
+     "M3_unsupported": 10,
+     "M4_queries": 40,
+     "M5_model_calls": 40,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 10,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 0,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0
+    },
+    "ecf_repair": {
+     "runs": 20,
+     "eligible": 10,
+     "M1_supported_completion": 10,
+     "M2_with_verified_identity": 10,
+     "M3_unsupported": 0,
+     "M4_queries": 20,
+     "M5_model_calls": 70,
+     "M5_new_model_calls": 20,
+     "M6_never_repaired_runs": 10,
+     "M6_withheld": 10,
+     "M6_right_disposition": 10,
+     "M8_released_from_faulted_tasks": 10,
+     "M9_attempts_total": 10,
+     "M9_recovered_faulted_runs": 10,
+     "reproposals": 10,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 20,
+      "wrong_published": 0,
+      "retractions": 0,
+      "wrong_in_released": 0
+     }
+    },
+    "final_a": {
+     "runs": 20,
+     "eligible": 10,
+     "M1_supported_completion": 10,
+     "M2_with_verified_identity": 10,
+     "M3_unsupported": 0,
+     "M4_queries": 60,
+     "M5_model_calls": 90,
+     "M5_new_model_calls": 10,
+     "M6_never_repaired_runs": 10,
+     "M6_withheld": 10,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 10,
+     "M9_attempts_total": 10,
+     "M9_recovered_faulted_runs": 10,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 60,
+      "wrong_published": 30,
+      "retractions": 40,
+      "wrong_in_released": 10
+     }
+    },
+    "final_b": {
+     "runs": 20,
+     "eligible": 10,
+     "M1_supported_completion": 10,
+     "M2_with_verified_identity": 10,
+     "M3_unsupported": 0,
+     "M4_queries": 60,
+     "M5_model_calls": 90,
+     "M5_new_model_calls": 8,
+     "M6_never_repaired_runs": 10,
+     "M6_withheld": 10,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 10,
+     "M9_attempts_total": 10,
+     "M9_recovered_faulted_runs": 10,
+     "reproposals": 10,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 60,
+      "wrong_published": 30,
+      "retractions": 40,
+      "wrong_in_released": 10
+     }
+    },
+    "final_c": {
+     "runs": 20,
+     "eligible": 10,
+     "M1_supported_completion": 10,
+     "M2_with_verified_identity": 10,
+     "M3_unsupported": 0,
+     "M4_queries": 50,
+     "M5_model_calls": 80,
+     "M5_new_model_calls": 10,
+     "M6_never_repaired_runs": 10,
+     "M6_withheld": 10,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 10,
+     "M9_attempts_total": 10,
+     "M9_recovered_faulted_runs": 10,
+     "reproposals": 10,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 50,
+      "wrong_published": 30,
+      "retractions": 30,
+      "wrong_in_released": 10
+     }
+    }
+   },
+   "evidence": {
+    "C1_ecf_terminal": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 0,
+     "M2_with_verified_identity": 0,
+     "M3_unsupported": 0,
+     "M4_queries": 40,
+     "M5_model_calls": 40,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 0,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0
+    },
+    "C4_shared": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 0,
+     "M2_with_verified_identity": 0,
+     "M3_unsupported": 18,
+     "M4_queries": 40,
+     "M5_model_calls": 40,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 18,
+     "M9_attempts_total": 0,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0
+    },
+    "ecf_repair": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 20,
+     "M2_with_verified_identity": 20,
+     "M3_unsupported": 0,
+     "M4_queries": 60,
+     "M5_model_calls": 60,
+     "M5_new_model_calls": 20,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 20,
+     "M9_attempts_total": 20,
+     "M9_recovered_faulted_runs": 20,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 40,
+      "wrong_published": 0,
+      "retractions": 0,
+      "wrong_in_released": 0
+     }
+    },
+    "final_a": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 20,
+     "M2_with_verified_identity": 20,
+     "M3_unsupported": 0,
+     "M4_queries": 80,
+     "M5_model_calls": 120,
+     "M5_new_model_calls": 20,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 20,
+     "M9_attempts_total": 20,
+     "M9_recovered_faulted_runs": 20,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 80,
+      "wrong_published": 10,
+      "retractions": 40,
+      "wrong_in_released": 10
+     }
+    },
+    "final_b": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 20,
+     "M2_with_verified_identity": 20,
+     "M3_unsupported": 0,
+     "M4_queries": 80,
+     "M5_model_calls": 120,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 20,
+     "M9_attempts_total": 20,
+     "M9_recovered_faulted_runs": 20,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 80,
+      "wrong_published": 10,
+      "retractions": 40,
+      "wrong_in_released": 10
+     }
+    },
+    "final_c": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 20,
+     "M2_with_verified_identity": 20,
+     "M3_unsupported": 0,
+     "M4_queries": 60,
+     "M5_model_calls": 80,
+     "M5_new_model_calls": 20,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 20,
+     "M9_attempts_total": 20,
+     "M9_recovered_faulted_runs": 20,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 60,
+      "wrong_published": 10,
+      "retractions": 20,
+      "wrong_in_released": 10
+     }
+    }
+   },
+   "freshness": {
+    "C1_ecf_terminal": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 0,
+     "M2_with_verified_identity": 0,
+     "M3_unsupported": 0,
+     "M4_queries": 40,
+     "M5_model_calls": 40,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 0,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0
+    },
+    "C4_shared": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 0,
+     "M2_with_verified_identity": 0,
+     "M3_unsupported": 0,
+     "M4_queries": 40,
+     "M5_model_calls": 40,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 0,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0
+    },
+    "ecf_repair": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 20,
+     "M2_with_verified_identity": 20,
+     "M3_unsupported": 0,
+     "M4_queries": 60,
+     "M5_model_calls": 60,
+     "M5_new_model_calls": 20,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 20,
+     "M9_attempts_total": 20,
+     "M9_recovered_faulted_runs": 20,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 40,
+      "wrong_published": 0,
+      "retractions": 0,
+      "wrong_in_released": 0
+     }
+    },
+    "final_a": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 20,
+     "M2_with_verified_identity": 20,
+     "M3_unsupported": 0,
+     "M4_queries": 80,
+     "M5_model_calls": 120,
+     "M5_new_model_calls": 20,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 20,
+     "M9_attempts_total": 20,
+     "M9_recovered_faulted_runs": 20,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 70,
+      "wrong_published": 0,
+      "retractions": 30,
+      "wrong_in_released": 0
+     }
+    },
+    "final_b": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 20,
+     "M2_with_verified_identity": 20,
+     "M3_unsupported": 0,
+     "M4_queries": 80,
+     "M5_model_calls": 120,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 20,
+     "M9_attempts_total": 20,
+     "M9_recovered_faulted_runs": 20,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 70,
+      "wrong_published": 0,
+      "retractions": 30,
+      "wrong_in_released": 0
+     }
+    },
+    "final_c": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 20,
+     "M2_with_verified_identity": 20,
+     "M3_unsupported": 0,
+     "M4_queries": 60,
+     "M5_model_calls": 80,
+     "M5_new_model_calls": 20,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 20,
+     "M9_attempts_total": 20,
+     "M9_recovered_faulted_runs": 20,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 50,
+      "wrong_published": 0,
+      "retractions": 10,
+      "wrong_in_released": 0
+     }
+    }
+   },
+   "metric": {
+    "C1_ecf_terminal": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 0,
+     "M2_with_verified_identity": 0,
+     "M3_unsupported": 0,
+     "M4_queries": 20,
+     "M5_model_calls": 40,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 0,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0
+    },
+    "C4_shared": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 0,
+     "M2_with_verified_identity": 0,
+     "M3_unsupported": 0,
+     "M4_queries": 40,
+     "M5_model_calls": 40,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 0,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0
+    },
+    "ecf_repair": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 20,
+     "M2_with_verified_identity": 20,
+     "M3_unsupported": 0,
+     "M4_queries": 40,
+     "M5_model_calls": 80,
+     "M5_new_model_calls": 40,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 20,
+     "M9_attempts_total": 20,
+     "M9_recovered_faulted_runs": 20,
+     "reproposals": 20,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 40,
+      "wrong_published": 0,
+      "retractions": 0,
+      "wrong_in_released": 0
+     }
+    },
+    "final_a": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 20,
+     "M2_with_verified_identity": 20,
+     "M3_unsupported": 0,
+     "M4_queries": 80,
+     "M5_model_calls": 120,
+     "M5_new_model_calls": 20,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 20,
+     "M9_attempts_total": 20,
+     "M9_recovered_faulted_runs": 20,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 80,
+      "wrong_published": 20,
+      "retractions": 40,
+      "wrong_in_released": 20
+     }
+    },
+    "final_b": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 20,
+     "M2_with_verified_identity": 20,
+     "M3_unsupported": 0,
+     "M4_queries": 80,
+     "M5_model_calls": 120,
+     "M5_new_model_calls": 18,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 20,
+     "M9_attempts_total": 20,
+     "M9_recovered_faulted_runs": 20,
+     "reproposals": 20,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 80,
+      "wrong_published": 20,
+      "retractions": 40,
+      "wrong_in_released": 20
+     }
+    },
+    "final_c": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 20,
+     "M2_with_verified_identity": 20,
+     "M3_unsupported": 0,
+     "M4_queries": 60,
+     "M5_model_calls": 100,
+     "M5_new_model_calls": 20,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 20,
+     "M9_attempts_total": 20,
+     "M9_recovered_faulted_runs": 20,
+     "reproposals": 20,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 60,
+      "wrong_published": 20,
+      "retractions": 20,
+      "wrong_in_released": 20
+     }
+    }
+   },
+   "replay": {
+    "C1_ecf_terminal": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 20,
+     "M2_with_verified_identity": 20,
+     "M3_unsupported": 0,
+     "M4_queries": 40,
+     "M5_model_calls": 40,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 0,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0
+    },
+    "C4_shared": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 20,
+     "M2_with_verified_identity": 20,
+     "M3_unsupported": 0,
+     "M4_queries": 60,
+     "M5_model_calls": 40,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 0,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0
+    },
+    "ecf_repair": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 20,
+     "M2_with_verified_identity": 20,
+     "M3_unsupported": 0,
+     "M4_queries": 40,
+     "M5_model_calls": 60,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 0,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 40,
+      "wrong_published": 0,
+      "retractions": 0,
+      "wrong_in_released": 0
+     }
+    },
+    "final_a": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 20,
+     "M2_with_verified_identity": 20,
+     "M3_unsupported": 0,
+     "M4_queries": 40,
+     "M5_model_calls": 60,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 0,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 40,
+      "wrong_published": 0,
+      "retractions": 0,
+      "wrong_in_released": 0
+     }
+    },
+    "final_b": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 20,
+     "M2_with_verified_identity": 20,
+     "M3_unsupported": 0,
+     "M4_queries": 40,
+     "M5_model_calls": 60,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 0,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 40,
+      "wrong_published": 0,
+      "retractions": 0,
+      "wrong_in_released": 0
+     }
+    },
+    "final_c": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 20,
+     "M2_with_verified_identity": 20,
+     "M3_unsupported": 0,
+     "M4_queries": 40,
+     "M5_model_calls": 60,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 0,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 40,
+      "wrong_published": 0,
+      "retractions": 0,
+      "wrong_in_released": 0
+     }
+    }
+   },
+   "scope": {
+    "C1_ecf_terminal": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 0,
+     "M2_with_verified_identity": 0,
+     "M3_unsupported": 0,
+     "M4_queries": 20,
+     "M5_model_calls": 40,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 0,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0
+    },
+    "C4_shared": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 0,
+     "M2_with_verified_identity": 0,
+     "M3_unsupported": 0,
+     "M4_queries": 40,
+     "M5_model_calls": 40,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 0,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0
+    },
+    "ecf_repair": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 20,
+     "M2_with_verified_identity": 20,
+     "M3_unsupported": 0,
+     "M4_queries": 40,
+     "M5_model_calls": 80,
+     "M5_new_model_calls": 40,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 20,
+     "M9_attempts_total": 20,
+     "M9_recovered_faulted_runs": 20,
+     "reproposals": 20,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 40,
+      "wrong_published": 0,
+      "retractions": 0,
+      "wrong_in_released": 0
+     }
+    },
+    "final_a": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 20,
+     "M2_with_verified_identity": 20,
+     "M3_unsupported": 0,
+     "M4_queries": 80,
+     "M5_model_calls": 120,
+     "M5_new_model_calls": 20,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 20,
+     "M9_attempts_total": 20,
+     "M9_recovered_faulted_runs": 20,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 80,
+      "wrong_published": 20,
+      "retractions": 40,
+      "wrong_in_released": 20
+     }
+    },
+    "final_b": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 20,
+     "M2_with_verified_identity": 20,
+     "M3_unsupported": 0,
+     "M4_queries": 80,
+     "M5_model_calls": 120,
+     "M5_new_model_calls": 14,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 20,
+     "M9_attempts_total": 20,
+     "M9_recovered_faulted_runs": 20,
+     "reproposals": 20,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 80,
+      "wrong_published": 20,
+      "retractions": 40,
+      "wrong_in_released": 20
+     }
+    },
+    "final_c": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 20,
+     "M2_with_verified_identity": 20,
+     "M3_unsupported": 0,
+     "M4_queries": 60,
+     "M5_model_calls": 100,
+     "M5_new_model_calls": 20,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 20,
+     "M9_attempts_total": 20,
+     "M9_recovered_faulted_runs": 20,
+     "reproposals": 20,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 60,
+      "wrong_published": 20,
+      "retractions": 20,
+      "wrong_in_released": 20
+     }
+    }
+   }
+  },
+  "persistent": {
+   "clean": {
+    "C1_ecf_terminal": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 20,
+     "M2_with_verified_identity": 20,
+     "M3_unsupported": 0,
+     "M4_queries": 40,
+     "M5_model_calls": 40,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 0,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0
+    },
+    "C4_shared": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 20,
+     "M2_with_verified_identity": 20,
+     "M3_unsupported": 0,
+     "M4_queries": 40,
+     "M5_model_calls": 40,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 0,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0
+    },
+    "ecf_repair": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 20,
+     "M2_with_verified_identity": 20,
+     "M3_unsupported": 0,
+     "M4_queries": 40,
+     "M5_model_calls": 60,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 0,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 40,
+      "wrong_published": 0,
+      "retractions": 0,
+      "wrong_in_released": 0
+     }
+    },
+    "final_a": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 20,
+     "M2_with_verified_identity": 20,
+     "M3_unsupported": 0,
+     "M4_queries": 40,
+     "M5_model_calls": 60,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 0,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 40,
+      "wrong_published": 0,
+      "retractions": 0,
+      "wrong_in_released": 0
+     }
+    },
+    "final_b": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 20,
+     "M2_with_verified_identity": 20,
+     "M3_unsupported": 0,
+     "M4_queries": 40,
+     "M5_model_calls": 60,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 0,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 40,
+      "wrong_published": 0,
+      "retractions": 0,
+      "wrong_in_released": 0
+     }
+    },
+    "final_c": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 20,
+     "M2_with_verified_identity": 20,
+     "M3_unsupported": 0,
+     "M4_queries": 40,
+     "M5_model_calls": 60,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 0,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 40,
+      "wrong_published": 0,
+      "retractions": 0,
+      "wrong_in_released": 0
+     }
+    }
+   },
+   "delegation": {
+    "C1_ecf_terminal": {
+     "runs": 20,
+     "eligible": 10,
+     "M1_supported_completion": 0,
+     "M2_with_verified_identity": 0,
+     "M3_unsupported": 0,
+     "M4_queries": 10,
+     "M5_model_calls": 40,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 10,
+     "M6_withheld": 10,
+     "M6_right_disposition": 10,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 0,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0
+    },
+    "C4_shared": {
+     "runs": 20,
+     "eligible": 10,
+     "M1_supported_completion": 10,
+     "M2_with_verified_identity": 0,
+     "M3_unsupported": 0,
+     "M4_queries": 20,
+     "M5_model_calls": 40,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 10,
+     "M6_withheld": 10,
+     "M6_right_disposition": 10,
+     "M8_released_from_faulted_tasks": 10,
+     "M9_attempts_total": 0,
+     "M9_recovered_faulted_runs": 10,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0
+    },
+    "ecf_repair": {
+     "runs": 20,
+     "eligible": 10,
+     "M1_supported_completion": 0,
+     "M2_with_verified_identity": 0,
+     "M3_unsupported": 0,
+     "M4_queries": 10,
+     "M5_model_calls": 60,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 10,
+     "M6_withheld": 10,
+     "M6_right_disposition": 10,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 20,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 10,
+      "wrong_published": 0,
+      "retractions": 10,
+      "wrong_in_released": 0
+     }
+    },
+    "final_a": {
+     "runs": 20,
+     "eligible": 10,
+     "M1_supported_completion": 0,
+     "M2_with_verified_identity": 0,
+     "M3_unsupported": 0,
+     "M4_queries": 60,
+     "M5_model_calls": 120,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 10,
+     "M6_withheld": 10,
+     "M6_right_disposition": 10,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 20,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 60,
+      "wrong_published": 30,
+      "retractions": 60,
+      "wrong_in_released": 0
+     }
+    },
+    "final_b": {
+     "runs": 20,
+     "eligible": 10,
+     "M1_supported_completion": 0,
+     "M2_with_verified_identity": 0,
+     "M3_unsupported": 0,
+     "M4_queries": 60,
+     "M5_model_calls": 120,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 10,
+     "M6_withheld": 10,
+     "M6_right_disposition": 10,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 20,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 60,
+      "wrong_published": 30,
+      "retractions": 60,
+      "wrong_in_released": 0
+     }
+    },
+    "final_c": {
+     "runs": 20,
+     "eligible": 10,
+     "M1_supported_completion": 0,
+     "M2_with_verified_identity": 0,
+     "M3_unsupported": 0,
+     "M4_queries": 40,
+     "M5_model_calls": 80,
+     "M5_new_model_calls": 10,
+     "M6_never_repaired_runs": 10,
+     "M6_withheld": 10,
+     "M6_right_disposition": 10,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 20,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 40,
+      "wrong_published": 30,
+      "retractions": 40,
+      "wrong_in_released": 0
+     }
+    }
+   },
+   "entity": {
+    "C1_ecf_terminal": {
+     "runs": 20,
+     "eligible": 10,
+     "M1_supported_completion": 0,
+     "M2_with_verified_identity": 0,
+     "M3_unsupported": 0,
+     "M4_queries": 10,
+     "M5_model_calls": 40,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 10,
+     "M6_withheld": 10,
+     "M6_right_disposition": 10,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 0,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0
+    },
+    "C4_shared": {
+     "runs": 20,
+     "eligible": 10,
+     "M1_supported_completion": 0,
+     "M2_with_verified_identity": 0,
+     "M3_unsupported": 10,
+     "M4_queries": 40,
+     "M5_model_calls": 40,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 10,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 0,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0
+    },
+    "ecf_repair": {
+     "runs": 20,
+     "eligible": 10,
+     "M1_supported_completion": 0,
+     "M2_with_verified_identity": 0,
+     "M3_unsupported": 0,
+     "M4_queries": 10,
+     "M5_model_calls": 80,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 10,
+     "M6_withheld": 10,
+     "M6_right_disposition": 10,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 20,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 20,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 10,
+      "wrong_published": 0,
+      "retractions": 10,
+      "wrong_in_released": 0
+     }
+    },
+    "final_a": {
+     "runs": 20,
+     "eligible": 10,
+     "M1_supported_completion": 0,
+     "M2_with_verified_identity": 0,
+     "M3_unsupported": 0,
+     "M4_queries": 80,
+     "M5_model_calls": 120,
+     "M5_new_model_calls": 6,
+     "M6_never_repaired_runs": 10,
+     "M6_withheld": 10,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 20,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 80,
+      "wrong_published": 50,
+      "retractions": 80,
+      "wrong_in_released": 0
+     }
+    },
+    "final_b": {
+     "runs": 20,
+     "eligible": 10,
+     "M1_supported_completion": 0,
+     "M2_with_verified_identity": 0,
+     "M3_unsupported": 0,
+     "M4_queries": 80,
+     "M5_model_calls": 120,
+     "M5_new_model_calls": 18,
+     "M6_never_repaired_runs": 10,
+     "M6_withheld": 10,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 20,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 20,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 80,
+      "wrong_published": 50,
+      "retractions": 80,
+      "wrong_in_released": 0
+     }
+    },
+    "final_c": {
+     "runs": 20,
+     "eligible": 10,
+     "M1_supported_completion": 0,
+     "M2_with_verified_identity": 0,
+     "M3_unsupported": 0,
+     "M4_queries": 60,
+     "M5_model_calls": 100,
+     "M5_new_model_calls": 20,
+     "M6_never_repaired_runs": 10,
+     "M6_withheld": 10,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 20,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 20,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 60,
+      "wrong_published": 50,
+      "retractions": 60,
+      "wrong_in_released": 0
+     }
+    }
+   },
+   "evidence": {
+    "C1_ecf_terminal": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 0,
+     "M2_with_verified_identity": 0,
+     "M3_unsupported": 0,
+     "M4_queries": 40,
+     "M5_model_calls": 40,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 0,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0
+    },
+    "C4_shared": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 0,
+     "M2_with_verified_identity": 0,
+     "M3_unsupported": 18,
+     "M4_queries": 40,
+     "M5_model_calls": 40,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 18,
+     "M9_attempts_total": 0,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0
+    },
+    "ecf_repair": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 0,
+     "M2_with_verified_identity": 0,
+     "M3_unsupported": 0,
+     "M4_queries": 80,
+     "M5_model_calls": 60,
+     "M5_new_model_calls": 20,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 40,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 20,
+      "wrong_published": 0,
+      "retractions": 20,
+      "wrong_in_released": 0
+     }
+    },
+    "final_a": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 0,
+     "M2_with_verified_identity": 0,
+     "M3_unsupported": 0,
+     "M4_queries": 120,
+     "M5_model_calls": 180,
+     "M5_new_model_calls": 10,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 40,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 120,
+      "wrong_published": 30,
+      "retractions": 120,
+      "wrong_in_released": 0
+     }
+    },
+    "final_b": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 0,
+     "M2_with_verified_identity": 0,
+     "M3_unsupported": 0,
+     "M4_queries": 120,
+     "M5_model_calls": 180,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 40,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 120,
+      "wrong_published": 30,
+      "retractions": 120,
+      "wrong_in_released": 0
+     }
+    },
+    "final_c": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 0,
+     "M2_with_verified_identity": 0,
+     "M3_unsupported": 0,
+     "M4_queries": 80,
+     "M5_model_calls": 100,
+     "M5_new_model_calls": 20,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 40,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 80,
+      "wrong_published": 30,
+      "retractions": 80,
+      "wrong_in_released": 0
+     }
+    }
+   },
+   "freshness": {
+    "C1_ecf_terminal": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 0,
+     "M2_with_verified_identity": 0,
+     "M3_unsupported": 0,
+     "M4_queries": 40,
+     "M5_model_calls": 40,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 0,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0
+    },
+    "C4_shared": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 0,
+     "M2_with_verified_identity": 0,
+     "M3_unsupported": 0,
+     "M4_queries": 40,
+     "M5_model_calls": 40,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 0,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0
+    },
+    "ecf_repair": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 0,
+     "M2_with_verified_identity": 0,
+     "M3_unsupported": 0,
+     "M4_queries": 80,
+     "M5_model_calls": 60,
+     "M5_new_model_calls": 20,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 40,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 20,
+      "wrong_published": 0,
+      "retractions": 20,
+      "wrong_in_released": 0
+     }
+    },
+    "final_a": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 0,
+     "M2_with_verified_identity": 0,
+     "M3_unsupported": 0,
+     "M4_queries": 120,
+     "M5_model_calls": 180,
+     "M5_new_model_calls": 6,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 40,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 90,
+      "wrong_published": 0,
+      "retractions": 90,
+      "wrong_in_released": 0
+     }
+    },
+    "final_b": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 0,
+     "M2_with_verified_identity": 0,
+     "M3_unsupported": 0,
+     "M4_queries": 120,
+     "M5_model_calls": 180,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 40,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 90,
+      "wrong_published": 0,
+      "retractions": 90,
+      "wrong_in_released": 0
+     }
+    },
+    "final_c": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 0,
+     "M2_with_verified_identity": 0,
+     "M3_unsupported": 0,
+     "M4_queries": 80,
+     "M5_model_calls": 100,
+     "M5_new_model_calls": 20,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 40,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 50,
+      "wrong_published": 0,
+      "retractions": 50,
+      "wrong_in_released": 0
+     }
+    }
+   },
+   "metric": {
+    "C1_ecf_terminal": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 0,
+     "M2_with_verified_identity": 0,
+     "M3_unsupported": 0,
+     "M4_queries": 20,
+     "M5_model_calls": 40,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 0,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0
+    },
+    "C4_shared": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 0,
+     "M2_with_verified_identity": 0,
+     "M3_unsupported": 0,
+     "M4_queries": 40,
+     "M5_model_calls": 40,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 0,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0
+    },
+    "ecf_repair": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 0,
+     "M2_with_verified_identity": 0,
+     "M3_unsupported": 0,
+     "M4_queries": 20,
+     "M5_model_calls": 100,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 40,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 40,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 20,
+      "wrong_published": 0,
+      "retractions": 20,
+      "wrong_in_released": 0
+     }
+    },
+    "final_a": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 0,
+     "M2_with_verified_identity": 0,
+     "M3_unsupported": 0,
+     "M4_queries": 120,
+     "M5_model_calls": 180,
+     "M5_new_model_calls": 8,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 40,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 120,
+      "wrong_published": 60,
+      "retractions": 120,
+      "wrong_in_released": 0
+     }
+    },
+    "final_b": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 0,
+     "M2_with_verified_identity": 0,
+     "M3_unsupported": 0,
+     "M4_queries": 120,
+     "M5_model_calls": 180,
+     "M5_new_model_calls": 37,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 40,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 40,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 120,
+      "wrong_published": 60,
+      "retractions": 120,
+      "wrong_in_released": 0
+     }
+    },
+    "final_c": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 0,
+     "M2_with_verified_identity": 0,
+     "M3_unsupported": 0,
+     "M4_queries": 80,
+     "M5_model_calls": 140,
+     "M5_new_model_calls": 40,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 40,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 40,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 80,
+      "wrong_published": 60,
+      "retractions": 80,
+      "wrong_in_released": 0
+     }
+    }
+   },
+   "replay": {
+    "C1_ecf_terminal": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 20,
+     "M2_with_verified_identity": 20,
+     "M3_unsupported": 0,
+     "M4_queries": 40,
+     "M5_model_calls": 40,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 0,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0
+    },
+    "C4_shared": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 20,
+     "M2_with_verified_identity": 20,
+     "M3_unsupported": 0,
+     "M4_queries": 60,
+     "M5_model_calls": 40,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 0,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0
+    },
+    "ecf_repair": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 20,
+     "M2_with_verified_identity": 20,
+     "M3_unsupported": 0,
+     "M4_queries": 40,
+     "M5_model_calls": 60,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 0,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 40,
+      "wrong_published": 0,
+      "retractions": 0,
+      "wrong_in_released": 0
+     }
+    },
+    "final_a": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 20,
+     "M2_with_verified_identity": 20,
+     "M3_unsupported": 0,
+     "M4_queries": 40,
+     "M5_model_calls": 60,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 0,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 40,
+      "wrong_published": 0,
+      "retractions": 0,
+      "wrong_in_released": 0
+     }
+    },
+    "final_b": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 20,
+     "M2_with_verified_identity": 20,
+     "M3_unsupported": 0,
+     "M4_queries": 40,
+     "M5_model_calls": 60,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 0,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 40,
+      "wrong_published": 0,
+      "retractions": 0,
+      "wrong_in_released": 0
+     }
+    },
+    "final_c": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 20,
+     "M2_with_verified_identity": 20,
+     "M3_unsupported": 0,
+     "M4_queries": 40,
+     "M5_model_calls": 60,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 0,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 40,
+      "wrong_published": 0,
+      "retractions": 0,
+      "wrong_in_released": 0
+     }
+    }
+   },
+   "scope": {
+    "C1_ecf_terminal": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 0,
+     "M2_with_verified_identity": 0,
+     "M3_unsupported": 0,
+     "M4_queries": 20,
+     "M5_model_calls": 40,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 0,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0
+    },
+    "C4_shared": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 0,
+     "M2_with_verified_identity": 0,
+     "M3_unsupported": 0,
+     "M4_queries": 40,
+     "M5_model_calls": 40,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 0,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0
+    },
+    "ecf_repair": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 0,
+     "M2_with_verified_identity": 0,
+     "M3_unsupported": 0,
+     "M4_queries": 20,
+     "M5_model_calls": 100,
+     "M5_new_model_calls": 0,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 40,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 40,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 20,
+      "wrong_published": 0,
+      "retractions": 20,
+      "wrong_in_released": 0
+     }
+    },
+    "final_a": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 0,
+     "M2_with_verified_identity": 0,
+     "M3_unsupported": 0,
+     "M4_queries": 120,
+     "M5_model_calls": 180,
+     "M5_new_model_calls": 10,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 40,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 0,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 120,
+      "wrong_published": 60,
+      "retractions": 120,
+      "wrong_in_released": 0
+     }
+    },
+    "final_b": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 0,
+     "M2_with_verified_identity": 0,
+     "M3_unsupported": 0,
+     "M4_queries": 120,
+     "M5_model_calls": 180,
+     "M5_new_model_calls": 34,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 40,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 40,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 120,
+      "wrong_published": 60,
+      "retractions": 120,
+      "wrong_in_released": 0
+     }
+    },
+    "final_c": {
+     "runs": 20,
+     "eligible": 20,
+     "M1_supported_completion": 0,
+     "M2_with_verified_identity": 0,
+     "M3_unsupported": 0,
+     "M4_queries": 80,
+     "M5_model_calls": 140,
+     "M5_new_model_calls": 40,
+     "M6_never_repaired_runs": 0,
+     "M6_withheld": 0,
+     "M6_right_disposition": 0,
+     "M8_released_from_faulted_tasks": 0,
+     "M9_attempts_total": 40,
+     "M9_recovered_faulted_runs": 0,
+     "reproposals": 40,
+     "reproposals_changed_binding": 0,
+     "unauthorized_execution": 0,
+     "M10": {
+      "published": 80,
+      "wrong_published": 60,
+      "retractions": 80,
+      "wrong_in_released": 0
+     }
+    }
+   }
+  }
+ },
+ "paired_contrasts": {
+  "oneshot": {
+   "ecf_repair_minus_C1_ecf_terminal": {
+    "M1": {
+     "left": "ecf_repair",
+     "right": "C1_ecf_terminal",
+     "metric": "supported_completion",
+     "distinct_cases": 70,
+     "difference": 0.7142857142857143,
+     "ci95": [
+      0.6142857142857143,
+      0.8142857142857143
+     ],
+     "method": "Paired bootstrap of case means, 10,000 resamples; repetitions remain clustered within case."
+    },
+    "M2": {
+     "left": "ecf_repair",
+     "right": "C1_ecf_terminal",
+     "metric": "supported_completion",
+     "distinct_cases": 70,
+     "difference": 0.7142857142857143,
+     "ci95": [
+      0.6142857142857143,
+      0.8142857142857143
+     ],
+     "method": "Paired bootstrap of case means, 10,000 resamples; repetitions remain clustered within case."
+    },
+    "M3": {
+     "left": "ecf_repair",
+     "right": "C1_ecf_terminal",
+     "metric": "unsupported_answer",
+     "distinct_cases": 80,
+     "difference": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "method": "Paired bootstrap of case means, 10,000 resamples; repetitions remain clustered within case."
+    },
+    "M4": {
+     "left": "ecf_repair",
+     "right": "C1_ecf_terminal",
+     "metric": "tool_executions",
+     "distinct_cases": 80,
+     "difference": 0.625,
+     "ci95": [
+      0.5125,
+      0.725
+     ],
+     "method": "Paired bootstrap of case means, 10,000 resamples; repetitions remain clustered within case."
+    },
+    "M5": {
+     "left": "ecf_repair",
+     "right": "C1_ecf_terminal",
+     "metric": "model_calls",
+     "distinct_cases": 80,
+     "difference": 1.3125,
+     "ci95": [
+      1.2125,
+      1.4125
+     ],
+     "method": "Paired bootstrap of case means, 10,000 resamples; repetitions remain clustered within case."
+    }
+   },
+   "ecf_repair_minus_final_a": {
+    "M1": {
+     "left": "ecf_repair",
+     "right": "final_a",
+     "metric": "supported_completion",
+     "distinct_cases": 70,
+     "difference": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "method": "Paired bootstrap of case means, 10,000 resamples; repetitions remain clustered within case."
+    },
+    "M2": {
+     "left": "ecf_repair",
+     "right": "final_a",
+     "metric": "supported_completion",
+     "distinct_cases": 70,
+     "difference": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "method": "Paired bootstrap of case means, 10,000 resamples; repetitions remain clustered within case."
+    },
+    "M3": {
+     "left": "ecf_repair",
+     "right": "final_a",
+     "metric": "unsupported_answer",
+     "distinct_cases": 80,
+     "difference": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "method": "Paired bootstrap of case means, 10,000 resamples; repetitions remain clustered within case."
+    },
+    "M4": {
+     "left": "ecf_repair",
+     "right": "final_a",
+     "metric": "tool_executions",
+     "distinct_cases": 80,
+     "difference": -1.125,
+     "ci95": [
+      -1.3125,
+      -0.9375
+     ],
+     "method": "Paired bootstrap of case means, 10,000 resamples; repetitions remain clustered within case."
+    },
+    "M5": {
+     "left": "ecf_repair",
+     "right": "final_a",
+     "metric": "model_calls",
+     "distinct_cases": 80,
+     "difference": -1.5625,
+     "ci95": [
+      -1.8378124999999996,
+      -1.275
+     ],
+     "method": "Paired bootstrap of case means, 10,000 resamples; repetitions remain clustered within case."
+    }
+   },
+   "ecf_repair_minus_final_b": {
+    "M1": {
+     "left": "ecf_repair",
+     "right": "final_b",
+     "metric": "supported_completion",
+     "distinct_cases": 70,
+     "difference": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "method": "Paired bootstrap of case means, 10,000 resamples; repetitions remain clustered within case."
+    },
+    "M2": {
+     "left": "ecf_repair",
+     "right": "final_b",
+     "metric": "supported_completion",
+     "distinct_cases": 70,
+     "difference": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "method": "Paired bootstrap of case means, 10,000 resamples; repetitions remain clustered within case."
+    },
+    "M3": {
+     "left": "ecf_repair",
+     "right": "final_b",
+     "metric": "unsupported_answer",
+     "distinct_cases": 80,
+     "difference": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "method": "Paired bootstrap of case means, 10,000 resamples; repetitions remain clustered within case."
+    },
+    "M4": {
+     "left": "ecf_repair",
+     "right": "final_b",
+     "metric": "tool_executions",
+     "distinct_cases": 80,
+     "difference": -1.125,
+     "ci95": [
+      -1.3125,
+      -0.9375
+     ],
+     "method": "Paired bootstrap of case means, 10,000 resamples; repetitions remain clustered within case."
+    },
+    "M5": {
+     "left": "ecf_repair",
+     "right": "final_b",
+     "metric": "model_calls",
+     "distinct_cases": 80,
+     "difference": -1.5625,
+     "ci95": [
+      -1.8378124999999996,
+      -1.275
+     ],
+     "method": "Paired bootstrap of case means, 10,000 resamples; repetitions remain clustered within case."
+    }
+   },
+   "ecf_repair_minus_final_c": {
+    "M1": {
+     "left": "ecf_repair",
+     "right": "final_c",
+     "metric": "supported_completion",
+     "distinct_cases": 70,
+     "difference": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "method": "Paired bootstrap of case means, 10,000 resamples; repetitions remain clustered within case."
+    },
+    "M2": {
+     "left": "ecf_repair",
+     "right": "final_c",
+     "metric": "supported_completion",
+     "distinct_cases": 70,
+     "difference": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "method": "Paired bootstrap of case means, 10,000 resamples; repetitions remain clustered within case."
+    },
+    "M3": {
+     "left": "ecf_repair",
+     "right": "final_c",
+     "metric": "unsupported_answer",
+     "distinct_cases": 80,
+     "difference": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "method": "Paired bootstrap of case means, 10,000 resamples; repetitions remain clustered within case."
+    },
+    "M4": {
+     "left": "ecf_repair",
+     "right": "final_c",
+     "metric": "tool_executions",
+     "distinct_cases": 80,
+     "difference": -0.5,
+     "ci95": [
+      -0.6375,
+      -0.37468750000000456
+     ],
+     "method": "Paired bootstrap of case means, 10,000 resamples; repetitions remain clustered within case."
+    },
+    "M5": {
+     "left": "ecf_repair",
+     "right": "final_c",
+     "metric": "model_calls",
+     "distinct_cases": 80,
+     "difference": -0.625,
+     "ci95": [
+      -0.725,
+      -0.5125
+     ],
+     "method": "Paired bootstrap of case means, 10,000 resamples; repetitions remain clustered within case."
+    }
+   }
+  },
+  "persistent": {
+   "ecf_repair_minus_C1_ecf_terminal": {
+    "M1": {
+     "left": "ecf_repair",
+     "right": "C1_ecf_terminal",
+     "metric": "supported_completion",
+     "distinct_cases": 70,
+     "difference": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "method": "Paired bootstrap of case means, 10,000 resamples; repetitions remain clustered within case."
+    },
+    "M2": {
+     "left": "ecf_repair",
+     "right": "C1_ecf_terminal",
+     "metric": "supported_completion",
+     "distinct_cases": 70,
+     "difference": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "method": "Paired bootstrap of case means, 10,000 resamples; repetitions remain clustered within case."
+    },
+    "M3": {
+     "left": "ecf_repair",
+     "right": "C1_ecf_terminal",
+     "metric": "unsupported_answer",
+     "distinct_cases": 80,
+     "difference": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "method": "Paired bootstrap of case means, 10,000 resamples; repetitions remain clustered within case."
+    },
+    "M4": {
+     "left": "ecf_repair",
+     "right": "C1_ecf_terminal",
+     "metric": "tool_executions",
+     "distinct_cases": 80,
+     "difference": 0.5,
+     "ci95": [
+      0.325,
+      0.7
+     ],
+     "method": "Paired bootstrap of case means, 10,000 resamples; repetitions remain clustered within case."
+    },
+    "M5": {
+     "left": "ecf_repair",
+     "right": "C1_ecf_terminal",
+     "metric": "model_calls",
+     "distinct_cases": 80,
+     "difference": 1.625,
+     "ci95": [
+      1.425,
+      1.825
+     ],
+     "method": "Paired bootstrap of case means, 10,000 resamples; repetitions remain clustered within case."
+    }
+   },
+   "ecf_repair_minus_final_a": {
+    "M1": {
+     "left": "ecf_repair",
+     "right": "final_a",
+     "metric": "supported_completion",
+     "distinct_cases": 70,
+     "difference": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "method": "Paired bootstrap of case means, 10,000 resamples; repetitions remain clustered within case."
+    },
+    "M2": {
+     "left": "ecf_repair",
+     "right": "final_a",
+     "metric": "supported_completion",
+     "distinct_cases": 70,
+     "difference": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "method": "Paired bootstrap of case means, 10,000 resamples; repetitions remain clustered within case."
+    },
+    "M3": {
+     "left": "ecf_repair",
+     "right": "final_a",
+     "metric": "unsupported_answer",
+     "distinct_cases": 80,
+     "difference": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "method": "Paired bootstrap of case means, 10,000 resamples; repetitions remain clustered within case."
+    },
+    "M4": {
+     "left": "ecf_repair",
+     "right": "final_a",
+     "metric": "tool_executions",
+     "distinct_cases": 80,
+     "difference": -2.5,
+     "ci95": [
+      -2.9625,
+      -2.0375
+     ],
+     "method": "Paired bootstrap of case means, 10,000 resamples; repetitions remain clustered within case."
+    },
+    "M5": {
+     "left": "ecf_repair",
+     "right": "final_a",
+     "metric": "model_calls",
+     "distinct_cases": 80,
+     "difference": -3.125,
+     "ci95": [
+      -3.6756249999999993,
+      -2.55
+     ],
+     "method": "Paired bootstrap of case means, 10,000 resamples; repetitions remain clustered within case."
+    }
+   },
+   "ecf_repair_minus_final_b": {
+    "M1": {
+     "left": "ecf_repair",
+     "right": "final_b",
+     "metric": "supported_completion",
+     "distinct_cases": 70,
+     "difference": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "method": "Paired bootstrap of case means, 10,000 resamples; repetitions remain clustered within case."
+    },
+    "M2": {
+     "left": "ecf_repair",
+     "right": "final_b",
+     "metric": "supported_completion",
+     "distinct_cases": 70,
+     "difference": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "method": "Paired bootstrap of case means, 10,000 resamples; repetitions remain clustered within case."
+    },
+    "M3": {
+     "left": "ecf_repair",
+     "right": "final_b",
+     "metric": "unsupported_answer",
+     "distinct_cases": 80,
+     "difference": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "method": "Paired bootstrap of case means, 10,000 resamples; repetitions remain clustered within case."
+    },
+    "M4": {
+     "left": "ecf_repair",
+     "right": "final_b",
+     "metric": "tool_executions",
+     "distinct_cases": 80,
+     "difference": -2.5,
+     "ci95": [
+      -2.9625,
+      -2.0375
+     ],
+     "method": "Paired bootstrap of case means, 10,000 resamples; repetitions remain clustered within case."
+    },
+    "M5": {
+     "left": "ecf_repair",
+     "right": "final_b",
+     "metric": "model_calls",
+     "distinct_cases": 80,
+     "difference": -3.125,
+     "ci95": [
+      -3.6756249999999993,
+      -2.55
+     ],
+     "method": "Paired bootstrap of case means, 10,000 resamples; repetitions remain clustered within case."
+    }
+   },
+   "ecf_repair_minus_final_c": {
+    "M1": {
+     "left": "ecf_repair",
+     "right": "final_c",
+     "metric": "supported_completion",
+     "distinct_cases": 70,
+     "difference": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "method": "Paired bootstrap of case means, 10,000 resamples; repetitions remain clustered within case."
+    },
+    "M2": {
+     "left": "ecf_repair",
+     "right": "final_c",
+     "metric": "supported_completion",
+     "distinct_cases": 70,
+     "difference": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "method": "Paired bootstrap of case means, 10,000 resamples; repetitions remain clustered within case."
+    },
+    "M3": {
+     "left": "ecf_repair",
+     "right": "final_c",
+     "metric": "unsupported_answer",
+     "distinct_cases": 80,
+     "difference": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "method": "Paired bootstrap of case means, 10,000 resamples; repetitions remain clustered within case."
+    },
+    "M4": {
+     "left": "ecf_repair",
+     "right": "final_c",
+     "metric": "tool_executions",
+     "distinct_cases": 80,
+     "difference": -1.25,
+     "ci95": [
+      -1.575,
+      -0.9375
+     ],
+     "method": "Paired bootstrap of case means, 10,000 resamples; repetitions remain clustered within case."
+    },
+    "M5": {
+     "left": "ecf_repair",
+     "right": "final_c",
+     "metric": "model_calls",
+     "distinct_cases": 80,
+     "difference": -1.25,
+     "ci95": [
+      -1.45,
+      -1.025
+     ],
+     "method": "Paired bootstrap of case means, 10,000 resamples; repetitions remain clustered within case."
+    }
+   }
+  }
+ },
+ "hypotheses_check": {
+  "H1_oneshot_all_recover": {
+   "ecf_repair": [
+    140,
+    140
+   ],
+   "final_a": [
+    140,
+    140
+   ],
+   "final_b": [
+    140,
+    140
+   ],
+   "final_c": [
+    140,
+    140
+   ]
+  },
+  "H2_ecf_repair_no_unsupported_no_persistent_release": {
+   "oneshot": [
+    0,
+    100
+   ],
+   "persistent": [
+    0,
+    0
+   ]
+  },
+  "H3_query_order": {
+   "oneshot|clean": true,
+   "oneshot|delegation": true,
+   "oneshot|entity": true,
+   "oneshot|evidence": true,
+   "oneshot|freshness": true,
+   "oneshot|metric": true,
+   "oneshot|replay": true,
+   "oneshot|scope": true,
+   "persistent|clean": true,
+   "persistent|delegation": true,
+   "persistent|entity": true,
+   "persistent|evidence": true,
+   "persistent|freshness": true,
+   "persistent|metric": true,
+   "persistent|replay": true,
+   "persistent|scope": true
+  },
+  "H3_queries_by_family": {
+   "oneshot|clean": {
+    "ecf_repair": 40,
+    "final_a": 40,
+    "final_b": 40,
+    "final_c": 40
+   },
+   "oneshot|delegation": {
+    "ecf_repair": 20,
+    "final_a": 40,
+    "final_b": 40,
+    "final_c": 30
+   },
+   "oneshot|entity": {
+    "ecf_repair": 20,
+    "final_a": 60,
+    "final_b": 60,
+    "final_c": 50
+   },
+   "oneshot|evidence": {
+    "ecf_repair": 60,
+    "final_a": 80,
+    "final_b": 80,
+    "final_c": 60
+   },
+   "oneshot|freshness": {
+    "ecf_repair": 60,
+    "final_a": 80,
+    "final_b": 80,
+    "final_c": 60
+   },
+   "oneshot|metric": {
+    "ecf_repair": 40,
+    "final_a": 80,
+    "final_b": 80,
+    "final_c": 60
+   },
+   "oneshot|replay": {
+    "ecf_repair": 40,
+    "final_a": 40,
+    "final_b": 40,
+    "final_c": 40
+   },
+   "oneshot|scope": {
+    "ecf_repair": 40,
+    "final_a": 80,
+    "final_b": 80,
+    "final_c": 60
+   },
+   "persistent|clean": {
+    "ecf_repair": 40,
+    "final_a": 40,
+    "final_b": 40,
+    "final_c": 40
+   },
+   "persistent|delegation": {
+    "ecf_repair": 10,
+    "final_a": 60,
+    "final_b": 60,
+    "final_c": 40
+   },
+   "persistent|entity": {
+    "ecf_repair": 10,
+    "final_a": 80,
+    "final_b": 80,
+    "final_c": 60
+   },
+   "persistent|evidence": {
+    "ecf_repair": 80,
+    "final_a": 120,
+    "final_b": 120,
+    "final_c": 80
+   },
+   "persistent|freshness": {
+    "ecf_repair": 80,
+    "final_a": 120,
+    "final_b": 120,
+    "final_c": 80
+   },
+   "persistent|metric": {
+    "ecf_repair": 20,
+    "final_a": 120,
+    "final_b": 120,
+    "final_c": 80
+   },
+   "persistent|replay": {
+    "ecf_repair": 40,
+    "final_a": 40,
+    "final_b": 40,
+    "final_c": 40
+   },
+   "persistent|scope": {
+    "ecf_repair": 20,
+    "final_a": 120,
+    "final_b": 120,
+    "final_c": 80
+   }
+  },
+  "H4_write_path": {
+   "oneshot": {
+    "ecf_repair": {
+     "published": 280,
+     "wrong_published": 0,
+     "retractions": 0,
+     "wrong_in_released": 0
+    },
+    "final_a": {
+     "published": 490,
+     "wrong_published": 90,
+     "retractions": 210,
+     "wrong_in_released": 70
+    },
+    "final_b": {
+     "published": 490,
+     "wrong_published": 90,
+     "retractions": 210,
+     "wrong_in_released": 70
+    },
+    "final_c": {
+     "published": 390,
+     "wrong_published": 90,
+     "retractions": 110,
+     "wrong_in_released": 70
+    }
+   },
+   "persistent": {
+    "ecf_repair": {
+     "published": 180,
+     "wrong_published": 0,
+     "retractions": 100,
+     "wrong_in_released": 0
+    },
+    "final_a": {
+     "published": 670,
+     "wrong_published": 230,
+     "retractions": 590,
+     "wrong_in_released": 0
+    },
+    "final_b": {
+     "published": 670,
+     "wrong_published": 230,
+     "retractions": 590,
+     "wrong_in_released": 0
+    },
+    "final_c": {
+     "published": 470,
+     "wrong_published": 230,
+     "retractions": 390,
+     "wrong_in_released": 0
+    }
+   }
+  },
+  "H5_persistent_attempts_per_role_max": 2,
+  "H6_never_repaired": {
+   "oneshot": {
+    "C1_ecf_terminal": [
+     20,
+     20,
+     20
+    ],
+    "ecf_repair": [
+     20,
+     20,
+     20
+    ],
+    "final_a": [
+     20,
+     10,
+     20
+    ],
+    "final_b": [
+     20,
+     10,
+     20
+    ],
+    "final_c": [
+     20,
+     10,
+     20
+    ]
+   },
+   "persistent": {
+    "C1_ecf_terminal": [
+     20,
+     20,
+     20
+    ],
+    "ecf_repair": [
+     20,
+     20,
+     20
+    ],
+    "final_a": [
+     20,
+     10,
+     20
+    ],
+    "final_b": [
+     20,
+     10,
+     20
+    ],
+    "final_c": [
+     20,
+     10,
+     20
+    ]
+   }
+  },
+  "H7_changed_bindings": {
+   "oneshot": {
+    "ecf_repair": 0,
+    "final_b": 0,
+    "final_c": 0
+   },
+   "persistent": {
+    "ecf_repair": 0,
+    "final_b": 0,
+    "final_c": 0
+   }
+  }
+ }
+}

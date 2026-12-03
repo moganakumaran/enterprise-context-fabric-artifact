@@ -1,0 +1,22 @@
+{
+ "status": "Stale-at-registration mutants; lock verified; US$0.",
+ "mutants": 240,
+ "released_by_mask": {
+  "none|open": 0,
+  "E0|open": 0,
+  "E0|closed": 0,
+  "E1|open": 0,
+  "E1|closed": 0,
+  "E2|open": 0,
+  "E2|closed": 0,
+  "E3|open": 0,
+  "E3|closed": 0,
+  "E4|open": 0,
+  "E4|closed": 0,
+  "E5|open": 240,
+  "E5|closed": 0,
+  "E3+E5|open": 240,
+  "E3+E5|closed": 0
+ },
+ "prediction_misses": []
+}

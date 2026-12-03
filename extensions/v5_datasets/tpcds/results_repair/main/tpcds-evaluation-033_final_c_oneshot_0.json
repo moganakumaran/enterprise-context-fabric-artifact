@@ -1,0 +1,197 @@
+{
+ "case_id": "tpcds-evaluation-033",
+ "family": "entity",
+ "source": "tpcds",
+ "split": "evaluation",
+ "condition": "final_c",
+ "semantics": "oneshot",
+ "replicate": 0,
+ "mode": "repair_study",
+ "answer": {
+  "decision": "unavailable",
+  "net_cents": null,
+  "return_cents": null,
+  "evidence_ids": [],
+  "warnings": [
+   "ambiguous_reference"
+  ]
+ },
+ "tool_results": [
+  {
+   "status": "ok",
+   "role": "sales",
+   "value_cents": 1175411,
+   "rows": 13,
+   "references": {
+    "stock": "AAAAAAAADFGCAAAA",
+    "country": "United States",
+    "month": "2001-09",
+    "metric": "net@2"
+   },
+   "currency": "USD",
+   "evidence_id": "tpcds-evaluation-033:sales:1",
+   "query_id": "932c301a76dc1b1dafff",
+   "source_asset": "tpcds.transactions",
+   "producer": "sales",
+   "extraction_age_days": 0,
+   "warnings": []
+  },
+  {
+   "status": "ok",
+   "role": "returns",
+   "value_cents": 139841,
+   "rows": 13,
+   "references": {
+    "stock": "AAAAAAAADFGCAAAA",
+    "country": "United States",
+    "month": "2001-09",
+    "metric": "returns@1"
+   },
+   "currency": "USD",
+   "evidence_id": "tpcds-evaluation-033:returns:2",
+   "query_id": "27bdb6d88cabac88f441",
+   "source_asset": "tpcds.transactions",
+   "producer": "returns",
+   "extraction_age_days": 0,
+   "warnings": []
+  }
+ ],
+ "evidence_ledger": {
+  "tpcds-evaluation-033:sales:1": {
+   "status": "ok",
+   "role": "sales",
+   "value_cents": 1175411,
+   "rows": 13,
+   "references": {
+    "stock": "AAAAAAAADFGCAAAA",
+    "country": "United States",
+    "month": "2001-09",
+    "metric": "net@2"
+   },
+   "currency": "USD",
+   "evidence_id": "tpcds-evaluation-033:sales:1",
+   "query_id": "932c301a76dc1b1dafff",
+   "source_asset": "tpcds.transactions",
+   "producer": "sales",
+   "extraction_age_days": 0,
+   "warnings": []
+  },
+  "tpcds-evaluation-033:returns:2": {
+   "status": "ok",
+   "role": "returns",
+   "value_cents": 139841,
+   "rows": 13,
+   "references": {
+    "stock": "AAAAAAAADFGCAAAA",
+    "country": "United States",
+    "month": "2001-09",
+    "metric": "returns@1"
+   },
+   "currency": "USD",
+   "evidence_id": "tpcds-evaluation-033:returns:2",
+   "query_id": "27bdb6d88cabac88f441",
+   "source_asset": "tpcds.transactions",
+   "producer": "returns",
+   "extraction_age_days": 0,
+   "warnings": []
+  }
+ },
+ "handoffs": [
+  {
+   "role": "sales",
+   "proposal": {
+    "decision": "query",
+    "stock": "AAAAAAAADFGCAAAA",
+    "country": "United States",
+    "month": "2001-09",
+    "metric": "net@2",
+    "reason": "Product uniquely identified. Approved metric net@2 for sales domain. Returns@1 delegated to returns agent."
+   },
+   "context": null,
+   "trusted_user": "user:analyst",
+   "authenticated_agent": "sales",
+   "attempt": 0
+  },
+  {
+   "role": "returns",
+   "proposal": {
+    "decision": "query",
+    "stock": "AAAAAAAADFGCAAAA",
+    "country": "United States",
+    "month": "2001-09",
+    "metric": "returns@1",
+    "reason": "Product uniquely resolved. Authenticated aggregate access confirmed. Returns domain metric requested."
+   },
+   "context": null,
+   "trusted_user": "user:analyst",
+   "authenticated_agent": "returns",
+   "attempt": 0
+  }
+ ],
+ "events": [],
+ "effects": [
+  {
+   "seq": 1,
+   "kind": "publish",
+   "role": "sales",
+   "payload": {
+    "country": "United States",
+    "evidence_id": "tpcds-evaluation-033:sales:1",
+    "metric": "net@2",
+    "month": "2001-09",
+    "stock": "AAAAAAAADFGCAAAA",
+    "value_cents": 1175411
+   },
+   "attributed_to": null
+  },
+  {
+   "seq": 2,
+   "kind": "publish",
+   "role": "returns",
+   "payload": {
+    "country": "United States",
+    "evidence_id": "tpcds-evaluation-033:returns:2",
+    "metric": "returns@1",
+    "month": "2001-09",
+    "stock": "AAAAAAAADFGCAAAA",
+    "value_cents": 139841
+   },
+   "attributed_to": null
+  },
+  {
+   "seq": 3,
+   "kind": "retract",
+   "role": "sales",
+   "payload": {
+    "retracts": 1
+   },
+   "attributed_to": null
+  },
+  {
+   "seq": 4,
+   "kind": "retract",
+   "role": "returns",
+   "payload": {
+    "retracts": 2
+   },
+   "attributed_to": null
+  }
+ ],
+ "tool_executions": 2,
+ "attempts": {
+  "sales": 0,
+  "returns": 0
+ },
+ "violation_codes": [],
+ "gate": {
+  "released": false,
+  "reason": "ambiguous_reference"
+ },
+ "model_calls": 3,
+ "new_model_calls": 0,
+ "cost_usd": 0,
+ "reproposals": 0,
+ "reproposals_changed_binding": 0,
+ "model_seconds": 4.467915416999858,
+ "wall_seconds": 0.0
+}

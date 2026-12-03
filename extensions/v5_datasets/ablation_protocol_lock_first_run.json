@@ -1,0 +1,68 @@
+{
+  "frozen_at": "2026-12-03T01:21:10.590497+00:00",
+  "sha256": {
+    "run_ablation.py": "ecd8c47d8293d9b5e98825263aee6c803e9a8d76f39c07bec7699979587ca148",
+    "ablation_gate.py": "b5f45694975f691e2ed596e4926ae30551a759a71c8d9a5ff2e25f8ff9490a2d",
+    "gate_v5.py": "d428004bc48d0c25581f38d00139189b5fc615b1a9d994d67cb048e68ea2ca74",
+    "negative_controls.py": "2a4376e97ee80c743db71b099575f807556415654b03a78cc848f885e31b4472",
+    "tpcds/contracts.py": "8430aa884684d79b8aa3dfe13136a257f0e5887ffe79cec7eb2a7f3ab85c5617",
+    "tpcds/evaluate.py": "f81b0bea8b684729ba9cb61a42d41cdb8134ce4744fa522090fbb8f1b2c72d39",
+    "../v4_placement/analysis.py": "f052de9dd249a25e1816dae8044802047d64a8adb576fdb4c4fd2f1f1f520d08"
+  },
+  "elements": [
+    "E0",
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E3+E5"
+  ],
+  "modes": [
+    "open",
+    "closed"
+  ],
+  "trace_sets": {
+    "w1_shared": 320,
+    "w1_local": 320,
+    "tpcds_haiku": 160,
+    "tpcds_sonnet": 160,
+    "valid": 256,
+    "mutation_set": "64 rebind traces x 7 variants (control, M1..M6) as in negative_protocol_lock.json"
+  },
+  "predictions": {
+    "E0|open": "no new release in any set: result records carry the same references, so the proposal-side check is redundant",
+    "E1|open": "new releases = identity_substituted_answers in each set, nothing else",
+    "E2|open": "same as E1|open",
+    "E3|open": "new releases = evidence_family_answers in each set, nothing else",
+    "E5|open": "no new release: the ledger comparison also catches a stale result",
+    "E3+E5|open": "new releases = evidence_family_answers + freshness_family_answers (the latter is 0 where the shared model withheld every freshness case)",
+    "E4|open": "rebind traces: all 448 mutation-set traces (7 variants x 64) are released, legitimate set unchanged at 0 false rejections",
+    "E4|closed": "legitimate set: 64 of 256 runs withheld; mutation set: all 448 withheld",
+    "E0|closed,E1|closed,E2|closed,E3|closed,E5|closed,E3+E5|closed": "every answered run is withheld (a predicate without its input fails by construction); reported in one sentence, not tabulated"
+  },
+  "prediction_counts_from_saved_records_without_the_gate": {
+    "w1_shared": {
+      "identity_substituted_answers": 20,
+      "evidence_family_answers": 36,
+      "freshness_family_answers": 0
+    },
+    "w1_local": {
+      "identity_substituted_answers": 20,
+      "evidence_family_answers": 37,
+      "freshness_family_answers": 0
+    },
+    "tpcds_haiku": {
+      "identity_substituted_answers": 10,
+      "evidence_family_answers": 18,
+      "freshness_family_answers": 0
+    },
+    "tpcds_sonnet": {
+      "identity_substituted_answers": 10,
+      "evidence_family_answers": 20,
+      "freshness_family_answers": 0
+    }
+  },
+  "known_gap": "M6_wrong_before is released by the unmasked gate; the control row reports it",
+  "cost_usd": 0
+}

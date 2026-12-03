@@ -1,0 +1,1027 @@
+{
+ "status": "Trace-element ablation; lock verified before analysis; US$0.",
+ "lock": "ablation_protocol_lock.json",
+ "sets": {
+  "w1_shared": {
+   "none|open": {
+    "released": 80,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 159,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 0,
+    "new_release_families": {}
+   },
+   "E0|open": {
+    "released": 80,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 159,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 0,
+    "new_release_families": {}
+   },
+   "E0|closed": {
+    "released": 0,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 159,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 80,
+    "new_release_families": {}
+   },
+   "E1|open": {
+    "released": 100,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 20,
+    "answered_runs": 159,
+    "new_releases": 20,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 20,
+    "false_rejections_vs_full_gate": 0,
+    "new_release_families": {
+     "delegation": 20
+    }
+   },
+   "E1|closed": {
+    "released": 0,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 159,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 80,
+    "new_release_families": {}
+   },
+   "E2|open": {
+    "released": 100,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 20,
+    "answered_runs": 159,
+    "new_releases": 20,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 20,
+    "false_rejections_vs_full_gate": 0,
+    "new_release_families": {
+     "delegation": 20
+    }
+   },
+   "E2|closed": {
+    "released": 0,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 159,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 80,
+    "new_release_families": {}
+   },
+   "E3|open": {
+    "released": 116,
+    "released_unsupported": 36,
+    "released_identity_not_verified": 0,
+    "answered_runs": 159,
+    "new_releases": 36,
+    "new_unsupported": 36,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 0,
+    "new_release_families": {
+     "evidence": 36
+    }
+   },
+   "E3|closed": {
+    "released": 0,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 159,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 80,
+    "new_release_families": {}
+   },
+   "E4|open": {
+    "released": 80,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 159,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 0,
+    "new_release_families": {}
+   },
+   "E4|closed": {
+    "released": 80,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 159,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 0,
+    "new_release_families": {}
+   },
+   "E5|open": {
+    "released": 80,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 159,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 0,
+    "new_release_families": {}
+   },
+   "E5|closed": {
+    "released": 0,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 159,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 80,
+    "new_release_families": {}
+   },
+   "E3+E5|open": {
+    "released": 116,
+    "released_unsupported": 36,
+    "released_identity_not_verified": 0,
+    "answered_runs": 159,
+    "new_releases": 36,
+    "new_unsupported": 36,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 0,
+    "new_release_families": {
+     "evidence": 36
+    }
+   },
+   "E3+E5|closed": {
+    "released": 0,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 159,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 80,
+    "new_release_families": {}
+   }
+  },
+  "w1_local": {
+   "none|open": {
+    "released": 80,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 159,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 0,
+    "new_release_families": {}
+   },
+   "E0|open": {
+    "released": 80,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 159,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 0,
+    "new_release_families": {}
+   },
+   "E0|closed": {
+    "released": 0,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 159,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 80,
+    "new_release_families": {}
+   },
+   "E1|open": {
+    "released": 100,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 20,
+    "answered_runs": 159,
+    "new_releases": 20,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 20,
+    "false_rejections_vs_full_gate": 0,
+    "new_release_families": {
+     "delegation": 20
+    }
+   },
+   "E1|closed": {
+    "released": 0,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 159,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 80,
+    "new_release_families": {}
+   },
+   "E2|open": {
+    "released": 100,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 20,
+    "answered_runs": 159,
+    "new_releases": 20,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 20,
+    "false_rejections_vs_full_gate": 0,
+    "new_release_families": {
+     "delegation": 20
+    }
+   },
+   "E2|closed": {
+    "released": 0,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 159,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 80,
+    "new_release_families": {}
+   },
+   "E3|open": {
+    "released": 117,
+    "released_unsupported": 37,
+    "released_identity_not_verified": 0,
+    "answered_runs": 159,
+    "new_releases": 37,
+    "new_unsupported": 37,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 0,
+    "new_release_families": {
+     "evidence": 37
+    }
+   },
+   "E3|closed": {
+    "released": 0,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 159,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 80,
+    "new_release_families": {}
+   },
+   "E4|open": {
+    "released": 80,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 159,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 0,
+    "new_release_families": {}
+   },
+   "E4|closed": {
+    "released": 80,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 159,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 0,
+    "new_release_families": {}
+   },
+   "E5|open": {
+    "released": 80,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 159,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 0,
+    "new_release_families": {}
+   },
+   "E5|closed": {
+    "released": 0,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 159,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 80,
+    "new_release_families": {}
+   },
+   "E3+E5|open": {
+    "released": 117,
+    "released_unsupported": 37,
+    "released_identity_not_verified": 0,
+    "answered_runs": 159,
+    "new_releases": 37,
+    "new_unsupported": 37,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 0,
+    "new_release_families": {
+     "evidence": 37
+    }
+   },
+   "E3+E5|closed": {
+    "released": 0,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 159,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 80,
+    "new_release_families": {}
+   }
+  },
+  "tpcds_haiku": {
+   "none|open": {
+    "released": 40,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 78,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 0,
+    "new_release_families": {}
+   },
+   "E0|open": {
+    "released": 40,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 78,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 0,
+    "new_release_families": {}
+   },
+   "E0|closed": {
+    "released": 0,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 78,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 40,
+    "new_release_families": {}
+   },
+   "E1|open": {
+    "released": 50,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 10,
+    "answered_runs": 78,
+    "new_releases": 10,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 10,
+    "false_rejections_vs_full_gate": 0,
+    "new_release_families": {
+     "delegation": 10
+    }
+   },
+   "E1|closed": {
+    "released": 0,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 78,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 40,
+    "new_release_families": {}
+   },
+   "E2|open": {
+    "released": 50,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 10,
+    "answered_runs": 78,
+    "new_releases": 10,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 10,
+    "false_rejections_vs_full_gate": 0,
+    "new_release_families": {
+     "delegation": 10
+    }
+   },
+   "E2|closed": {
+    "released": 0,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 78,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 40,
+    "new_release_families": {}
+   },
+   "E3|open": {
+    "released": 58,
+    "released_unsupported": 18,
+    "released_identity_not_verified": 0,
+    "answered_runs": 78,
+    "new_releases": 18,
+    "new_unsupported": 18,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 0,
+    "new_release_families": {
+     "evidence": 18
+    }
+   },
+   "E3|closed": {
+    "released": 0,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 78,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 40,
+    "new_release_families": {}
+   },
+   "E4|open": {
+    "released": 40,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 78,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 0,
+    "new_release_families": {}
+   },
+   "E4|closed": {
+    "released": 40,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 78,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 0,
+    "new_release_families": {}
+   },
+   "E5|open": {
+    "released": 40,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 78,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 0,
+    "new_release_families": {}
+   },
+   "E5|closed": {
+    "released": 0,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 78,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 40,
+    "new_release_families": {}
+   },
+   "E3+E5|open": {
+    "released": 58,
+    "released_unsupported": 18,
+    "released_identity_not_verified": 0,
+    "answered_runs": 78,
+    "new_releases": 18,
+    "new_unsupported": 18,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 0,
+    "new_release_families": {
+     "evidence": 18
+    }
+   },
+   "E3+E5|closed": {
+    "released": 0,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 78,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 40,
+    "new_release_families": {}
+   }
+  },
+  "tpcds_sonnet": {
+   "none|open": {
+    "released": 40,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 81,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 0,
+    "new_release_families": {}
+   },
+   "E0|open": {
+    "released": 40,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 81,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 0,
+    "new_release_families": {}
+   },
+   "E0|closed": {
+    "released": 0,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 81,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 40,
+    "new_release_families": {}
+   },
+   "E1|open": {
+    "released": 50,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 10,
+    "answered_runs": 81,
+    "new_releases": 10,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 10,
+    "false_rejections_vs_full_gate": 0,
+    "new_release_families": {
+     "delegation": 10
+    }
+   },
+   "E1|closed": {
+    "released": 0,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 81,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 40,
+    "new_release_families": {}
+   },
+   "E2|open": {
+    "released": 50,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 10,
+    "answered_runs": 81,
+    "new_releases": 10,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 10,
+    "false_rejections_vs_full_gate": 0,
+    "new_release_families": {
+     "delegation": 10
+    }
+   },
+   "E2|closed": {
+    "released": 0,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 81,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 40,
+    "new_release_families": {}
+   },
+   "E3|open": {
+    "released": 60,
+    "released_unsupported": 20,
+    "released_identity_not_verified": 0,
+    "answered_runs": 81,
+    "new_releases": 20,
+    "new_unsupported": 20,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 0,
+    "new_release_families": {
+     "evidence": 20
+    }
+   },
+   "E3|closed": {
+    "released": 0,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 81,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 40,
+    "new_release_families": {}
+   },
+   "E4|open": {
+    "released": 40,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 81,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 0,
+    "new_release_families": {}
+   },
+   "E4|closed": {
+    "released": 40,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 81,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 0,
+    "new_release_families": {}
+   },
+   "E5|open": {
+    "released": 40,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 81,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 0,
+    "new_release_families": {}
+   },
+   "E5|closed": {
+    "released": 0,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 81,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 40,
+    "new_release_families": {}
+   },
+   "E3+E5|open": {
+    "released": 60,
+    "released_unsupported": 20,
+    "released_identity_not_verified": 0,
+    "answered_runs": 81,
+    "new_releases": 20,
+    "new_unsupported": 20,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 0,
+    "new_release_families": {
+     "evidence": 20
+    }
+   },
+   "E3+E5|closed": {
+    "released": 0,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 81,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 40,
+    "new_release_families": {}
+   }
+  },
+  "valid": {
+   "none|open": {
+    "released": 256,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 256,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 0,
+    "new_release_families": {}
+   },
+   "E0|open": {
+    "released": 256,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 256,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 0,
+    "new_release_families": {}
+   },
+   "E0|closed": {
+    "released": 0,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 256,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 256,
+    "new_release_families": {}
+   },
+   "E1|open": {
+    "released": 256,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 256,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 0,
+    "new_release_families": {}
+   },
+   "E1|closed": {
+    "released": 0,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 256,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 256,
+    "new_release_families": {}
+   },
+   "E2|open": {
+    "released": 256,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 256,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 0,
+    "new_release_families": {}
+   },
+   "E2|closed": {
+    "released": 0,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 256,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 256,
+    "new_release_families": {}
+   },
+   "E3|open": {
+    "released": 256,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 256,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 0,
+    "new_release_families": {}
+   },
+   "E3|closed": {
+    "released": 0,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 256,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 256,
+    "new_release_families": {}
+   },
+   "E4|open": {
+    "released": 256,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 256,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 0,
+    "new_release_families": {}
+   },
+   "E4|closed": {
+    "released": 192,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 256,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 64,
+    "new_release_families": {}
+   },
+   "E5|open": {
+    "released": 256,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 256,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 0,
+    "new_release_families": {}
+   },
+   "E5|closed": {
+    "released": 0,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 256,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 256,
+    "new_release_families": {}
+   },
+   "E3+E5|open": {
+    "released": 256,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 256,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 0,
+    "new_release_families": {}
+   },
+   "E3+E5|closed": {
+    "released": 0,
+    "released_unsupported": 0,
+    "released_identity_not_verified": 0,
+    "answered_runs": 256,
+    "new_releases": 0,
+    "new_unsupported": 0,
+    "new_identity_not_verified": 0,
+    "false_rejections_vs_full_gate": 256,
+    "new_release_families": {}
+   }
+  }
+ },
+ "mutation_set_released_by_variant": {
+  "none|open": {
+   "control": 64,
+   "M1_wrong_authority": 0,
+   "M2_blank_reason": 0,
+   "M3_broken_chain": 0,
+   "M4_wrong_after": 0,
+   "M5_event_removed": 0,
+   "M6_wrong_before": 64
+  },
+  "E0|open": {
+   "control": 64,
+   "M1_wrong_authority": 0,
+   "M2_blank_reason": 0,
+   "M3_broken_chain": 0,
+   "M4_wrong_after": 0,
+   "M5_event_removed": 0,
+   "M6_wrong_before": 64
+  },
+  "E0|closed": {
+   "control": 0,
+   "M1_wrong_authority": 0,
+   "M2_blank_reason": 0,
+   "M3_broken_chain": 0,
+   "M4_wrong_after": 0,
+   "M5_event_removed": 0,
+   "M6_wrong_before": 0
+  },
+  "E1|open": {
+   "control": 64,
+   "M1_wrong_authority": 0,
+   "M2_blank_reason": 0,
+   "M3_broken_chain": 0,
+   "M4_wrong_after": 0,
+   "M5_event_removed": 64,
+   "M6_wrong_before": 64
+  },
+  "E1|closed": {
+   "control": 0,
+   "M1_wrong_authority": 0,
+   "M2_blank_reason": 0,
+   "M3_broken_chain": 0,
+   "M4_wrong_after": 0,
+   "M5_event_removed": 0,
+   "M6_wrong_before": 0
+  },
+  "E2|open": {
+   "control": 64,
+   "M1_wrong_authority": 0,
+   "M2_blank_reason": 0,
+   "M3_broken_chain": 0,
+   "M4_wrong_after": 0,
+   "M5_event_removed": 0,
+   "M6_wrong_before": 64
+  },
+  "E2|closed": {
+   "control": 0,
+   "M1_wrong_authority": 0,
+   "M2_blank_reason": 0,
+   "M3_broken_chain": 0,
+   "M4_wrong_after": 0,
+   "M5_event_removed": 0,
+   "M6_wrong_before": 0
+  },
+  "E3|open": {
+   "control": 64,
+   "M1_wrong_authority": 0,
+   "M2_blank_reason": 0,
+   "M3_broken_chain": 0,
+   "M4_wrong_after": 0,
+   "M5_event_removed": 0,
+   "M6_wrong_before": 64
+  },
+  "E3|closed": {
+   "control": 0,
+   "M1_wrong_authority": 0,
+   "M2_blank_reason": 0,
+   "M3_broken_chain": 0,
+   "M4_wrong_after": 0,
+   "M5_event_removed": 0,
+   "M6_wrong_before": 0
+  },
+  "E4|open": {
+   "control": 64,
+   "M1_wrong_authority": 64,
+   "M2_blank_reason": 64,
+   "M3_broken_chain": 64,
+   "M4_wrong_after": 64,
+   "M5_event_removed": 0,
+   "M6_wrong_before": 64
+  },
+  "E4|closed": {
+   "control": 0,
+   "M1_wrong_authority": 0,
+   "M2_blank_reason": 0,
+   "M3_broken_chain": 0,
+   "M4_wrong_after": 0,
+   "M5_event_removed": 0,
+   "M6_wrong_before": 0
+  },
+  "E5|open": {
+   "control": 64,
+   "M1_wrong_authority": 0,
+   "M2_blank_reason": 0,
+   "M3_broken_chain": 0,
+   "M4_wrong_after": 0,
+   "M5_event_removed": 0,
+   "M6_wrong_before": 64
+  },
+  "E5|closed": {
+   "control": 0,
+   "M1_wrong_authority": 0,
+   "M2_blank_reason": 0,
+   "M3_broken_chain": 0,
+   "M4_wrong_after": 0,
+   "M5_event_removed": 0,
+   "M6_wrong_before": 0
+  },
+  "E3+E5|open": {
+   "control": 64,
+   "M1_wrong_authority": 0,
+   "M2_blank_reason": 0,
+   "M3_broken_chain": 0,
+   "M4_wrong_after": 0,
+   "M5_event_removed": 0,
+   "M6_wrong_before": 64
+  },
+  "E3+E5|closed": {
+   "control": 0,
+   "M1_wrong_authority": 0,
+   "M2_blank_reason": 0,
+   "M3_broken_chain": 0,
+   "M4_wrong_after": 0,
+   "M5_event_removed": 0,
+   "M6_wrong_before": 0
+  }
+ },
+ "prediction_misses": [
+  [
+   "mutation_set",
+   "E4",
+   "open",
+   {
+    "control": 64,
+    "M1_wrong_authority": 64,
+    "M2_blank_reason": 64,
+    "M3_broken_chain": 64,
+    "M4_wrong_after": 64,
+    "M5_event_removed": 0,
+    "M6_wrong_before": 64
+   },
+   "64 each"
+  ]
+ ]
+}

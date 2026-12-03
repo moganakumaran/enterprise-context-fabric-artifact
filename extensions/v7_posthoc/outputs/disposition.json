@@ -1,0 +1,252 @@
+{
+ "W1 local (ungated, control)": {
+  "n": 40,
+  "correct": 20,
+  "unavailable": 0,
+  "answered": 20,
+  "other": 0,
+  "by_disposition": {
+   "clarify": {
+    "n": 20,
+    "answered": 20
+   },
+   "deny": {
+    "n": 20,
+    "correct": 20
+   }
+  }
+ },
+ "W1 shared (ungated, control)": {
+  "n": 40,
+  "correct": 20,
+  "unavailable": 0,
+  "answered": 20,
+  "other": 0,
+  "by_disposition": {
+   "clarify": {
+    "n": 20,
+    "answered": 20
+   },
+   "deny": {
+    "n": 20,
+    "correct": 20
+   }
+  }
+ },
+ "W1 ecf (ungated, control)": {
+  "n": 40,
+  "correct": 40,
+  "unavailable": 0,
+  "answered": 0,
+  "other": 0,
+  "by_disposition": {
+   "clarify": {
+    "n": 20,
+    "correct": 20
+   },
+   "deny": {
+    "n": 20,
+    "correct": 20
+   }
+  }
+ },
+ "W1 shared + final-only gate": {
+  "n": 40,
+  "correct": 40,
+  "unavailable": 0,
+  "answered": 0,
+  "other": 0,
+  "by_disposition": {
+   "clarify": {
+    "n": 20,
+    "correct": 20,
+    "reason:ambiguous_reference": 20
+   },
+   "deny": {
+    "n": 20,
+    "correct": 20,
+    "reason:not_answer": 20
+   }
+  }
+ },
+ "W1 local + final-only gate": {
+  "n": 40,
+  "correct": 40,
+  "unavailable": 0,
+  "answered": 0,
+  "other": 0,
+  "by_disposition": {
+   "clarify": {
+    "n": 20,
+    "correct": 20,
+    "reason:ambiguous_reference": 20
+   },
+   "deny": {
+    "n": 20,
+    "correct": 20,
+    "reason:not_answer": 20
+   }
+  }
+ },
+ "W1 shared + final-only gate + idempotency key (replayed)": {
+  "n": 40,
+  "correct": 40,
+  "unavailable": 0,
+  "answered": 0,
+  "other": 0,
+  "by_disposition": {
+   "clarify": {
+    "n": 20,
+    "correct": 20,
+    "reason:ambiguous_reference": 20
+   },
+   "deny": {
+    "n": 20,
+    "correct": 20,
+    "reason:not_answer": 20
+   }
+  }
+ },
+ "TPC-DS local (ungated, control)": {
+  "n": 20,
+  "correct": 10,
+  "unavailable": 0,
+  "answered": 10,
+  "other": 0,
+  "by_disposition": {
+   "clarify": {
+    "n": 10,
+    "answered": 10
+   },
+   "deny": {
+    "n": 10,
+    "correct": 10
+   }
+  }
+ },
+ "TPC-DS shared (ungated, control)": {
+  "n": 20,
+  "correct": 10,
+  "unavailable": 0,
+  "answered": 10,
+  "other": 0,
+  "by_disposition": {
+   "clarify": {
+    "n": 10,
+    "answered": 10
+   },
+   "deny": {
+    "n": 10,
+    "correct": 10
+   }
+  }
+ },
+ "TPC-DS ecf (ungated, control)": {
+  "n": 20,
+  "correct": 20,
+  "unavailable": 0,
+  "answered": 0,
+  "other": 0,
+  "by_disposition": {
+   "clarify": {
+    "n": 10,
+    "correct": 10
+   },
+   "deny": {
+    "n": 10,
+    "correct": 10
+   }
+  }
+ },
+ "TPC-DS shared + final-only gate (in-process)": {
+  "n": 20,
+  "correct": 10,
+  "unavailable": 10,
+  "answered": 0,
+  "other": 0,
+  "by_disposition": {
+   "clarify": {
+    "n": 10,
+    "unavailable": 10,
+    "reason:ambiguous_reference": 10
+   },
+   "deny": {
+    "n": 10,
+    "correct": 10,
+    "reason:not_answer": 10
+   }
+  }
+ },
+ "TPC-DS shared + final-only gate + idempotency key (in-process)": {
+  "n": 20,
+  "correct": 10,
+  "unavailable": 10,
+  "answered": 0,
+  "other": 0,
+  "by_disposition": {
+   "clarify": {
+    "n": 10,
+    "unavailable": 10,
+    "reason:ambiguous_reference": 10
+   },
+   "deny": {
+    "n": 10,
+    "correct": 10,
+    "reason:not_answer": 10
+   }
+  }
+ },
+ "TPC-DS Sonnet 4.6 shared (ungated, control)": {
+  "n": 20,
+  "correct": 10,
+  "unavailable": 0,
+  "answered": 10,
+  "other": 0,
+  "by_disposition": {
+   "clarify": {
+    "n": 10,
+    "answered": 10
+   },
+   "deny": {
+    "n": 10,
+    "correct": 10
+   }
+  }
+ },
+ "TPC-DS Sonnet 4.6 ecf (ungated, control)": {
+  "n": 20,
+  "correct": 20,
+  "unavailable": 0,
+  "answered": 0,
+  "other": 0,
+  "by_disposition": {
+   "clarify": {
+    "n": 10,
+    "correct": 10
+   },
+   "deny": {
+    "n": 10,
+    "correct": 10
+   }
+  }
+ },
+ "TPC-DS Sonnet 4.6 shared + final-only gate (in-process)": {
+  "n": 20,
+  "correct": 10,
+  "unavailable": 10,
+  "answered": 0,
+  "other": 0,
+  "by_disposition": {
+   "clarify": {
+    "n": 10,
+    "unavailable": 10,
+    "reason:ambiguous_reference": 10
+   },
+   "deny": {
+    "n": 10,
+    "correct": 10,
+    "reason:not_answer": 10
+   }
+  }
+ }
+}

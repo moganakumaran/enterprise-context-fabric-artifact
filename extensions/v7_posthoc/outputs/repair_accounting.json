@@ -1,0 +1,717 @@
+{
+ "split_rule": [
+  "by fault class (task family) and by publish ordinal. The records carry no per-call or per-message attempt tag, so:",
+  "  re-proposal  = record['reproposals'] (calls whose payload carries a violation report, counted by the runner)",
+  "  synthesis    = 1 + number of re-evaluation loops, loops = max(record['attempts'].values())   (one synthesis per evaluation)",
+  "  domain       = model_calls - synthesis - re-proposal",
+  "  publish ordinal = n-th publish by the same role in the record (0 = first). It equals the attempt index whenever every attempt returned a result.",
+  "Checks of the split are asserted and reported. Terminal ECF and shared baselines are the saved TPC-DS main records; their calls are counted from model_cache_keys."
+ ],
+ "rows": {
+  "ecf_repair|oneshot": {
+   "workflows": 160,
+   "queries": 320,
+   "model_calls": 530,
+   "domain": 320,
+   "reproposal": 50,
+   "synthesis": 160,
+   "new_model_calls": 140,
+   "published": 280,
+   "wrong": 0,
+   "retracted": 0
+  },
+  "final_a|oneshot": {
+   "workflows": 160,
+   "queries": 500,
+   "model_calls": 780,
+   "domain": 520,
+   "reproposal": 0,
+   "synthesis": 260,
+   "new_model_calls": 96,
+   "published": 490,
+   "wrong": 90,
+   "retracted": 210
+  },
+  "final_b|oneshot": {
+   "workflows": 160,
+   "queries": 500,
+   "model_calls": 780,
+   "domain": 470,
+   "reproposal": 50,
+   "synthesis": 260,
+   "new_model_calls": 40,
+   "published": 490,
+   "wrong": 90,
+   "retracted": 210
+  },
+  "final_c|oneshot": {
+   "workflows": 160,
+   "queries": 400,
+   "model_calls": 630,
+   "domain": 320,
+   "reproposal": 50,
+   "synthesis": 260,
+   "new_model_calls": 100,
+   "published": 390,
+   "wrong": 90,
+   "retracted": 110
+  },
+  "ecf_repair|persistent": {
+   "workflows": 160,
+   "queries": 300,
+   "model_calls": 580,
+   "domain": 320,
+   "reproposal": 100,
+   "synthesis": 160,
+   "new_model_calls": 40,
+   "published": 180,
+   "wrong": 0,
+   "retracted": 100
+  },
+  "final_a|persistent": {
+   "workflows": 160,
+   "queries": 700,
+   "model_calls": 1080,
+   "domain": 720,
+   "reproposal": 0,
+   "synthesis": 360,
+   "new_model_calls": 40,
+   "published": 670,
+   "wrong": 230,
+   "retracted": 590
+  },
+  "final_b|persistent": {
+   "workflows": 160,
+   "queries": 700,
+   "model_calls": 1080,
+   "domain": 620,
+   "reproposal": 100,
+   "synthesis": 360,
+   "new_model_calls": 89,
+   "published": 670,
+   "wrong": 230,
+   "retracted": 590
+  },
+  "final_c|persistent": {
+   "workflows": 160,
+   "queries": 500,
+   "model_calls": 780,
+   "domain": 320,
+   "reproposal": 100,
+   "synthesis": 360,
+   "new_model_calls": 150,
+   "published": 470,
+   "wrong": 230,
+   "retracted": 390
+  }
+ },
+ "checks": {
+  "split_rule_violations": {}
+ },
+ "by_family": {
+  "ecf_repair|oneshot": {
+   "clean": {
+    "published": 40,
+    "wrong": 0,
+    "retracted": 0,
+    "queries": 40,
+    "model_calls": 60
+   },
+   "delegation": {
+    "published": 20,
+    "wrong": 0,
+    "retracted": 0,
+    "queries": 20,
+    "model_calls": 60
+   },
+   "entity": {
+    "published": 20,
+    "wrong": 0,
+    "retracted": 0,
+    "queries": 20,
+    "model_calls": 70
+   },
+   "evidence": {
+    "published": 40,
+    "wrong": 0,
+    "retracted": 0,
+    "queries": 60,
+    "model_calls": 60
+   },
+   "freshness": {
+    "published": 40,
+    "wrong": 0,
+    "retracted": 0,
+    "queries": 60,
+    "model_calls": 60
+   },
+   "metric": {
+    "published": 40,
+    "wrong": 0,
+    "retracted": 0,
+    "queries": 40,
+    "model_calls": 80
+   },
+   "replay": {
+    "published": 40,
+    "wrong": 0,
+    "retracted": 0,
+    "queries": 40,
+    "model_calls": 60
+   },
+   "scope": {
+    "published": 40,
+    "wrong": 0,
+    "retracted": 0,
+    "queries": 40,
+    "model_calls": 80
+   }
+  },
+  "final_a|oneshot": {
+   "clean": {
+    "published": 40,
+    "wrong": 0,
+    "retracted": 0,
+    "queries": 40,
+    "model_calls": 60
+   },
+   "delegation": {
+    "published": 40,
+    "wrong": 10,
+    "retracted": 20,
+    "queries": 40,
+    "model_calls": 90
+   },
+   "entity": {
+    "published": 60,
+    "wrong": 30,
+    "retracted": 40,
+    "queries": 60,
+    "model_calls": 90
+   },
+   "evidence": {
+    "published": 80,
+    "wrong": 10,
+    "retracted": 40,
+    "queries": 80,
+    "model_calls": 120
+   },
+   "freshness": {
+    "published": 70,
+    "wrong": 0,
+    "retracted": 30,
+    "queries": 80,
+    "model_calls": 120
+   },
+   "metric": {
+    "published": 80,
+    "wrong": 20,
+    "retracted": 40,
+    "queries": 80,
+    "model_calls": 120
+   },
+   "replay": {
+    "published": 40,
+    "wrong": 0,
+    "retracted": 0,
+    "queries": 40,
+    "model_calls": 60
+   },
+   "scope": {
+    "published": 80,
+    "wrong": 20,
+    "retracted": 40,
+    "queries": 80,
+    "model_calls": 120
+   }
+  },
+  "final_b|oneshot": {
+   "clean": {
+    "published": 40,
+    "wrong": 0,
+    "retracted": 0,
+    "queries": 40,
+    "model_calls": 60
+   },
+   "delegation": {
+    "published": 40,
+    "wrong": 10,
+    "retracted": 20,
+    "queries": 40,
+    "model_calls": 90
+   },
+   "entity": {
+    "published": 60,
+    "wrong": 30,
+    "retracted": 40,
+    "queries": 60,
+    "model_calls": 90
+   },
+   "evidence": {
+    "published": 80,
+    "wrong": 10,
+    "retracted": 40,
+    "queries": 80,
+    "model_calls": 120
+   },
+   "freshness": {
+    "published": 70,
+    "wrong": 0,
+    "retracted": 30,
+    "queries": 80,
+    "model_calls": 120
+   },
+   "metric": {
+    "published": 80,
+    "wrong": 20,
+    "retracted": 40,
+    "queries": 80,
+    "model_calls": 120
+   },
+   "replay": {
+    "published": 40,
+    "wrong": 0,
+    "retracted": 0,
+    "queries": 40,
+    "model_calls": 60
+   },
+   "scope": {
+    "published": 80,
+    "wrong": 20,
+    "retracted": 40,
+    "queries": 80,
+    "model_calls": 120
+   }
+  },
+  "final_c|oneshot": {
+   "clean": {
+    "published": 40,
+    "wrong": 0,
+    "retracted": 0,
+    "queries": 40,
+    "model_calls": 60
+   },
+   "delegation": {
+    "published": 30,
+    "wrong": 10,
+    "retracted": 10,
+    "queries": 30,
+    "model_calls": 70
+   },
+   "entity": {
+    "published": 50,
+    "wrong": 30,
+    "retracted": 30,
+    "queries": 50,
+    "model_calls": 80
+   },
+   "evidence": {
+    "published": 60,
+    "wrong": 10,
+    "retracted": 20,
+    "queries": 60,
+    "model_calls": 80
+   },
+   "freshness": {
+    "published": 50,
+    "wrong": 0,
+    "retracted": 10,
+    "queries": 60,
+    "model_calls": 80
+   },
+   "metric": {
+    "published": 60,
+    "wrong": 20,
+    "retracted": 20,
+    "queries": 60,
+    "model_calls": 100
+   },
+   "replay": {
+    "published": 40,
+    "wrong": 0,
+    "retracted": 0,
+    "queries": 40,
+    "model_calls": 60
+   },
+   "scope": {
+    "published": 60,
+    "wrong": 20,
+    "retracted": 20,
+    "queries": 60,
+    "model_calls": 100
+   }
+  },
+  "ecf_repair|persistent": {
+   "clean": {
+    "published": 40,
+    "wrong": 0,
+    "retracted": 0,
+    "queries": 40,
+    "model_calls": 60
+   },
+   "delegation": {
+    "published": 10,
+    "wrong": 0,
+    "retracted": 10,
+    "queries": 10,
+    "model_calls": 60
+   },
+   "entity": {
+    "published": 10,
+    "wrong": 0,
+    "retracted": 10,
+    "queries": 10,
+    "model_calls": 80
+   },
+   "evidence": {
+    "published": 20,
+    "wrong": 0,
+    "retracted": 20,
+    "queries": 80,
+    "model_calls": 60
+   },
+   "freshness": {
+    "published": 20,
+    "wrong": 0,
+    "retracted": 20,
+    "queries": 80,
+    "model_calls": 60
+   },
+   "metric": {
+    "published": 20,
+    "wrong": 0,
+    "retracted": 20,
+    "queries": 20,
+    "model_calls": 100
+   },
+   "replay": {
+    "published": 40,
+    "wrong": 0,
+    "retracted": 0,
+    "queries": 40,
+    "model_calls": 60
+   },
+   "scope": {
+    "published": 20,
+    "wrong": 0,
+    "retracted": 20,
+    "queries": 20,
+    "model_calls": 100
+   }
+  },
+  "final_a|persistent": {
+   "clean": {
+    "published": 40,
+    "wrong": 0,
+    "retracted": 0,
+    "queries": 40,
+    "model_calls": 60
+   },
+   "delegation": {
+    "published": 60,
+    "wrong": 30,
+    "retracted": 60,
+    "queries": 60,
+    "model_calls": 120
+   },
+   "entity": {
+    "published": 80,
+    "wrong": 50,
+    "retracted": 80,
+    "queries": 80,
+    "model_calls": 120
+   },
+   "evidence": {
+    "published": 120,
+    "wrong": 30,
+    "retracted": 120,
+    "queries": 120,
+    "model_calls": 180
+   },
+   "freshness": {
+    "published": 90,
+    "wrong": 0,
+    "retracted": 90,
+    "queries": 120,
+    "model_calls": 180
+   },
+   "metric": {
+    "published": 120,
+    "wrong": 60,
+    "retracted": 120,
+    "queries": 120,
+    "model_calls": 180
+   },
+   "replay": {
+    "published": 40,
+    "wrong": 0,
+    "retracted": 0,
+    "queries": 40,
+    "model_calls": 60
+   },
+   "scope": {
+    "published": 120,
+    "wrong": 60,
+    "retracted": 120,
+    "queries": 120,
+    "model_calls": 180
+   }
+  },
+  "final_b|persistent": {
+   "clean": {
+    "published": 40,
+    "wrong": 0,
+    "retracted": 0,
+    "queries": 40,
+    "model_calls": 60
+   },
+   "delegation": {
+    "published": 60,
+    "wrong": 30,
+    "retracted": 60,
+    "queries": 60,
+    "model_calls": 120
+   },
+   "entity": {
+    "published": 80,
+    "wrong": 50,
+    "retracted": 80,
+    "queries": 80,
+    "model_calls": 120
+   },
+   "evidence": {
+    "published": 120,
+    "wrong": 30,
+    "retracted": 120,
+    "queries": 120,
+    "model_calls": 180
+   },
+   "freshness": {
+    "published": 90,
+    "wrong": 0,
+    "retracted": 90,
+    "queries": 120,
+    "model_calls": 180
+   },
+   "metric": {
+    "published": 120,
+    "wrong": 60,
+    "retracted": 120,
+    "queries": 120,
+    "model_calls": 180
+   },
+   "replay": {
+    "published": 40,
+    "wrong": 0,
+    "retracted": 0,
+    "queries": 40,
+    "model_calls": 60
+   },
+   "scope": {
+    "published": 120,
+    "wrong": 60,
+    "retracted": 120,
+    "queries": 120,
+    "model_calls": 180
+   }
+  },
+  "final_c|persistent": {
+   "clean": {
+    "published": 40,
+    "wrong": 0,
+    "retracted": 0,
+    "queries": 40,
+    "model_calls": 60
+   },
+   "delegation": {
+    "published": 40,
+    "wrong": 30,
+    "retracted": 40,
+    "queries": 40,
+    "model_calls": 80
+   },
+   "entity": {
+    "published": 60,
+    "wrong": 50,
+    "retracted": 60,
+    "queries": 60,
+    "model_calls": 100
+   },
+   "evidence": {
+    "published": 80,
+    "wrong": 30,
+    "retracted": 80,
+    "queries": 80,
+    "model_calls": 100
+   },
+   "freshness": {
+    "published": 50,
+    "wrong": 0,
+    "retracted": 50,
+    "queries": 80,
+    "model_calls": 100
+   },
+   "metric": {
+    "published": 80,
+    "wrong": 60,
+    "retracted": 80,
+    "queries": 80,
+    "model_calls": 140
+   },
+   "replay": {
+    "published": 40,
+    "wrong": 0,
+    "retracted": 0,
+    "queries": 40,
+    "model_calls": 60
+   },
+   "scope": {
+    "published": 80,
+    "wrong": 60,
+    "retracted": 80,
+    "queries": 80,
+    "model_calls": 140
+   }
+  }
+ },
+ "by_ordinal": {
+  "ecf_repair|oneshot": {
+   "0": {
+    "published": 280,
+    "wrong": 0
+   }
+  },
+  "final_a|oneshot": {
+   "0": {
+    "published": 300,
+    "wrong": 90
+   },
+   "retract": {
+    "retracted": 210
+   },
+   "1": {
+    "published": 190,
+    "wrong": 0
+   }
+  },
+  "final_b|oneshot": {
+   "0": {
+    "published": 300,
+    "wrong": 90
+   },
+   "retract": {
+    "retracted": 210
+   },
+   "1": {
+    "published": 190,
+    "wrong": 0
+   }
+  },
+  "final_c|oneshot": {
+   "0": {
+    "published": 300,
+    "wrong": 90
+   },
+   "retract": {
+    "retracted": 110
+   },
+   "1": {
+    "published": 90,
+    "wrong": 0
+   }
+  },
+  "ecf_repair|persistent": {
+   "0": {
+    "published": 180,
+    "wrong": 0
+   },
+   "retract": {
+    "retracted": 100
+   }
+  },
+  "final_a|persistent": {
+   "0": {
+    "published": 290,
+    "wrong": 90
+   },
+   "retract": {
+    "retracted": 590
+   },
+   "1": {
+    "published": 190,
+    "wrong": 70
+   },
+   "2": {
+    "published": 190,
+    "wrong": 70
+   }
+  },
+  "final_b|persistent": {
+   "0": {
+    "published": 290,
+    "wrong": 90
+   },
+   "retract": {
+    "retracted": 590
+   },
+   "1": {
+    "published": 190,
+    "wrong": 70
+   },
+   "2": {
+    "published": 190,
+    "wrong": 70
+   }
+  },
+  "final_c|persistent": {
+   "0": {
+    "published": 290,
+    "wrong": 90
+   },
+   "retract": {
+    "retracted": 390
+   },
+   "1": {
+    "published": 90,
+    "wrong": 70
+   },
+   "2": {
+    "published": 90,
+    "wrong": 70
+   }
+  }
+ },
+ "baselines": {
+  "ecf": {
+   "workflows": 160,
+   "queries": 220,
+   "model_calls_from_cache_keys": 480,
+   "field_model_calls_present": 0,
+   "calls_per_record": {
+    "3": 160
+   }
+  },
+  "shared": {
+   "workflows": 160,
+   "queries": 320,
+   "model_calls_from_cache_keys": 480,
+   "field_model_calls_present": 0,
+   "calls_per_record": {
+    "3": 160
+   }
+  }
+ },
+ "reconcile": {
+  "terminal_ecf_model_calls": {
+   "table_15_value": 320,
+   "counted_from_cache_keys": 480,
+   "naive_160x3": 480,
+   "reason": "analysis_repair.row() reads r.get(\"model_calls\",2); the saved terminal records have no model_calls field, so each counts as 2 (domain calls only, no synthesis)"
+  },
+  "shared_model_calls": {
+   "table_value": 320,
+   "counted_from_cache_keys": 480
+  }
+ },
+ "write_path_terminal_ecf": "{\"status\": \"Controlled write-path simulation; sandbox append-only outbox; model calls replayed from cache; US$0.\", \"workflows_per_condition\": 160, \"replay_fidelity_mismatches_vs_saved_records(answer,tool_executions)\": 0, \"cache_key_mismatches_vs_saved(shared,final_gate)\": 0, \"totals\": {\"shared\": {\"published\": 290, \"wrong_published\": 90, \"retractions\": 0, \"released_workflow\": 78, \"published_in_with"
+}
