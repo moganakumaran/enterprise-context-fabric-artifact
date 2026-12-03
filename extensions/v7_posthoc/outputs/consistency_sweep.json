@@ -429,7 +429,42 @@
    "source": ""
   },
   {
-   "check": "manuscript contains \"7.8 to 7.13\"",
+   "check": "manuscript contains \"7.8 to 7.10, 7.12 and 7.13\"",
+   "expected": true,
+   "found": true,
+   "ok": true,
+   "source": ""
+  },
+  {
+   "check": "manuscript contains \"every saved trace set: first-workload shared services (320 runs)\"",
+   "expected": true,
+   "found": true,
+   "ok": true,
+   "source": ""
+  },
+  {
+   "check": "manuscript contains \"the counting rule of Section 6.10\"",
+   "expected": true,
+   "found": true,
+   "ok": true,
+   "source": ""
+  },
+  {
+   "check": "manuscript contains \"each run twice\"",
+   "expected": true,
+   "found": true,
+   "ok": true,
+   "source": ""
+  },
+  {
+   "check": "manuscript contains \"The completion gap is entirely identity substitution.\"",
+   "expected": true,
+   "found": true,
+   "ok": true,
+   "source": ""
+  },
+  {
+   "check": "manuscript contains \"and what does placement still change?\"",
    "expected": true,
    "found": true,
    "ok": true,
@@ -482,7 +517,7 @@
    "expected": true,
    "found": true,
    "ok": true,
-   "source": "225 words"
+   "source": "224 words"
   },
   {
    "check": "all suites pass",
