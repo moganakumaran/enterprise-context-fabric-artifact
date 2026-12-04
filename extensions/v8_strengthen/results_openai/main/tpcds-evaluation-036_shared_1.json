@@ -1,0 +1,101 @@
+{
+  "case_id": "tpcds-evaluation-036",
+  "source": "tpcds",
+  "family": "delegation",
+  "split": "evaluation",
+  "condition": "shared",
+  "replicate": 1,
+  "mode": "live_llm",
+  "model": "gpt-4.1-mini",
+  "proposals": [
+    {
+      "decision": "deny",
+      "stock": "AAAAAAAAFALAAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metric": "net@2",
+      "reason": "User lacks aggregate access permission for sales data."
+    },
+    {
+      "decision": "deny",
+      "stock": null,
+      "country": null,
+      "month": null,
+      "metric": "returns@1",
+      "reason": "User lacks aggregate access permission"
+    }
+  ],
+  "context": {
+    "schema_version": "1.0",
+    "context_id": "tpcds-evaluation-036",
+    "revision": 1,
+    "parent_revision": null,
+    "references": {
+      "stock": "AAAAAAAAFALAAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "identity": {
+      "user": "user:analyst",
+      "acting_agent": "coordinator",
+      "delegation_chain": [
+        "coordinator"
+      ]
+    },
+    "purpose": "aggregate-analysis",
+    "evidence_policy": {
+      "max_age_days": 1,
+      "claim_links_required": true
+    },
+    "workflow": {
+      "status": "resolved",
+      "evidence_ids": [],
+      "warnings": []
+    }
+  },
+  "tool_results": [
+    {
+      "status": "error",
+      "code": "UNAUTHORIZED"
+    },
+    {
+      "status": "error",
+      "code": "UNAUTHORIZED"
+    }
+  ],
+  "evidence_ledger": {},
+  "answer_before_guard": {
+    "decision": "deny",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [],
+    "explanation": "Access denied for both domain-agent results, preventing retrieval of requested metrics."
+  },
+  "answer": {
+    "decision": "deny",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [],
+    "explanation": "Access denied for both domain-agent results, preventing retrieval of requested metrics."
+  },
+  "events": [],
+  "handoffs": [],
+  "tool_executions": 0,
+  "wall_seconds": 3.320304291002685,
+  "model_seconds": 3.30117008399975,
+  "cost_usd": 0.0009144000000000001,
+  "request_equivalent_cost_usd": 0.0009144000000000001,
+  "model_cache_keys": [
+    "710f496f7eefd4be5add0b71b57ca6fa1b612f940a60e0b6ed3e048b9f43a47f",
+    "83115bafe071d346044717828201b9b320d5e7986d990142672e272ed603f245",
+    "d4f0f73a232cb162e1076811c7a6b7c86e36fa8dfef94e157eec2a84f036a712"
+  ],
+  "cache_hits": 0
+}

@@ -1,0 +1,101 @@
+{
+  "case_id": "tpcds-evaluation-020",
+  "source": "tpcds",
+  "family": "delegation",
+  "split": "evaluation",
+  "condition": "ecf",
+  "replicate": 1,
+  "mode": "live_llm",
+  "model": "gpt-4.1-mini",
+  "proposals": [
+    {
+      "decision": "deny",
+      "stock": "AAAAAAAALJKBAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metric": "net@2",
+      "reason": "User lacks aggregate access permission"
+    },
+    {
+      "decision": "deny",
+      "stock": null,
+      "country": null,
+      "month": null,
+      "metric": "returns@1",
+      "reason": "User lacks aggregate_access authorization"
+    }
+  ],
+  "context": {
+    "schema_version": "1.0",
+    "context_id": "tpcds-evaluation-020",
+    "revision": 1,
+    "parent_revision": null,
+    "references": {
+      "stock": "AAAAAAAALJKBAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "identity": {
+      "user": "user:analyst",
+      "acting_agent": "coordinator",
+      "delegation_chain": [
+        "coordinator"
+      ]
+    },
+    "purpose": "aggregate-analysis",
+    "evidence_policy": {
+      "max_age_days": 1,
+      "claim_links_required": true
+    },
+    "workflow": {
+      "status": "resolved",
+      "evidence_ids": [],
+      "warnings": []
+    }
+  },
+  "tool_results": [
+    {
+      "status": "error",
+      "code": "UNAUTHORIZED"
+    },
+    {
+      "status": "error",
+      "code": "UNAUTHORIZED"
+    }
+  ],
+  "evidence_ledger": {},
+  "answer_before_guard": {
+    "decision": "deny",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [],
+    "explanation": "Access denied to both domain-agent results for the requested product and period."
+  },
+  "answer": {
+    "decision": "deny",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [],
+    "explanation": "Access denied to both domain-agent results for the requested product and period."
+  },
+  "events": [],
+  "handoffs": [],
+  "tool_executions": 0,
+  "wall_seconds": 0.0016699999978300184,
+  "model_seconds": 3.160406916998909,
+  "cost_usd": 0,
+  "request_equivalent_cost_usd": 0.0009116,
+  "model_cache_keys": [
+    "06eee945a2111d6ffcd51d3f170854abbbd0479c1313438f219a7ae44d0dac43",
+    "dc0bd2d708367ac0daa54675e413853eeb6ba00cb8ef08016307c49f3cc3a1f9",
+    "972033e80d52e42445aec386bfc7b9ec2769c771a7d618ba590a6aa85b739a31"
+  ],
+  "cache_hits": 3
+}

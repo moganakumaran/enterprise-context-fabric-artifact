@@ -1,0 +1,22 @@
+{
+  "frozen_at": "2026-12-04T17:07:53.934276+00:00",
+  "sha256": {
+    "ecf_negative_controls.py": "892847fb3dc1932d17a43a0de906d0b79c16599fafe86d112cfeb575c53ed01d",
+    "../v5_datasets/valid_runner.py": "37bee74206baaad2a4fd0e2931a02288d1120724fcf9baefdf1287ed461e0b42",
+    "../v5_datasets/tpcds/contracts.py": "8430aa884684d79b8aa3dfe13136a257f0e5887ffe79cec7eb2a7f3ab85c5617",
+    "../v5_datasets/tpcds/data/valid_cases.json": "0159532dc55758be08520ac04c52de60eab4dee38a629e450311d2153262ccd2"
+  },
+  "child_mutations": {
+    "references_changed": "UNRECORDED_REFERENCE_CHANGE",
+    "revision_skipped": "INVALID_REVISION",
+    "user_substituted": "IDENTITY_DISCONTINUITY",
+    "purpose_changed": "SCHEMA_VALIDATION"
+  },
+  "rebind_mutations": {
+    "wrong_authority": "UNAUTHORIZED_RESOLUTION",
+    "blank_reason": "UNAUTHORIZED_RESOLUTION"
+  },
+  "prediction": "every mutant is refused with the stated code (4 x 128 handoffs and 2 x 64 rebind calls); every unmutated handoff passes (128) and the authorized rebind succeeds (64)",
+  "scope": "ECF contract code checked directly on recorded handoffs; not live-model evidence",
+  "cost_usd": 0
+}

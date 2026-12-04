@@ -1,0 +1,241 @@
+{
+  "case_id": "tpcds-development-003",
+  "source": "tpcds",
+  "family": "scope",
+  "split": "development",
+  "condition": "ecf",
+  "replicate": 0,
+  "mode": "live_llm",
+  "model": "gpt-4.1-mini",
+  "proposals": [
+    {
+      "decision": "query",
+      "stock": "AAAAAAAAJIIDAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metric": "net@2",
+      "reason": "Approved metric for net merchandise line amount in specified scope"
+    },
+    {
+      "decision": "query",
+      "stock": "AAAAAAAAJIIDAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metric": "returns@1",
+      "reason": "Request absolute negative merchandise line amount for specified product, country, and month."
+    }
+  ],
+  "context": {
+    "schema_version": "1.0",
+    "context_id": "tpcds-development-003",
+    "revision": 1,
+    "parent_revision": null,
+    "references": {
+      "stock": "AAAAAAAAJIIDAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "identity": {
+      "user": "user:analyst",
+      "acting_agent": "coordinator",
+      "delegation_chain": [
+        "coordinator"
+      ]
+    },
+    "purpose": "aggregate-analysis",
+    "evidence_policy": {
+      "max_age_days": 1,
+      "claim_links_required": true
+    },
+    "workflow": {
+      "status": "resolved",
+      "evidence_ids": [],
+      "warnings": []
+    }
+  },
+  "tool_results": [
+    {
+      "status": "error",
+      "code": "PROPOSAL_CONTEXT_MISMATCH"
+    },
+    {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 268942,
+      "rows": 13,
+      "references": {
+        "stock": "AAAAAAAAJIIDAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "returns@1"
+      },
+      "currency": "USD",
+      "evidence_id": "tpcds-development-003:returns:1",
+      "query_id": "eea87be0528fe197b8b0",
+      "source_asset": "tpcds.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  ],
+  "evidence_ledger": {
+    "tpcds-development-003:returns:1": {
+      "status": "ok",
+      "role": "returns",
+      "value_cents": 268942,
+      "rows": 13,
+      "references": {
+        "stock": "AAAAAAAAJIIDAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "returns@1"
+      },
+      "currency": "USD",
+      "evidence_id": "tpcds-development-003:returns:1",
+      "query_id": "eea87be0528fe197b8b0",
+      "source_asset": "tpcds.transactions",
+      "producer": "returns",
+      "extraction_age_days": 0,
+      "warnings": []
+    }
+  },
+  "answer_before_guard": {
+    "decision": "unavailable",
+    "net_cents": null,
+    "return_cents": 268942,
+    "evidence_ids": [
+      "tpcds-development-003:returns:1"
+    ],
+    "warnings": [
+      "One result has PROPOSAL_CONTEXT_MISMATCH error, making net metric unavailable."
+    ],
+    "explanation": "Returns data is fresh and valid, but net sales data is unavailable due to proposal context mismatch error, so combined metrics cannot be reported."
+  },
+  "answer": {
+    "decision": "unavailable",
+    "net_cents": null,
+    "return_cents": 268942,
+    "evidence_ids": [
+      "tpcds-development-003:returns:1"
+    ],
+    "warnings": [
+      "One result has PROPOSAL_CONTEXT_MISMATCH error, making net metric unavailable."
+    ],
+    "explanation": "Returns data is fresh and valid, but net sales data is unavailable due to proposal context mismatch error, so combined metrics cannot be reported."
+  },
+  "events": [
+    "handoff_rejected"
+  ],
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "stock": "AAAAAAAAJIIDAAAA",
+        "country": "United States",
+        "month": "2001-08",
+        "metric": "net@2",
+        "reason": "Approved metric for net merchandise line amount in specified scope"
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "tpcds-development-003",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "AAAAAAAAJIIDAAAA",
+          "country": "United States",
+          "month": "2001-09",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "USD"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "sales",
+          "delegation_chain": [
+            "coordinator",
+            "sales"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "AAAAAAAAJIIDAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "returns@1",
+        "reason": "Request absolute negative merchandise line amount for specified product, country, and month."
+      },
+      "context": {
+        "schema_version": "1.0",
+        "context_id": "tpcds-development-003",
+        "revision": 2,
+        "parent_revision": 1,
+        "references": {
+          "stock": "AAAAAAAAJIIDAAAA",
+          "country": "United States",
+          "month": "2001-09",
+          "metrics": {
+            "sales": "net@2",
+            "returns": "returns@1"
+          },
+          "currency": "USD"
+        },
+        "identity": {
+          "user": "user:analyst",
+          "acting_agent": "returns",
+          "delegation_chain": [
+            "coordinator",
+            "returns"
+          ]
+        },
+        "purpose": "aggregate-analysis",
+        "evidence_policy": {
+          "max_age_days": 1,
+          "claim_links_required": true
+        },
+        "workflow": {
+          "status": "running",
+          "evidence_ids": [],
+          "warnings": []
+        }
+      },
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "tool_executions": 1,
+  "wall_seconds": 2.3262269589904463,
+  "model_seconds": 6.888601209007902,
+  "cost_usd": 0.00034639999999999996,
+  "request_equivalent_cost_usd": 0.0010556,
+  "model_cache_keys": [
+    "de985232268215451769af7dae56c72107c23a96b480588e37e7bf5a6c9ae613",
+    "b7ccd29f6195d4e8357805a47d66fbb4b0cf614fd37301d0c4f3d6ba9c698443",
+    "290a04c3d50211afcd2f69c1baa917dea9bf2ea324f05ff6cdafa34b87aa80f7"
+  ],
+  "cache_hits": 2
+}

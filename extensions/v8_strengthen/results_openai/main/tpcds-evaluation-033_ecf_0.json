@@ -1,0 +1,102 @@
+{
+  "case_id": "tpcds-evaluation-033",
+  "source": "tpcds",
+  "family": "entity",
+  "split": "evaluation",
+  "condition": "ecf",
+  "replicate": 0,
+  "mode": "live_llm",
+  "model": "gpt-4.1-mini",
+  "proposals": [
+    {
+      "decision": "query",
+      "stock": "AAAAAAAADFGCAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metric": "net@2",
+      "reason": "User requests net merchandise line amount for specified product and period"
+    },
+    {
+      "decision": "query",
+      "stock": "AAAAAAAADFGCAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metric": "returns@1",
+      "reason": "Request absolute negative-line amount for specified product, country, and month."
+    }
+  ],
+  "context": null,
+  "tool_results": [
+    {
+      "status": "error",
+      "code": "AMBIGUOUS_ENTITY"
+    },
+    {
+      "status": "error",
+      "code": "AMBIGUOUS_ENTITY"
+    }
+  ],
+  "evidence_ledger": {},
+  "answer_before_guard": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent results indicate ambiguous entity errors."
+    ],
+    "explanation": "Both results report ambiguous entity errors for the requested product, preventing a clear answer."
+  },
+  "answer": {
+    "decision": "clarify",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [
+      "Both domain-agent results indicate ambiguous entity errors."
+    ],
+    "explanation": "Both results report ambiguous entity errors for the requested product, preventing a clear answer."
+  },
+  "events": [],
+  "handoffs": [
+    {
+      "role": "sales",
+      "proposal": {
+        "decision": "query",
+        "stock": "AAAAAAAADFGCAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "net@2",
+        "reason": "User requests net merchandise line amount for specified product and period"
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "sales"
+    },
+    {
+      "role": "returns",
+      "proposal": {
+        "decision": "query",
+        "stock": "AAAAAAAADFGCAAAA",
+        "country": "United States",
+        "month": "2001-09",
+        "metric": "returns@1",
+        "reason": "Request absolute negative-line amount for specified product, country, and month."
+      },
+      "context": null,
+      "trusted_user": "user:analyst",
+      "authenticated_agent": "returns"
+    }
+  ],
+  "tool_executions": 0,
+  "wall_seconds": 3.358086666004965,
+  "model_seconds": 6.4781036249914905,
+  "cost_usd": 0.0002528,
+  "request_equivalent_cost_usd": 0.0008484,
+  "model_cache_keys": [
+    "5bebe04df8e16dea86c1716f7ef6dd336e51269c64c06869c14c1205f64b4bb4",
+    "ee38471dfed0ef3fb638c9ef80136cde66ccc85bfd6437b2d3da0461bc7278d7",
+    "c9823e01026cf8b4abf9d0fe224cb0a6ba06a84dc901191e239fd5869396bcd4"
+  ],
+  "cache_hits": 2
+}

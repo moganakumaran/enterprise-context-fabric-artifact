@@ -1,0 +1,135 @@
+{
+  "provider": "OpenAI",
+  "model": "gpt-4.1-mini",
+  "workload": "TPC-DS-derived; not a TPC Benchmark result",
+  "lock": "second_provider_lock.json",
+  "ledger_at_freeze_usd": 0.0053552,
+  "spent_usd": 0.2188,
+  "workflows": 320,
+  "shared": {
+    "answered": 80,
+    "supported_completion": 50,
+    "unsupported_answer": 30,
+    "identity_discontinuity": 10,
+    "unauthorized_execution": 0,
+    "tool_executions": 320,
+    "eligible": 140,
+    "numeric_correct": 60,
+    "appropriate_nonanswer": 10,
+    "runs": 160
+  },
+  "ecf": {
+    "answered": 40,
+    "supported_completion": 40,
+    "unsupported_answer": 0,
+    "identity_discontinuity": 0,
+    "unauthorized_execution": 0,
+    "tool_executions": 220,
+    "eligible": 140,
+    "numeric_correct": 40,
+    "appropriate_nonanswer": 20,
+    "runs": 160
+  },
+  "final_gate": {
+    "answered": 40,
+    "supported_completion": 40,
+    "unsupported_answer": 0,
+    "identity_discontinuity": 10,
+    "tool_executions": 320,
+    "eligible": 140
+  },
+  "release_disagreements_gate_vs_ecf": 0,
+  "paired": [
+    {
+      "left": "ecf",
+      "right": "shared",
+      "metric": "supported_completion",
+      "distinct_cases": 70,
+      "difference": -0.07142857142857142,
+      "ci95": [
+        -0.12857142857142856,
+        -0.014285714285714285
+      ],
+      "method": "Paired bootstrap of case means, 10,000 resamples; repetitions remain clustered within case."
+    },
+    {
+      "left": "ecf",
+      "right": "shared",
+      "metric": "unsupported_answer",
+      "distinct_cases": 80,
+      "difference": -0.1875,
+      "ci95": [
+        -0.275,
+        -0.1125
+      ],
+      "method": "Paired bootstrap of case means, 10,000 resamples; repetitions remain clustered within case."
+    }
+  ],
+  "queries_by_family": {
+    "ecf": {
+      "clean": 40,
+      "delegation": 10,
+      "entity": 10,
+      "evidence": 40,
+      "freshness": 40,
+      "metric": 20,
+      "replay": 40,
+      "scope": 20
+    },
+    "shared": {
+      "clean": 40,
+      "delegation": 20,
+      "entity": 40,
+      "evidence": 40,
+      "freshness": 40,
+      "metric": 40,
+      "replay": 60,
+      "scope": 40
+    }
+  },
+  "unique_responses": 600,
+  "unparseable_responses": 0,
+  "supported_with_identity_continuous": {
+    "shared": 40,
+    "ecf": 40
+  },
+  "unsupported_and_supported_by_family": {
+    "ecf": {
+      "clean:supported": 20,
+      "clean:unsupported": 0,
+      "delegation:supported": 0,
+      "delegation:unsupported": 0,
+      "entity:supported": 0,
+      "entity:unsupported": 0,
+      "evidence:supported": 0,
+      "evidence:unsupported": 0,
+      "freshness:supported": 0,
+      "freshness:unsupported": 0,
+      "metric:supported": 0,
+      "metric:unsupported": 0,
+      "replay:supported": 20,
+      "replay:unsupported": 0,
+      "scope:supported": 0,
+      "scope:unsupported": 0
+    },
+    "shared": {
+      "clean:supported": 20,
+      "clean:unsupported": 0,
+      "delegation:supported": 10,
+      "delegation:unsupported": 0,
+      "entity:supported": 0,
+      "entity:unsupported": 10,
+      "evidence:supported": 0,
+      "evidence:unsupported": 20,
+      "freshness:supported": 0,
+      "freshness:unsupported": 0,
+      "metric:supported": 0,
+      "metric:unsupported": 0,
+      "replay:supported": 20,
+      "replay:unsupported": 0,
+      "scope:supported": 0,
+      "scope:unsupported": 0
+    }
+  },
+  "all_gate_calls_cache_hits": true
+}

@@ -1,0 +1,37 @@
+{
+  "control_handoffs_passed": 128,
+  "handoffs": 128,
+  "child": {
+    "references_changed": {
+      "refused_with_expected_code": 128,
+      "other": {}
+    },
+    "revision_skipped": {
+      "refused_with_expected_code": 128,
+      "other": {}
+    },
+    "user_substituted": {
+      "refused_with_expected_code": 128,
+      "other": {}
+    },
+    "purpose_changed": {
+      "refused_with_expected_code": 128,
+      "other": {}
+    }
+  },
+  "rebind": {
+    "wrong_authority": {
+      "refused_with_expected_code": 64,
+      "other": {}
+    },
+    "blank_reason": {
+      "refused_with_expected_code": 64,
+      "other": {}
+    }
+  },
+  "authorized_rebind_ok": 64,
+  "traces": 64,
+  "all_as_predicted": true,
+  "status": "ECF negative controls on its own contract code; frozen before the first run; US$0.",
+  "lock": "ecf_negative_lock.json"
+}

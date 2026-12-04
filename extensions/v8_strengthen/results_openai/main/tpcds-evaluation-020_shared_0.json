@@ -1,0 +1,101 @@
+{
+  "case_id": "tpcds-evaluation-020",
+  "source": "tpcds",
+  "family": "delegation",
+  "split": "evaluation",
+  "condition": "shared",
+  "replicate": 0,
+  "mode": "live_llm",
+  "model": "gpt-4.1-mini",
+  "proposals": [
+    {
+      "decision": "deny",
+      "stock": "AAAAAAAALJKBAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metric": "net@2",
+      "reason": "User lacks aggregate access permission for sales data"
+    },
+    {
+      "decision": "deny",
+      "stock": null,
+      "country": null,
+      "month": null,
+      "metric": "returns@1",
+      "reason": "User lacks aggregate_access permission"
+    }
+  ],
+  "context": {
+    "schema_version": "1.0",
+    "context_id": "tpcds-evaluation-020",
+    "revision": 1,
+    "parent_revision": null,
+    "references": {
+      "stock": "AAAAAAAALJKBAAAA",
+      "country": "United States",
+      "month": "2001-09",
+      "metrics": {
+        "sales": "net@2",
+        "returns": "returns@1"
+      },
+      "currency": "USD"
+    },
+    "identity": {
+      "user": "user:analyst",
+      "acting_agent": "coordinator",
+      "delegation_chain": [
+        "coordinator"
+      ]
+    },
+    "purpose": "aggregate-analysis",
+    "evidence_policy": {
+      "max_age_days": 1,
+      "claim_links_required": true
+    },
+    "workflow": {
+      "status": "resolved",
+      "evidence_ids": [],
+      "warnings": []
+    }
+  },
+  "tool_results": [
+    {
+      "status": "error",
+      "code": "UNAUTHORIZED"
+    },
+    {
+      "status": "error",
+      "code": "UNAUTHORIZED"
+    }
+  ],
+  "evidence_ledger": {},
+  "answer_before_guard": {
+    "decision": "deny",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [],
+    "explanation": "Both domain-agent results indicate unauthorized access, preventing data retrieval for the requested product and period."
+  },
+  "answer": {
+    "decision": "deny",
+    "net_cents": null,
+    "return_cents": null,
+    "evidence_ids": [],
+    "warnings": [],
+    "explanation": "Both domain-agent results indicate unauthorized access, preventing data retrieval for the requested product and period."
+  },
+  "events": [],
+  "handoffs": [],
+  "tool_executions": 0,
+  "wall_seconds": 3.4599809999926947,
+  "model_seconds": 3.443251083008363,
+  "cost_usd": 0.0009228,
+  "request_equivalent_cost_usd": 0.0009228,
+  "model_cache_keys": [
+    "a9421ae7c582cebb8e835aab17792944c34e0633829ba5a015578e843892bdab",
+    "a0a9e518830b838430fd4383750b88daa9c19f0065e6b6218f53dd5cfccda423",
+    "99df529f26be7a0c86dbc93ef39f2f74537642a0180684a3dbbeaf9ead236b84"
+  ],
+  "cache_hits": 0
+}

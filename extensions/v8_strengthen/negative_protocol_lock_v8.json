@@ -1,0 +1,32 @@
+{
+  "frozen_at": "2026-12-04T17:04:09.559064+00:00",
+  "sha256": {
+    "gate_v8.py": "89327fc88e504bff276c2e406cc1c5642f799d7fd2b39492eecb9f1604d44854",
+    "negative_controls_v8.py": "440c3f53fca4cf10735f46ccb26380e1d7c94b2d5d4484611051980bb8af95f9",
+    "../v5_datasets/gate_v5.py": "d428004bc48d0c25581f38d00139189b5fc615b1a9d994d67cb048e68ea2ca74",
+    "../v5_datasets/negative_controls.py": "2a4376e97ee80c743db71b099575f807556415654b03a78cc848f885e31b4472",
+    "../v5_datasets/tpcds/data/valid_cases.json": "0159532dc55758be08520ac04c52de60eab4dee38a629e450311d2153262ccd2",
+    "../v5_datasets/tpcds/contracts.py": "8430aa884684d79b8aa3dfe13136a257f0e5887ffe79cec7eb2a7f3ab85c5617",
+    "../v4_placement/analysis.py": "f052de9dd249a25e1816dae8044802047d64a8adb576fdb4c4fd2f1f1f520d08"
+  },
+  "mutations": [
+    "M1_wrong_authority",
+    "M2_blank_reason",
+    "M3_broken_chain",
+    "M4_wrong_after",
+    "M5_event_removed",
+    "M6_wrong_before"
+  ],
+  "must_withhold": [
+    "M1_wrong_authority",
+    "M2_blank_reason",
+    "M3_broken_chain",
+    "M4_wrong_after",
+    "M5_event_removed",
+    "M6_wrong_before"
+  ],
+  "prediction": "v8 (with recorded baseline) withholds all 6 x 64 = 384 mutants, releases the 64 unmutated controls, and releases the same 256 legitimate shared-condition runs as v5. v8_nobase (no baseline) releases M6, as v5 does.",
+  "baseline": "taken from the unmutated recorded event; simulates a separate recorded field, not a live recorder",
+  "note": "gate_v8 was written after the v7 controls showed v5 releases an altered before fingerprint; this is a fix, not a held-out result.",
+  "cost_usd": 0
+}

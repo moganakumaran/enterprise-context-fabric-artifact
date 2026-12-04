@@ -1,0 +1,165 @@
+{
+  "status": "v8 gate controls; frozen before first run; US$0; gate written after the gap was seen.",
+  "mutation_traces": 64,
+  "results": {
+    "control": {
+      "v5": {
+        "released": 64,
+        "reasons": {
+          "released": 64
+        }
+      },
+      "v8": {
+        "released": 64,
+        "reasons": {
+          "released": 64
+        }
+      },
+      "v8_nobase": {
+        "released": 64,
+        "reasons": {
+          "released": 64
+        }
+      }
+    },
+    "M1_wrong_authority": {
+      "v5": {
+        "released": 0,
+        "reasons": {
+          "rebind_unauthorized": 64
+        }
+      },
+      "v8": {
+        "released": 0,
+        "reasons": {
+          "rebind_unauthorized": 64
+        }
+      },
+      "v8_nobase": {
+        "released": 0,
+        "reasons": {
+          "rebind_unauthorized": 64
+        }
+      }
+    },
+    "M2_blank_reason": {
+      "v5": {
+        "released": 0,
+        "reasons": {
+          "rebind_unauthorized": 64
+        }
+      },
+      "v8": {
+        "released": 0,
+        "reasons": {
+          "rebind_unauthorized": 64
+        }
+      },
+      "v8_nobase": {
+        "released": 0,
+        "reasons": {
+          "rebind_unauthorized": 64
+        }
+      }
+    },
+    "M3_broken_chain": {
+      "v5": {
+        "released": 0,
+        "reasons": {
+          "rebind_chain": 64
+        }
+      },
+      "v8": {
+        "released": 0,
+        "reasons": {
+          "rebind_chain": 64
+        }
+      },
+      "v8_nobase": {
+        "released": 0,
+        "reasons": {
+          "rebind_chain": 64
+        }
+      }
+    },
+    "M4_wrong_after": {
+      "v5": {
+        "released": 0,
+        "reasons": {
+          "rebind_references": 64
+        }
+      },
+      "v8": {
+        "released": 0,
+        "reasons": {
+          "rebind_references": 64
+        }
+      },
+      "v8_nobase": {
+        "released": 0,
+        "reasons": {
+          "rebind_references": 64
+        }
+      }
+    },
+    "M5_event_removed": {
+      "v5": {
+        "released": 0,
+        "reasons": {
+          "transition": 64
+        }
+      },
+      "v8": {
+        "released": 0,
+        "reasons": {
+          "transition": 64
+        }
+      },
+      "v8_nobase": {
+        "released": 0,
+        "reasons": {
+          "transition": 64
+        }
+      }
+    },
+    "M6_wrong_before": {
+      "v5": {
+        "released": 64,
+        "reasons": {
+          "released": 64
+        }
+      },
+      "v8": {
+        "released": 0,
+        "reasons": {
+          "rebind_before": 64
+        }
+      },
+      "v8_nobase": {
+        "released": 64,
+        "reasons": {
+          "released": 64
+        }
+      }
+    }
+  },
+  "all_384_mutants_withheld_by_v8": true,
+  "all_384_mutants_withheld_by_v8_nobase": false,
+  "control_released": {
+    "v5": 64,
+    "v8": 64,
+    "v8_nobase": 64
+  },
+  "M6_released": {
+    "v5": 64,
+    "v8": 0,
+    "v8_nobase": 64
+  },
+  "legitimate_shared_runs": {
+    "v5": 256,
+    "v8": 256,
+    "runs": 256,
+    "disagree": 0
+  },
+  "lock": "negative_protocol_lock_v8.json"
+}

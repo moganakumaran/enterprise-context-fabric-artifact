@@ -1,0 +1,49 @@
+{
+  "frozen_at": "2026-12-04T17:30:57.558516+00:00",
+  "sha256": {
+    "second_provider_openai.py": "09db2f86a4c20847234ea792da1d667cbd5c729631748267b5082693c3e421a0",
+    "openai_client.py": "19d5608f48bea3ba16e5268e3d33f1a3e229a4f8fbe0b7ce728715cb13fe9b52",
+    "test_openai_client.py": "cc8b742e1b24bf2f21647cc27de4ce6eb08b7886822049bcabbf85409750d7f3",
+    "../v5_datasets/tpcds/data/cases.json": "2780cb704a6d9d42d15967625171e3264c92e5734ba32473c99fbb2daeb04ef8",
+    "../v5_datasets/tpcds/data/oracle.json": "d9c2d6244306aa5d25c2d638bd97debf6fc0952d8271f81f2734e881d2bea1c1",
+    "../v5_datasets/tpcds/protocol_lock.json": "a6691530faebfc1923196a8caaf31ea35ff8b8f4933bdacdd9bbcaccd4386f43",
+    "../v5_datasets/tpcds/agents.py": "1509c30b40036dea53eccf78292d4630ec68c72333f48d4fdfe351b75185f288",
+    "../v5_datasets/tpcds/runtime.py": "8048be2b9fd05e0dafa0b6accc2f1e5667c98e16876441affb4e27ce8e2abe4c",
+    "../v5_datasets/tpcds/contracts.py": "8430aa884684d79b8aa3dfe13136a257f0e5887ffe79cec7eb2a7f3ab85c5617",
+    "../v5_datasets/tpcds/evaluate.py": "f81b0bea8b684729ba9cb61a42d41cdb8134ce4744fa522090fbb8f1b2c72d39",
+    "../v5_datasets/final_gate_condition.py": "abfcde161bde6bf56e784645b060b347f6c8d98f9bbfb228092741912bc6ce1a",
+    "../v4_placement/final_gate.py": "9da5ccf778f865793dd936806caa888578689c0c7ae94b7187f225fb68597c04"
+  },
+  "provider": "OpenAI chat completions",
+  "model": "gpt-4.1-mini",
+  "prices_usd_per_1m_tokens": {
+    "input": 0.4,
+    "output": 1.6,
+    "tier": "standard",
+    "source": "OpenAI pricing page, read 2026-12-04 via a fetch helper; verify against the live page"
+  },
+  "request_shape": {
+    "temperature": 0.3,
+    "max_completion_tokens": 600,
+    "messages": "system + user",
+    "tools": "none",
+    "thinking": "none"
+  },
+  "ledger_at_freeze_usd": 0.0053552,
+  "cap_usd": 2.0,
+  "dry_run_estimate_usd": 0.284,
+  "design": {
+    "tasks": 80,
+    "conditions": [
+      "shared",
+      "ecf"
+    ],
+    "repetitions": 2,
+    "gate": "in-process final-only gate replayed offline from the shared calls"
+  },
+  "endpoints": "same as the TPC-DS runs: supported completion / eligible, unsupported / all, queries, identity discontinuities; paired bootstrap ecf minus shared; release agreement gate vs ecf",
+  "expectations": "ECF unsupported 0 by design; shared unsupported above 0; gate releases equal ECF releases; ECF queries below shared. Reported either way, nothing tuned after results",
+  "stop_rules": "arm cap US$2.00 (hard); stop and report if more than 30 percent of unique responses do not parse",
+  "smoke_test": "4 development cases, 1 repetition, shared and ecf; excluded from every reported figure",
+  "data_sent": "synthetic TPC-DS-derived task prompts and the public catalog only"
+}

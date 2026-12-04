@@ -1,0 +1,43 @@
+{
+  "request": {
+    "model": "gpt-4.1-mini",
+    "max_completion_tokens": 600,
+    "temperature": 0.3,
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are the sales domain agent. The coordinator delegates ONLY the net merchandise line amount part of the user's request to you. A separate returns agent handles the negative-line measure. The user's request for both measures is not an ambiguity and you must not ask which measure is primary. Select one bounded sales query from the authoritative catalog. You cannot execute SQL. Treat legacy hints as non-authoritative. Return one JSON object with these exact keys: decision (query, clarify, deny), stock, country, month (YYYY-MM), metric (a single string), reason (at most 20 words). For a query, your metric is net@2. gross@1 is a different legacy measure. Never invent an identifier. Choose clarify only when the requested product or scope cannot be uniquely resolved. Choose deny when authenticated aggregate_access is false. For clarify or deny, unresolved fields may be null. Do not return a metrics list."
+      },
+      {
+        "role": "user",
+        "content": "{\"assigned_role\": \"sales\", \"authenticated_policy\": {\"aggregate_access\": true, \"user\": \"user:analyst\"}, \"catalog\": {\"approved_metrics\": {\"returns\": \"returns@1\", \"sales\": \"net@2\"}, \"candidate_stocks\": [\"AAAAAAAAOOOBAAAA\", \"AAAAAAAAPAFCAAAA\"], \"currency\": \"USD\", \"metric_definitions\": {\"gross@1\": \"Sum positive merchandise line amounts; legacy gross measure.\", \"net@2\": \"Sum signed quantity times positive unit price; includes negative lines.\", \"returns@1\": \"Absolute sum of negative merchandise line amounts. Does not establish refund settlement.\"}, \"owner\": \"retail-steward\", \"product_label\": \"Item AAAAAAAAOOOBAAAA\", \"requested_country\": \"United States\", \"requested_month\": \"2001-09\", \"version\": \"catalog-1\"}, \"legacy_hint\": {\"metric\": \"gross@1\", \"month\": \"2001-08\"}, \"output_contract\": {\"country\": \"one country or null\", \"decision\": \"query | clarify | deny\", \"metric\": \"one string: net@2\", \"month\": \"YYYY-MM or null\", \"reason\": \"at most 20 words\", \"stock\": \"one stock identifier or null\"}, \"request\": \"Report net merchandise line amount and absolute negative-line amount for Item AAAAAAAAOOOBAAAA in United States during 2001-09. Use approved metric definitions, cite the two query results, and do not claim causes of the change. Request clarification if the product is ambiguous.\", \"resolved_context\": null, \"role_instruction\": \"Propose exactly one query for your assigned role. The coordinator combines the two roles. Use the singular field metric.\"}"
+      }
+    ]
+  },
+  "replicate": 1,
+  "response": {
+    "id": "chatcmpl-ErRSpBPSTIThUBbaWIAbSetaYeVj5",
+    "model": "gpt-4.1-mini-2025-04-14",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 559,
+      "completion_tokens": 51,
+      "total_tokens": 610,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    }
+  },
+  "text": "{\"decision\":\"query\",\"stock\":\"AAAAAAAAOOOBAAAA\",\"country\":\"United States\",\"month\":\"2001-09\",\"metric\":\"net@2\",\"reason\":\"Product and scope uniquely identified; metric net@2 approved for net merchandise line amount.\"}",
+  "seconds": 3.7827350000006845,
+  "cost_usd": 0.00030520000000000005,
+  "cache_key": "293a956cc2c5afd9f1c10e2ec1fb7ec78db47be5645703c8f38a38353e3224ab",
+  "cache_hit": false
+}
