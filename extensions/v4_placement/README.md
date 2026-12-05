@@ -1,4 +1,4 @@
-# Extension v4_placement — post hoc analyses for the v4 manuscript
+# Extension v4_placement — post hoc placement analyses
 
 Everything here was added **after** the frozen experiment (artifact HEAD `05ca839`). None of it changes frozen files, observations, prompts, protocol hashes, or the spending ledger, and none of it issues model requests.
 
@@ -7,17 +7,14 @@ Everything here was added **after** the frozen experiment (artifact HEAD `05ca83
 | `BASELINE.json` | Git HEAD and sha256 of frozen files, recorded before any revision work |
 | `final_gate.py` | Final-only release gate (post hoc, trace-level comparator). Reuses the frozen predicates `contracts.resolve`, `validate_transition`, and `proposal_errors`. It reads no oracle, task binding, fault family, or variant |
 | `analysis.py` | Recomputes frozen endpoints, adds the identity-conjoined endpoint, partitions the release difference, applies the gate to main and transfer traces, and breaks queries down by family |
-| `claim_matrix.py` | Recomputes every numerical manuscript claim from raw records and writes `outputs/claim_matrix.csv` (72 claims, 0 mismatches) |
 | `test_v4_extension.py` | 29 **development** tests (not held-out): gate on valid and faulted traces, valid/faulted interface pairs, and one `expectedFailure` recording a defect |
-| `RELATED_WORK_VERIFICATION.md` | Primary-source check of refs [1]–[23] and of the SOCA author guidelines (accessed 2026-12-01) |
-| `outputs/posthoc_v4.json`, `outputs/claim_matrix.csv` | Generated outputs |
+| `outputs/posthoc_v4.json` | Generated output |
 
 ## Reproduce (offline)
 
 ```sh
 python -B restore_frozen_data.py                      # once, from the artifact root
 python -B extensions/v4_placement/analysis.py
-python -B extensions/v4_placement/claim_matrix.py     # also runs the extension tests
 python -B -m unittest discover -s extensions/v4_placement -p 'test_v4_extension.py' -v
 ```
 

@@ -4,6 +4,3 @@
 
 Not affected: queries, retractions, wrong records, spend, `M5_new_model_calls`, and all repair-row model-call totals (530, 780, 780, 630; 580, 1,080, 1,080, 780).
 
-Which checker covers what: `claim_matrix_v6.py` checks the v6 manuscript against the locked output (it still expects 320 and 109 tests, and passes 140/0). `../../v7_posthoc/consistency_sweep.py` checks the v7 manuscript (480, 113 tests).
-
-See `ECF_Reframed/DISCREPANCIES.md` (D1) and `CHANGES.md`.
