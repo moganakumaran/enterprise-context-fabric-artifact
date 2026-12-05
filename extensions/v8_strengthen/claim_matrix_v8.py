@@ -39,7 +39,7 @@ claim('C2','7.10','each handoff corruption refused (4 types)',[128]*4,[v['refuse
 claim('C3','7.10','rebind corruptions refused (2 types)',[64,64],[v['refused_with_expected_code'] for v in enc['rebind'].values()],'each refused 64 of 64 times')
 claim('C4','7.10','authorized rebind succeeded',64,enc['authorized_rebind_ok'],'succeeded 64 of 64 times')
 # B pilot
-claim('B1','7.13','pilot queries and wrong proposals',(28,0),(pil['queries_proposed'],pil['wrong']),'0 wrong proposals in 28 queries')
+claim('B1','7.13','pilot queries and wrong proposals',(28,0),(pil['queries_proposed'],pil['wrong']),'0 wrong proposals among 28 query proposals')
 w=3.841459/(28+3.841459);claim('B2','7.13','Wilson 95% upper bound for 0 of 28 (percent)',12.1,round(w*100,1),'12.1%')
 claim('B3','7.13','stop rule applied (wrong rate below 10 percent)',True,pil['wrong_rate']<0.10 and not pil['proceed'],'fewer than 10% of proposals were wrong')
 # D OpenAI
