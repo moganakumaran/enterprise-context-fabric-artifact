@@ -28,6 +28,18 @@ python3.13 -m venv .venv
 
 The release verifier checks the primary artifact inventory. The restoration script verifies and unpacks the prepared SQLite database. Offline replay compares 2,208 workflows with their saved records and requires no model API key. The audit independently recomputes the scores and paired intervals. The extensions have their own protocol locks.
 
+## Verify the TPC-DS results from a clean checkout
+
+From the repository root, use the environment above and run the following commands. The first generation requires the DuckDB TPC-DS extension, which DuckDB downloads if needed.
+
+```sh
+.venv/bin/python -m pip install duckdb==2.0.1
+.venv/bin/python -B extensions/v5_datasets/prepare_tpcds.py
+.venv/bin/python -B extensions/v5_datasets/verify_regenerated.py
+```
+
+The offline verifier checks all 118,135 transaction lines, recomputes the reference amounts and row counts for 96 main and 152 legitimate-request cases, and rescores the 1,024 saved legitimate-request runs against the published summary. It checks every file in the two original protocol locks except the SQLite file, whose binary hash can change during regeneration. For that file it compares a SHA-256 digest of all transaction fields used in the study, preserving duplicate lines and excluding the synthetic invoice label assigned by row position. The original experimental locks retain their binary hashes.
+
 ## Data and citation
 
 The [data notes](DATA_SOURCE.md) document the UCI Online Retail attribution, transformations, and license. The TPC-DS workload uses a [generation recipe](extensions/v5_datasets/prepare_tpcds.py) and [table checksums](extensions/v5_datasets/tpcds/data/provenance.json). Use the [software citation](CITATION.cff) and record the Git revision used for reproduction.

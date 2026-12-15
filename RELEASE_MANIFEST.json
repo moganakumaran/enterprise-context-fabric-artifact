@@ -1,7 +1,7 @@
 {
   "scope": "Public research artifact only; manuscripts, internal reviews, credentials, virtual environment and temporary lock files excluded.",
   "file_count": 5291,
-  "total_bytes": 47235168,
+  "total_bytes": 47236191,
   "files": {
     ".gitignore": {
       "bytes": 1458,
@@ -16,8 +16,8 @@
       "sha256": "778430c042d506449560cdd15bf1ec0379b81de32c261f417359c0bf6e39df40"
     },
     "README.md": {
-      "bytes": 2433,
-      "sha256": "12257a8245add86ac658c397b41992cce853acde0a92463e331e3dceddcc49b4"
+      "bytes": 3456,
+      "sha256": "be0cd9222c0af0cac933b3b6a635b94ae462c6d8a0f54910ea4da99ecfb38c8d"
     },
     "agents.py": {
       "bytes": 2885,
