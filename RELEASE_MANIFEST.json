@@ -1,23 +1,23 @@
 {
   "scope": "Public research artifact only; manuscripts, internal reviews, credentials, virtual environment and temporary lock files excluded.",
   "file_count": 5291,
-  "total_bytes": 47238050,
+  "total_bytes": 47235168,
   "files": {
     ".gitignore": {
-      "bytes": 155,
-      "sha256": "c8fb45808f8c7fb66df0bba1cd9862ec774fdaa85afc9ee03beebbcb50da0af0"
+      "bytes": 1458,
+      "sha256": "e41dc680db4b6f9c09a3a3c8cb98498cefb2b2740784c3483605e3f97497ff57"
     },
     "CITATION.cff": {
-      "bytes": 453,
-      "sha256": "cf69bf65e6555e5a5d46b3a66c7231b3558408ec0aa7e281fdc94b2815221582"
+      "bytes": 381,
+      "sha256": "c8a528a07d686cb0f1b1e9e37b62d6f6a56625be8d9694c2bff04180cd19a51f"
     },
     "DATA_SOURCE.md": {
       "bytes": 1549,
       "sha256": "778430c042d506449560cdd15bf1ec0379b81de32c261f417359c0bf6e39df40"
     },
     "README.md": {
-      "bytes": 6511,
-      "sha256": "5ae146d259eeddff47df58bf9faf183338b08dca895a2de1226ae8781422f44e"
+      "bytes": 2433,
+      "sha256": "12257a8245add86ac658c397b41992cce853acde0a92463e331e3dceddcc49b4"
     },
     "agents.py": {
       "bytes": 2885,

@@ -5,7 +5,9 @@ __pycache__/
 .DS_Store
 data/online_retail.zip
 data/transactions.sqlite
-cache/locks/
+**/cache*/locks/
+/extensions/**/results*/main.log
+/final paper/
 figures/
 *.sqlite-wal
 *.sqlite-shm
