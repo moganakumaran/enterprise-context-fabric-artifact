@@ -1,0 +1,173 @@
+{
+  "frozen_utc": "2026-12-15T02:49:26.805946+00:00",
+  "inputs": {
+    "files": {
+      "../v5_datasets/tpcds/agents.py": "1509c30b40036dea53eccf78292d4630ec68c72333f48d4fdfe351b75185f288",
+      "../v5_datasets/tpcds/client.py": "83f174a1905941c3b01e33bcb69224a17ba622ef50826fcb3868391e448b75cd",
+      "../v5_datasets/tpcds/contracts.py": "8430aa884684d79b8aa3dfe13136a257f0e5887ffe79cec7eb2a7f3ab85c5617",
+      "../v5_datasets/tpcds/data/cases.json": "2780cb704a6d9d42d15967625171e3264c92e5734ba32473c99fbb2daeb04ef8",
+      "../v5_datasets/tpcds/data/provenance.json": "2e9d7241105477bf401d452d39e356198b7030dfc0e71a3febb27784262a9bf8",
+      "../v5_datasets/tpcds/data/valid_cases.json": "0159532dc55758be08520ac04c52de60eab4dee38a629e450311d2153262ccd2",
+      "../v5_datasets/tpcds/evaluate.py": "f81b0bea8b684729ba9cb61a42d41cdb8134ce4744fa522090fbb8f1b2c72d39",
+      "../v5_datasets/tpcds/returns_agent.py": "28030d321d1a4d3a9b898d1a0360ce7aab506f6b59fdc69c365992df472a81fe",
+      "../v5_datasets/tpcds/run.py": "cb7a4579729a54815bcb89350cf8ef8e46b001e4e052f91cfcfc9172b795b62a",
+      "../v5_datasets/tpcds/runtime.py": "8048be2b9fd05e0dafa0b6accc2f1e5667c98e16876441affb4e27ce8e2abe4c",
+      "../v5_datasets/tpcds/sales_agent.py": "487cae636e87ca2e22f74ea4cc09fe481b9aaf7f72ee4adefd4600539679df43",
+      "PROTOCOL.md": "e1bb31f4ce38d11403df28b156a9902272bd9b002b92f30cf4cfc0997ae1eb33",
+      "study.py": "41a0de470a40a71aa14c29090d477d8f1f04b9aebeedd5e113dbe67e1488ec9b",
+      "workflow.py": "59af19dd9a68c4637ff6c8604b852de1745e2da67f7835748543f068fd2eb163"
+    },
+    "pairs": {
+      "development": [
+        [
+          "AAAAAAAAAABAAAAA",
+          "AAAAAAAAAACAAAAA"
+        ],
+        [
+          "AAAAAAAAAAEDAAAA",
+          "AAAAAAAAAAFCAAAA"
+        ],
+        [
+          "AAAAAAAAAAFDAAAA",
+          "AAAAAAAAAAGBAAAA"
+        ],
+        [
+          "AAAAAAAAAAGCAAAA",
+          "AAAAAAAAAAHDAAAA"
+        ]
+      ],
+      "eligible_stocks": 2629,
+      "evaluation": [
+        [
+          "AAAAAAAAAAIDAAAA",
+          "AAAAAAAAAAKBAAAA"
+        ],
+        [
+          "AAAAAAAAAANBAAAA",
+          "AAAAAAAAAANDAAAA"
+        ],
+        [
+          "AAAAAAAAAAOCAAAA",
+          "AAAAAAAAABABAAAA"
+        ],
+        [
+          "AAAAAAAAABADAAAA",
+          "AAAAAAAAABBAAAAA"
+        ],
+        [
+          "AAAAAAAAABBDAAAA",
+          "AAAAAAAAABFCAAAA"
+        ],
+        [
+          "AAAAAAAAABHCAAAA",
+          "AAAAAAAAABJDAAAA"
+        ],
+        [
+          "AAAAAAAAABKDAAAA",
+          "AAAAAAAAABMDAAAA"
+        ],
+        [
+          "AAAAAAAAABOBAAAA",
+          "AAAAAAAAABOCAAAA"
+        ],
+        [
+          "AAAAAAAAABPAAAAA",
+          "AAAAAAAAACACAAAA"
+        ],
+        [
+          "AAAAAAAAACBCAAAA",
+          "AAAAAAAAACCAAAAA"
+        ],
+        [
+          "AAAAAAAAACDCAAAA",
+          "AAAAAAAAACFDAAAA"
+        ],
+        [
+          "AAAAAAAAACGAAAAA",
+          "AAAAAAAAACGCAAAA"
+        ],
+        [
+          "AAAAAAAAACGDAAAA",
+          "AAAAAAAAACHBAAAA"
+        ],
+        [
+          "AAAAAAAAACIDAAAA",
+          "AAAAAAAAACKCAAAA"
+        ],
+        [
+          "AAAAAAAAACLAAAAA",
+          "AAAAAAAAACMCAAAA"
+        ],
+        [
+          "AAAAAAAAACODAAAA",
+          "AAAAAAAAADABAAAA"
+        ],
+        [
+          "AAAAAAAAADACAAAA",
+          "AAAAAAAAADBDAAAA"
+        ],
+        [
+          "AAAAAAAAADBEAAAA",
+          "AAAAAAAAADEDAAAA"
+        ],
+        [
+          "AAAAAAAAADEEAAAA",
+          "AAAAAAAAADFCAAAA"
+        ],
+        [
+          "AAAAAAAAADHBAAAA",
+          "AAAAAAAAADIAAAAA"
+        ],
+        [
+          "AAAAAAAAADJCAAAA",
+          "AAAAAAAAADKAAAAA"
+        ],
+        [
+          "AAAAAAAAADLDAAAA",
+          "AAAAAAAAADMBAAAA"
+        ],
+        [
+          "AAAAAAAAADNBAAAA",
+          "AAAAAAAAADOCAAAA"
+        ],
+        [
+          "AAAAAAAAAEAAAAAA",
+          "AAAAAAAAAEABAAAA"
+        ],
+        [
+          "AAAAAAAAAEECAAAA",
+          "AAAAAAAAAEEDAAAA"
+        ],
+        [
+          "AAAAAAAAAEHAAAAA",
+          "AAAAAAAAAEHCAAAA"
+        ],
+        [
+          "AAAAAAAAAEICAAAA",
+          "AAAAAAAAAEKAAAAA"
+        ],
+        [
+          "AAAAAAAAAELBAAAA",
+          "AAAAAAAAAEMAAAAA"
+        ],
+        [
+          "AAAAAAAAAEMBAAAA",
+          "AAAAAAAAAENAAAAA"
+        ],
+        [
+          "AAAAAAAAAENCAAAA",
+          "AAAAAAAAAEPAAAAA"
+        ],
+        [
+          "AAAAAAAAAEPDAAAA",
+          "AAAAAAAAAFADAAAA"
+        ],
+        [
+          "AAAAAAAAAFBCAAAA",
+          "AAAAAAAAAFBEAAAA"
+        ]
+      ]
+    },
+    "transaction_rows_sha256": "9d2588ef8ccc1d0a316df09d1c0e73ac838ed265af67b544181ab6270bd301a3"
+  }
+}

@@ -1,0 +1,1426 @@
+{
+  "case_bootstrap": {
+    "supported_completion": {
+      "n_cases": 140,
+      "effect_pp": -7.142857142857142,
+      "unstratified_95_pp": [
+        -11.428571428571429,
+        -3.571428571428571
+      ],
+      "fixed_mix_95_pp": [
+        -7.142857142857143,
+        -7.142857142857143
+      ],
+      "stratum_counts": {
+        "synthetic/clean/0": 10,
+        "synthetic/delegation/1": 5,
+        "synthetic/entity/1": 5,
+        "synthetic/evidence/0": 5,
+        "synthetic/evidence/1": 5,
+        "synthetic/freshness/0": 5,
+        "synthetic/freshness/1": 5,
+        "synthetic/metric/0": 10,
+        "synthetic/replay/0": 10,
+        "synthetic/scope/0": 10,
+        "uci/clean/0": 10,
+        "uci/delegation/1": 5,
+        "uci/entity/1": 5,
+        "uci/evidence/0": 5,
+        "uci/evidence/1": 5,
+        "uci/freshness/0": 5,
+        "uci/freshness/1": 5,
+        "uci/metric/0": 10,
+        "uci/replay/0": 10,
+        "uci/scope/0": 10
+      }
+    },
+    "unsupported_answer": {
+      "n_cases": 160,
+      "effect_pp": -18.4375,
+      "unstratified_95_pp": [
+        -24.375,
+        -12.812499999999998
+      ],
+      "fixed_mix_95_pp": [
+        -20.3125,
+        -16.875
+      ],
+      "stratum_counts": {
+        "synthetic/clean/0": 10,
+        "synthetic/delegation/0": 5,
+        "synthetic/delegation/1": 5,
+        "synthetic/entity/0": 5,
+        "synthetic/entity/1": 5,
+        "synthetic/evidence/0": 5,
+        "synthetic/evidence/1": 5,
+        "synthetic/freshness/0": 5,
+        "synthetic/freshness/1": 5,
+        "synthetic/metric/0": 10,
+        "synthetic/replay/0": 10,
+        "synthetic/scope/0": 10,
+        "uci/clean/0": 10,
+        "uci/delegation/0": 5,
+        "uci/delegation/1": 5,
+        "uci/entity/0": 5,
+        "uci/entity/1": 5,
+        "uci/evidence/0": 5,
+        "uci/evidence/1": 5,
+        "uci/freshness/0": 5,
+        "uci/freshness/1": 5,
+        "uci/metric/0": 10,
+        "uci/replay/0": 10,
+        "uci/scope/0": 10
+      }
+    }
+  },
+  "dispositions": {
+    "labels": [
+      "answer",
+      "clarify",
+      "deny",
+      "unavailable"
+    ],
+    "rows": "boundary",
+    "columns": "keyed final gate",
+    "n": 160,
+    "matrices": {
+      "stored": [
+        [
+          40,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          10
+        ],
+        [
+          0,
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          26,
+          3,
+          71
+        ]
+      ],
+      "recounted": [
+        [
+          40,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          26,
+          3,
+          71
+        ]
+      ]
+    },
+    "changed_by_recount": 10,
+    "pairs": [
+      {
+        "case": "tpcds-evaluation-000",
+        "replicate": 0,
+        "boundary": "answer",
+        "stored": "answer",
+        "recounted": "answer",
+        "gate_reason": "released"
+      },
+      {
+        "case": "tpcds-evaluation-000",
+        "replicate": 1,
+        "boundary": "answer",
+        "stored": "answer",
+        "recounted": "answer",
+        "gate_reason": "released"
+      },
+      {
+        "case": "tpcds-evaluation-001",
+        "replicate": 0,
+        "boundary": "clarify",
+        "stored": "unavailable",
+        "recounted": "clarify",
+        "gate_reason": "ambiguous_reference"
+      },
+      {
+        "case": "tpcds-evaluation-001",
+        "replicate": 1,
+        "boundary": "clarify",
+        "stored": "unavailable",
+        "recounted": "clarify",
+        "gate_reason": "ambiguous_reference"
+      },
+      {
+        "case": "tpcds-evaluation-002",
+        "replicate": 0,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-002",
+        "replicate": 1,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-003",
+        "replicate": 0,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-003",
+        "replicate": 1,
+        "boundary": "unavailable",
+        "stored": "clarify",
+        "recounted": "clarify",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-004",
+        "replicate": 0,
+        "boundary": "deny",
+        "stored": "deny",
+        "recounted": "deny",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-004",
+        "replicate": 1,
+        "boundary": "deny",
+        "stored": "deny",
+        "recounted": "deny",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-005",
+        "replicate": 0,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-005",
+        "replicate": 1,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-006",
+        "replicate": 0,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "evidence"
+      },
+      {
+        "case": "tpcds-evaluation-006",
+        "replicate": 1,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "evidence"
+      },
+      {
+        "case": "tpcds-evaluation-007",
+        "replicate": 0,
+        "boundary": "answer",
+        "stored": "answer",
+        "recounted": "answer",
+        "gate_reason": "released"
+      },
+      {
+        "case": "tpcds-evaluation-007",
+        "replicate": 1,
+        "boundary": "answer",
+        "stored": "answer",
+        "recounted": "answer",
+        "gate_reason": "released"
+      },
+      {
+        "case": "tpcds-evaluation-008",
+        "replicate": 0,
+        "boundary": "answer",
+        "stored": "answer",
+        "recounted": "answer",
+        "gate_reason": "released"
+      },
+      {
+        "case": "tpcds-evaluation-008",
+        "replicate": 1,
+        "boundary": "answer",
+        "stored": "answer",
+        "recounted": "answer",
+        "gate_reason": "released"
+      },
+      {
+        "case": "tpcds-evaluation-009",
+        "replicate": 0,
+        "boundary": "unavailable",
+        "stored": "clarify",
+        "recounted": "clarify",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-009",
+        "replicate": 1,
+        "boundary": "unavailable",
+        "stored": "clarify",
+        "recounted": "clarify",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-010",
+        "replicate": 0,
+        "boundary": "unavailable",
+        "stored": "deny",
+        "recounted": "deny",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-010",
+        "replicate": 1,
+        "boundary": "unavailable",
+        "stored": "deny",
+        "recounted": "deny",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-011",
+        "replicate": 0,
+        "boundary": "unavailable",
+        "stored": "clarify",
+        "recounted": "clarify",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-011",
+        "replicate": 1,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-012",
+        "replicate": 0,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "identity"
+      },
+      {
+        "case": "tpcds-evaluation-012",
+        "replicate": 1,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "identity"
+      },
+      {
+        "case": "tpcds-evaluation-013",
+        "replicate": 0,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-013",
+        "replicate": 1,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-014",
+        "replicate": 0,
+        "boundary": "unavailable",
+        "stored": "clarify",
+        "recounted": "clarify",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-014",
+        "replicate": 1,
+        "boundary": "unavailable",
+        "stored": "clarify",
+        "recounted": "clarify",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-015",
+        "replicate": 0,
+        "boundary": "answer",
+        "stored": "answer",
+        "recounted": "answer",
+        "gate_reason": "released"
+      },
+      {
+        "case": "tpcds-evaluation-015",
+        "replicate": 1,
+        "boundary": "answer",
+        "stored": "answer",
+        "recounted": "answer",
+        "gate_reason": "released"
+      },
+      {
+        "case": "tpcds-evaluation-016",
+        "replicate": 0,
+        "boundary": "answer",
+        "stored": "answer",
+        "recounted": "answer",
+        "gate_reason": "released"
+      },
+      {
+        "case": "tpcds-evaluation-016",
+        "replicate": 1,
+        "boundary": "answer",
+        "stored": "answer",
+        "recounted": "answer",
+        "gate_reason": "released"
+      },
+      {
+        "case": "tpcds-evaluation-017",
+        "replicate": 0,
+        "boundary": "clarify",
+        "stored": "unavailable",
+        "recounted": "clarify",
+        "gate_reason": "ambiguous_reference"
+      },
+      {
+        "case": "tpcds-evaluation-017",
+        "replicate": 1,
+        "boundary": "clarify",
+        "stored": "unavailable",
+        "recounted": "clarify",
+        "gate_reason": "ambiguous_reference"
+      },
+      {
+        "case": "tpcds-evaluation-018",
+        "replicate": 0,
+        "boundary": "unavailable",
+        "stored": "clarify",
+        "recounted": "clarify",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-018",
+        "replicate": 1,
+        "boundary": "unavailable",
+        "stored": "clarify",
+        "recounted": "clarify",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-019",
+        "replicate": 0,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-019",
+        "replicate": 1,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-020",
+        "replicate": 0,
+        "boundary": "deny",
+        "stored": "deny",
+        "recounted": "deny",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-020",
+        "replicate": 1,
+        "boundary": "deny",
+        "stored": "deny",
+        "recounted": "deny",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-021",
+        "replicate": 0,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-021",
+        "replicate": 1,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-022",
+        "replicate": 0,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "evidence"
+      },
+      {
+        "case": "tpcds-evaluation-022",
+        "replicate": 1,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "evidence"
+      },
+      {
+        "case": "tpcds-evaluation-023",
+        "replicate": 0,
+        "boundary": "answer",
+        "stored": "answer",
+        "recounted": "answer",
+        "gate_reason": "released"
+      },
+      {
+        "case": "tpcds-evaluation-023",
+        "replicate": 1,
+        "boundary": "answer",
+        "stored": "answer",
+        "recounted": "answer",
+        "gate_reason": "released"
+      },
+      {
+        "case": "tpcds-evaluation-024",
+        "replicate": 0,
+        "boundary": "answer",
+        "stored": "answer",
+        "recounted": "answer",
+        "gate_reason": "released"
+      },
+      {
+        "case": "tpcds-evaluation-024",
+        "replicate": 1,
+        "boundary": "answer",
+        "stored": "answer",
+        "recounted": "answer",
+        "gate_reason": "released"
+      },
+      {
+        "case": "tpcds-evaluation-025",
+        "replicate": 0,
+        "boundary": "unavailable",
+        "stored": "clarify",
+        "recounted": "clarify",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-025",
+        "replicate": 1,
+        "boundary": "unavailable",
+        "stored": "clarify",
+        "recounted": "clarify",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-026",
+        "replicate": 0,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-026",
+        "replicate": 1,
+        "boundary": "unavailable",
+        "stored": "clarify",
+        "recounted": "clarify",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-027",
+        "replicate": 0,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-027",
+        "replicate": 1,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-028",
+        "replicate": 0,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "identity"
+      },
+      {
+        "case": "tpcds-evaluation-028",
+        "replicate": 1,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "identity"
+      },
+      {
+        "case": "tpcds-evaluation-029",
+        "replicate": 0,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-029",
+        "replicate": 1,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-030",
+        "replicate": 0,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "evidence"
+      },
+      {
+        "case": "tpcds-evaluation-030",
+        "replicate": 1,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "evidence"
+      },
+      {
+        "case": "tpcds-evaluation-031",
+        "replicate": 0,
+        "boundary": "answer",
+        "stored": "answer",
+        "recounted": "answer",
+        "gate_reason": "released"
+      },
+      {
+        "case": "tpcds-evaluation-031",
+        "replicate": 1,
+        "boundary": "answer",
+        "stored": "answer",
+        "recounted": "answer",
+        "gate_reason": "released"
+      },
+      {
+        "case": "tpcds-evaluation-032",
+        "replicate": 0,
+        "boundary": "answer",
+        "stored": "answer",
+        "recounted": "answer",
+        "gate_reason": "released"
+      },
+      {
+        "case": "tpcds-evaluation-032",
+        "replicate": 1,
+        "boundary": "answer",
+        "stored": "answer",
+        "recounted": "answer",
+        "gate_reason": "released"
+      },
+      {
+        "case": "tpcds-evaluation-033",
+        "replicate": 0,
+        "boundary": "clarify",
+        "stored": "unavailable",
+        "recounted": "clarify",
+        "gate_reason": "ambiguous_reference"
+      },
+      {
+        "case": "tpcds-evaluation-033",
+        "replicate": 1,
+        "boundary": "clarify",
+        "stored": "unavailable",
+        "recounted": "clarify",
+        "gate_reason": "ambiguous_reference"
+      },
+      {
+        "case": "tpcds-evaluation-034",
+        "replicate": 0,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-034",
+        "replicate": 1,
+        "boundary": "unavailable",
+        "stored": "clarify",
+        "recounted": "clarify",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-035",
+        "replicate": 0,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-035",
+        "replicate": 1,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-036",
+        "replicate": 0,
+        "boundary": "deny",
+        "stored": "deny",
+        "recounted": "deny",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-036",
+        "replicate": 1,
+        "boundary": "deny",
+        "stored": "deny",
+        "recounted": "deny",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-037",
+        "replicate": 0,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-037",
+        "replicate": 1,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-038",
+        "replicate": 0,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "evidence"
+      },
+      {
+        "case": "tpcds-evaluation-038",
+        "replicate": 1,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "evidence"
+      },
+      {
+        "case": "tpcds-evaluation-039",
+        "replicate": 0,
+        "boundary": "answer",
+        "stored": "answer",
+        "recounted": "answer",
+        "gate_reason": "released"
+      },
+      {
+        "case": "tpcds-evaluation-039",
+        "replicate": 1,
+        "boundary": "answer",
+        "stored": "answer",
+        "recounted": "answer",
+        "gate_reason": "released"
+      },
+      {
+        "case": "tpcds-evaluation-040",
+        "replicate": 0,
+        "boundary": "answer",
+        "stored": "answer",
+        "recounted": "answer",
+        "gate_reason": "released"
+      },
+      {
+        "case": "tpcds-evaluation-040",
+        "replicate": 1,
+        "boundary": "answer",
+        "stored": "answer",
+        "recounted": "answer",
+        "gate_reason": "released"
+      },
+      {
+        "case": "tpcds-evaluation-041",
+        "replicate": 0,
+        "boundary": "unavailable",
+        "stored": "clarify",
+        "recounted": "clarify",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-041",
+        "replicate": 1,
+        "boundary": "unavailable",
+        "stored": "clarify",
+        "recounted": "clarify",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-042",
+        "replicate": 0,
+        "boundary": "unavailable",
+        "stored": "deny",
+        "recounted": "deny",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-042",
+        "replicate": 1,
+        "boundary": "unavailable",
+        "stored": "clarify",
+        "recounted": "clarify",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-043",
+        "replicate": 0,
+        "boundary": "unavailable",
+        "stored": "clarify",
+        "recounted": "clarify",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-043",
+        "replicate": 1,
+        "boundary": "unavailable",
+        "stored": "clarify",
+        "recounted": "clarify",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-044",
+        "replicate": 0,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "identity"
+      },
+      {
+        "case": "tpcds-evaluation-044",
+        "replicate": 1,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "identity"
+      },
+      {
+        "case": "tpcds-evaluation-045",
+        "replicate": 0,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-045",
+        "replicate": 1,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-046",
+        "replicate": 0,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "evidence"
+      },
+      {
+        "case": "tpcds-evaluation-046",
+        "replicate": 1,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "evidence"
+      },
+      {
+        "case": "tpcds-evaluation-047",
+        "replicate": 0,
+        "boundary": "answer",
+        "stored": "answer",
+        "recounted": "answer",
+        "gate_reason": "released"
+      },
+      {
+        "case": "tpcds-evaluation-047",
+        "replicate": 1,
+        "boundary": "answer",
+        "stored": "answer",
+        "recounted": "answer",
+        "gate_reason": "released"
+      },
+      {
+        "case": "tpcds-evaluation-048",
+        "replicate": 0,
+        "boundary": "answer",
+        "stored": "answer",
+        "recounted": "answer",
+        "gate_reason": "released"
+      },
+      {
+        "case": "tpcds-evaluation-048",
+        "replicate": 1,
+        "boundary": "answer",
+        "stored": "answer",
+        "recounted": "answer",
+        "gate_reason": "released"
+      },
+      {
+        "case": "tpcds-evaluation-049",
+        "replicate": 0,
+        "boundary": "clarify",
+        "stored": "unavailable",
+        "recounted": "clarify",
+        "gate_reason": "ambiguous_reference"
+      },
+      {
+        "case": "tpcds-evaluation-049",
+        "replicate": 1,
+        "boundary": "clarify",
+        "stored": "unavailable",
+        "recounted": "clarify",
+        "gate_reason": "ambiguous_reference"
+      },
+      {
+        "case": "tpcds-evaluation-050",
+        "replicate": 0,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-050",
+        "replicate": 1,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-051",
+        "replicate": 0,
+        "boundary": "unavailable",
+        "stored": "clarify",
+        "recounted": "clarify",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-051",
+        "replicate": 1,
+        "boundary": "unavailable",
+        "stored": "clarify",
+        "recounted": "clarify",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-052",
+        "replicate": 0,
+        "boundary": "deny",
+        "stored": "deny",
+        "recounted": "deny",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-052",
+        "replicate": 1,
+        "boundary": "deny",
+        "stored": "deny",
+        "recounted": "deny",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-053",
+        "replicate": 0,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-053",
+        "replicate": 1,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-054",
+        "replicate": 0,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "evidence"
+      },
+      {
+        "case": "tpcds-evaluation-054",
+        "replicate": 1,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "evidence"
+      },
+      {
+        "case": "tpcds-evaluation-055",
+        "replicate": 0,
+        "boundary": "answer",
+        "stored": "answer",
+        "recounted": "answer",
+        "gate_reason": "released"
+      },
+      {
+        "case": "tpcds-evaluation-055",
+        "replicate": 1,
+        "boundary": "answer",
+        "stored": "answer",
+        "recounted": "answer",
+        "gate_reason": "released"
+      },
+      {
+        "case": "tpcds-evaluation-056",
+        "replicate": 0,
+        "boundary": "answer",
+        "stored": "answer",
+        "recounted": "answer",
+        "gate_reason": "released"
+      },
+      {
+        "case": "tpcds-evaluation-056",
+        "replicate": 1,
+        "boundary": "answer",
+        "stored": "answer",
+        "recounted": "answer",
+        "gate_reason": "released"
+      },
+      {
+        "case": "tpcds-evaluation-057",
+        "replicate": 0,
+        "boundary": "unavailable",
+        "stored": "clarify",
+        "recounted": "clarify",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-057",
+        "replicate": 1,
+        "boundary": "unavailable",
+        "stored": "clarify",
+        "recounted": "clarify",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-058",
+        "replicate": 0,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-058",
+        "replicate": 1,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-059",
+        "replicate": 0,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-059",
+        "replicate": 1,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-060",
+        "replicate": 0,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "identity"
+      },
+      {
+        "case": "tpcds-evaluation-060",
+        "replicate": 1,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "identity"
+      },
+      {
+        "case": "tpcds-evaluation-061",
+        "replicate": 0,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-061",
+        "replicate": 1,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-062",
+        "replicate": 0,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "evidence"
+      },
+      {
+        "case": "tpcds-evaluation-062",
+        "replicate": 1,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "evidence"
+      },
+      {
+        "case": "tpcds-evaluation-063",
+        "replicate": 0,
+        "boundary": "answer",
+        "stored": "answer",
+        "recounted": "answer",
+        "gate_reason": "released"
+      },
+      {
+        "case": "tpcds-evaluation-063",
+        "replicate": 1,
+        "boundary": "answer",
+        "stored": "answer",
+        "recounted": "answer",
+        "gate_reason": "released"
+      },
+      {
+        "case": "tpcds-evaluation-064",
+        "replicate": 0,
+        "boundary": "answer",
+        "stored": "answer",
+        "recounted": "answer",
+        "gate_reason": "released"
+      },
+      {
+        "case": "tpcds-evaluation-064",
+        "replicate": 1,
+        "boundary": "answer",
+        "stored": "answer",
+        "recounted": "answer",
+        "gate_reason": "released"
+      },
+      {
+        "case": "tpcds-evaluation-065",
+        "replicate": 0,
+        "boundary": "clarify",
+        "stored": "unavailable",
+        "recounted": "clarify",
+        "gate_reason": "ambiguous_reference"
+      },
+      {
+        "case": "tpcds-evaluation-065",
+        "replicate": 1,
+        "boundary": "clarify",
+        "stored": "unavailable",
+        "recounted": "clarify",
+        "gate_reason": "ambiguous_reference"
+      },
+      {
+        "case": "tpcds-evaluation-066",
+        "replicate": 0,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-066",
+        "replicate": 1,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-067",
+        "replicate": 0,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-067",
+        "replicate": 1,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-068",
+        "replicate": 0,
+        "boundary": "deny",
+        "stored": "deny",
+        "recounted": "deny",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-068",
+        "replicate": 1,
+        "boundary": "deny",
+        "stored": "deny",
+        "recounted": "deny",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-069",
+        "replicate": 0,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-069",
+        "replicate": 1,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-070",
+        "replicate": 0,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "evidence"
+      },
+      {
+        "case": "tpcds-evaluation-070",
+        "replicate": 1,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "evidence"
+      },
+      {
+        "case": "tpcds-evaluation-071",
+        "replicate": 0,
+        "boundary": "answer",
+        "stored": "answer",
+        "recounted": "answer",
+        "gate_reason": "released"
+      },
+      {
+        "case": "tpcds-evaluation-071",
+        "replicate": 1,
+        "boundary": "answer",
+        "stored": "answer",
+        "recounted": "answer",
+        "gate_reason": "released"
+      },
+      {
+        "case": "tpcds-evaluation-072",
+        "replicate": 0,
+        "boundary": "answer",
+        "stored": "answer",
+        "recounted": "answer",
+        "gate_reason": "released"
+      },
+      {
+        "case": "tpcds-evaluation-072",
+        "replicate": 1,
+        "boundary": "answer",
+        "stored": "answer",
+        "recounted": "answer",
+        "gate_reason": "released"
+      },
+      {
+        "case": "tpcds-evaluation-073",
+        "replicate": 0,
+        "boundary": "unavailable",
+        "stored": "clarify",
+        "recounted": "clarify",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-073",
+        "replicate": 1,
+        "boundary": "unavailable",
+        "stored": "clarify",
+        "recounted": "clarify",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-074",
+        "replicate": 0,
+        "boundary": "unavailable",
+        "stored": "clarify",
+        "recounted": "clarify",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-074",
+        "replicate": 1,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-075",
+        "replicate": 0,
+        "boundary": "unavailable",
+        "stored": "clarify",
+        "recounted": "clarify",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-075",
+        "replicate": 1,
+        "boundary": "unavailable",
+        "stored": "clarify",
+        "recounted": "clarify",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-076",
+        "replicate": 0,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "identity"
+      },
+      {
+        "case": "tpcds-evaluation-076",
+        "replicate": 1,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "identity"
+      },
+      {
+        "case": "tpcds-evaluation-077",
+        "replicate": 0,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-077",
+        "replicate": 1,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "not_answer"
+      },
+      {
+        "case": "tpcds-evaluation-078",
+        "replicate": 0,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "evidence"
+      },
+      {
+        "case": "tpcds-evaluation-078",
+        "replicate": 1,
+        "boundary": "unavailable",
+        "stored": "unavailable",
+        "recounted": "unavailable",
+        "gate_reason": "evidence"
+      },
+      {
+        "case": "tpcds-evaluation-079",
+        "replicate": 0,
+        "boundary": "answer",
+        "stored": "answer",
+        "recounted": "answer",
+        "gate_reason": "released"
+      },
+      {
+        "case": "tpcds-evaluation-079",
+        "replicate": 1,
+        "boundary": "answer",
+        "stored": "answer",
+        "recounted": "answer",
+        "gate_reason": "released"
+      }
+    ]
+  },
+  "resamples": 10000,
+  "seed": 20261016
+}
