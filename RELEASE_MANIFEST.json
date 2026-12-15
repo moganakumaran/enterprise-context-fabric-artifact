@@ -1,11 +1,11 @@
 {
   "scope": "Public research artifact only; manuscripts, internal reviews, credentials, virtual environment and temporary lock files excluded.",
-  "file_count": 5291,
-  "total_bytes": 47236191,
+  "file_count": 5292,
+  "total_bytes": 47246665,
   "files": {
     ".gitignore": {
-      "bytes": 1458,
-      "sha256": "e41dc680db4b6f9c09a3a3c8cb98498cefb2b2740784c3483605e3f97497ff57"
+      "bytes": 563,
+      "sha256": "a35d575ecfc9f1fd92615a2cddd6fe3d7ea80f5d86ca974a2954f3c4bdd10d6f"
     },
     "CITATION.cff": {
       "bytes": 381,
@@ -16,8 +16,8 @@
       "sha256": "778430c042d506449560cdd15bf1ec0379b81de32c261f417359c0bf6e39df40"
     },
     "README.md": {
-      "bytes": 3456,
-      "sha256": "be0cd9222c0af0cac933b3b6a635b94ae462c6d8a0f54910ea4da99ecfb38c8d"
+      "bytes": 6394,
+      "sha256": "5c7a8506a280e0f63054b68ecef0d696d304261632fe5f0ecd344d1190e396b4"
     },
     "agents.py": {
       "bytes": 2885,
@@ -36,8 +36,8 @@
       "sha256": "b8d0fc6086a585052febb5107d064ac0968950e2dd6c6e82552b119077f5dff9"
     },
     "audit_results.py": {
-      "bytes": 2303,
-      "sha256": "b67f08a1e55521f6266e3c91dedefbe66296f2e60b82019a4b2256968f7e7896"
+      "bytes": 4943,
+      "sha256": "9191ea43b516ac6270f3502d8a569dcb4bfc2b4e1e5ea128b3bcc8dfbc9ea3dc"
     },
     "cache/0004cac3e5db37d18390934932aed8571f8cb17c0e82efac935610cd942060c6.json": {
       "bytes": 4721,
@@ -11426,6 +11426,10 @@
     "release_validation.json": {
       "bytes": 4627,
       "sha256": "5e9cbc6ab7e50905eecbaa9c7d9647297e40354b0c86616bf9e8e0ff08f02cef"
+    },
+    "reproduce.py": {
+      "bytes": 5791,
+      "sha256": "c2723a3d47529e0f8f7e71146ace7e613ffb9207d7a5ec7bd550502d86e9f5c7"
     },
     "requirements-locked.txt": {
       "bytes": 147,

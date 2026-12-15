@@ -1,16 +1,18 @@
 # Independent binding recorder and paired analyses
 
-Use the artifact revision cited in the v9.5 manuscript. It includes this directory. Readers using the companion ZIP can also extract it at the root of the earlier checkout `9d524c5f4e717d205531e60d9cb7505d11c391fe`. Run the commands below from the checkout root with Python, NumPy, and jsonschema installed. The recorder experiment needs the prepared TPC-DS database at `extensions/v5_datasets/tpcds/data/transactions.sqlite`. The artifact supplies the generation recipe in `extensions/v5_datasets/prepare_tpcds.py`. The lock verifies the selected transaction rows across regenerated SQLite files. The paired analyses use the saved scores and traces in the pinned checkout and need no database or model access.
+Table 3 reports the held-out recorder experiment. Figure 2 and Table S11 use the paired analyses. The [repository replay](../../README.md#reproduce-the-results) runs both. To run just these checks, install the dependencies in the root README and execute the following commands from the repository root.
 
 ```sh
-python -B extensions/recorder_study/study.py verify
-python -B extensions/recorder_study/saved_analyses.py
+.venv/bin/python -B extensions/v5_datasets/prepare_tpcds.py
+.venv/bin/python -B extensions/recorder_study/study.py verify
+.venv/bin/python -B extensions/recorder_study/saved_analyses.py
+git diff --exit-code HEAD -- extensions/recorder_study/saved_analyses.json
 ```
 
-| Manuscript result | Inputs and output |
-|---|---|
-| Figure 2, fixed fault mix | First-workload main scores and cases. The intervals and stratum counts are in the case_bootstrap object in saved_analyses.json. |
-| Table 9a, paired dispositions | ECF and keyed final gate, primary model, TPC-DS main runs. The stored and recounted matrices and 160 paired records are in saved_analyses.json. |
-| Table 12a, binding recorder | PROTOCOL.md and protocol_lock.json define the design and split. held_out.json contains all decisions, recorded events, role evidence, oracle amounts, cell counts and agreement. The summary is computed from the same records on replay. |
+| Result | Inputs and output |
+| --- | --- |
+| Table 3. Binding recorder | The [protocol](PROTOCOL.md) and [lock](protocol_lock.json) fix the design and split. Replay checks all 480 held-out executions against [held_out.json](held_out.json), including decisions, recorded events, and reference amounts. |
+| Figure 2. Fixed fault mix | The paired analysis reads the first-workload scores and cases. The `case_bootstrap` object in [saved_analyses.json](saved_analyses.json) gives intervals and stratum counts. |
+| Table S11. Paired dispositions | The `dispositions` object in [saved_analyses.json](saved_analyses.json) contains stored and recounted decision matrices and the 160 paired TPC-DS runs behind them. |
 
-The original sequence was development, freeze, evaluate, then verify. The freeze uses the local UTC clock. The study used deterministic roles, a local trusted recorder, and no model calls.
+The recorder uses deterministic roles and a local trusted recorder. The paired analyses need only the saved scores and traces. In the earlier v9.5 paper, Tables S11 and 3 were Tables 9a and 12a, respectively. Readers using its standalone companion ZIP can extract it at the root of [the companion’s base revision](https://github.com/moganakumaran/enterprise-context-fabric-artifact/tree/9d524c5f4e717d205531e60d9cb7505d11c391fe).
