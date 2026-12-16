@@ -1,7 +1,7 @@
 {
-  "scope": "Public research artifact only; manuscripts, internal reviews, credentials, virtual environment and temporary lock files excluded.",
+  "scope": "Checksums cover the primary workload and repository-level files. Extension protocols and recorded outputs are in extensions/.",
   "file_count": 5292,
-  "total_bytes": 47246665,
+  "total_bytes": 47246620,
   "files": {
     ".gitignore": {
       "bytes": 563,
@@ -16,8 +16,8 @@
       "sha256": "778430c042d506449560cdd15bf1ec0379b81de32c261f417359c0bf6e39df40"
     },
     "README.md": {
-      "bytes": 6394,
-      "sha256": "5c7a8506a280e0f63054b68ecef0d696d304261632fe5f0ecd344d1190e396b4"
+      "bytes": 6349,
+      "sha256": "8e010deb726ba5bb87d9bd0ae239bb8ae5902fa400ee5c6d92fa72d68b7a593d"
     },
     "agents.py": {
       "bytes": 2885,

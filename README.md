@@ -1,6 +1,6 @@
 # Enterprise Context Fabric research artifact
 
-This repository accompanies *Enterprise Context Fabric: A Controlled Study of Where Semantic, Identity, and Evidence Checks Belong in Analytical Agent Workflows*. It contains the frozen cases, workflow code, model-response caches, recorded runs, and scoring rules used in the paper.
+This repository accompanies *When Can Analytical Agents Defer Semantic, Identity and Evidence Checks Until Answer Release?* It contains the workflow code, frozen cases, cached model responses, recorded runs and scoring rules used in the paper.
 
 ## Reproduce the results
 
@@ -20,7 +20,7 @@ The replay restores the primary database, runs 21 tests, compares 2,208 workflow
 
 ## Locate a result
 
-Table and figure numbers below follow the Knowledge-Based Systems draft.
+Table and figure numbers follow the manuscript and its supplement.
 
 | Result | Where to check it |
 | --- | --- |
